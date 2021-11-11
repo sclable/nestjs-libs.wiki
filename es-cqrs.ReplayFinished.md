@@ -52,7 +52,7 @@ Implement a handler for this event to know when the replay actually finishes
 
 #### Defined in
 
-[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/es-cqrs/src/default-event.ts#L17)
+[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/es-cqrs/src/default-event.ts#L17)
 
 ## Properties
 

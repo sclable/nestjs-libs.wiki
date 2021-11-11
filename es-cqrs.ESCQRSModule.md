@@ -8,7 +8,7 @@ In the root module import `ESCQRSModule.forRoot()`. By default the module will c
 so provide database configuration as the second parameter for this module.
 
 Example: `app.module.ts`
-```
+```typescript
 import { ESCQRSModule, EventStoreOptions } from '@sclable/es-cqrs'
 
 const eventStoreOptions: EventStoreOptions = {
@@ -31,7 +31,7 @@ export class AppModule {}
 The module accepts options asyncronously as well from an options provider
 
 Example: `app.module.ts`
-```
+```typescript
 import { ESCQRSModule, EventStoreOptions } from '@sclable/es-cqrs'
 
 @Module({
@@ -51,7 +51,7 @@ export class AppModule {}
 or an options factory
 
 Example: `app.module.ts`
-```
+```typescript
 import { ESCQRSModule, EventStoreOptions } from '@sclable/es-cqrs'
 
 class OptionsFactory implements EventStoreOptionsFactory {
@@ -75,7 +75,7 @@ Import this module in a feature module to get access to the aggregate repositori
 `AggregateConstructor[]`.
 
 Example: `aggregates/index.ts`
-```
+```typescript
 import { AccountAggregate } from './account.aggregate'
 import { UserAggregate } from './user.aggregate'
 import { Aggregate, AggregateConstructor } from '@sclable/es-cqrs'
@@ -89,7 +89,7 @@ export { UserAggregate } from './user.aggregate'
 In order to handle commands and events add the handlers as providers to your feature module
 
 Example: `my.module.ts`
-```
+```typescript
 import { Module } from '@nestjs/common'
 import { ReplayService, ESCQRSModule } from '@sclable/es-cqrs'
 import { aggregates } from './aggregates'
@@ -147,7 +147,7 @@ export class MyModule {}
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/es-cqrs/src/es-cqrs.module.ts#L143)
+[packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/es-cqrs/src/es-cqrs.module.ts#L143)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/es-cqrs/src/es-cqrs.module.ts#L123)
+[packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/es-cqrs/src/es-cqrs.module.ts#L123)
 
 ___
 
@@ -189,4 +189,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/es-cqrs/src/es-cqrs.module.ts#L133)
+[packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/es-cqrs/src/es-cqrs.module.ts#L133)

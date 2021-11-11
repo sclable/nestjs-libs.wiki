@@ -5,7 +5,7 @@
 Implement this factory interface to create a options for the event store
 
 Example:
-```
+```typescript
 class OptionsFactory implements EventStoreOptionsFactory {
   public async createEventStoreOptions() {
     return { logging: true }
@@ -31,4 +31,4 @@ class OptionsFactory implements EventStoreOptionsFactory {
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/es-cqrs/src/event-store/event-store-options.ts#L36)
+[packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/es-cqrs/src/event-store/event-store-options.ts#L36)

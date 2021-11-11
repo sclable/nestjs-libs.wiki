@@ -5,7 +5,7 @@
 Default [Event](../wiki/es-cqrs.Event) implementation
 
 Usage:
-```
+```typescript
 interface EventData {
   param1: string,
   param2: number,
@@ -72,7 +72,7 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 #### Defined in
 
-[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/es-cqrs/src/default-event.ts#L17)
+[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/es-cqrs/src/default-event.ts#L17)
 
 ## Properties
 

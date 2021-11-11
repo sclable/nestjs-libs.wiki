@@ -7,7 +7,7 @@ In the root module import `StorageModule.forRootAsync()`. The module only accept
 so provide a factory for getting the configuration.
 
 Example: `app.module.ts`
-```
+```typescript
 import { Module } from '@nestjs/common'
 import { ConfigService } from '@nestjs/config'
 import { StorageModule, StorageModuleOptions, StorageType } from '@sclable/nestjs-storage'
@@ -60,7 +60,7 @@ export class AppModule {}
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/storage/src/storage.module.ts#L66)
+[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/storage/src/storage.module.ts#L66)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/storage/src/storage.module.ts#L42)
+[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/storage/src/storage.module.ts#L42)
 
 ___
 
@@ -100,4 +100,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/882f10c/packages/storage/src/storage.module.ts#L54)
+[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/1939a86/packages/storage/src/storage.module.ts#L54)
