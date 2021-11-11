@@ -1,22 +1,11 @@
-# NestJS Library Collection
-This [monolithic repository][monolithic_repository] provides essential packages for developing NestJS based applications.
+# @sclable/nestjs-libs
 
-To manage packages in this repository, we use [Lerna][lerna.js]. Consider reading the docs.
+## Table of contents
 
-## Packages
-* [Authentication](./packages/auth/README.md) (@sclable/nestjs-auth)
-* [ES/CQRS](./packages/es-cqrs/README.md) (@sclable/nestjs-es-cqrs)
-* [Storage](./packages/storage/README.md) (@sclable/nestjs-storage)
-* [Queue](./packages/queue/README.md) (@sclable/nestjs-queue)
+### Modules
 
-## Example project
-
-An example project is also available at (nestjs-libs-example)[https://github.com/sclable/nestjs-libs-example] to show 
-around some features and usage of the nestjs libraries.
-
-## Contribution
-
-See our [CONTRIBUTING](CONTRIBUTING.md) guide!
-
-[monolithic_repository]: https://en.wikipedia.org/wiki/Codebase#Distinct_and_monolithic_codebases
-[lerna.js]: https://lernajs.io
+- [async-provider](../wiki/async-provider)
+- [auth](../wiki/auth)
+- [es-cqrs](../wiki/es-cqrs)
+- [queue](../wiki/queue)
+- [storage](../wiki/storage)

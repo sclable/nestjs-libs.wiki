@@ -1,6 +1,5 @@
 ## @sclable/nestjs-libs
 
-- [Home](../wiki/Home)
 
 ### Modules
 
