@@ -64,7 +64,7 @@ run()
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/1555163/packages/es-cqrs/src/event-store/replay.service.ts#L57)
+[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/2a8124d/packages/es-cqrs/src/event-store/replay.service.ts#L57)
 
 ## Methods
 
@@ -86,4 +86,4 @@ run()
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/1555163/packages/es-cqrs/src/event-store/replay.service.ts#L68)
+[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/2a8124d/packages/es-cqrs/src/event-store/replay.service.ts#L68)
