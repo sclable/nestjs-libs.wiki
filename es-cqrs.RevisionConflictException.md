@@ -38,7 +38,7 @@ Exception for missing aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/9f137fe/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
+[packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/9bb2a2d/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
 
 ## Properties
 

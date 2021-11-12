@@ -72,7 +72,7 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 #### Defined in
 
-[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/9f137fe/packages/es-cqrs/src/default-event.ts#L17)
+[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/9bb2a2d/packages/es-cqrs/src/default-event.ts#L17)
 
 ## Properties
 
