@@ -38,7 +38,7 @@ Error.constructor
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/22daae3/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
+[packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/82b16d3/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
 
 ## Properties
 
