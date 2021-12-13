@@ -41,7 +41,7 @@ Error.constructor
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/cef1075/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/d710231/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
 
 ## Properties
 
