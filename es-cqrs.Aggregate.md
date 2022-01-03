@@ -91,7 +91,7 @@ AggregateRoot&lt;Event\&gt;.constructor
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/f3ed68a/packages/es-cqrs/src/aggregate.ts#L51)
+[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/372489e/packages/es-cqrs/src/aggregate.ts#L51)
 
 ## Properties
 
@@ -115,7 +115,7 @@ EventSourcedAggregate.revision
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/f3ed68a/packages/es-cqrs/src/aggregate.ts#L49)
+[packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/372489e/packages/es-cqrs/src/aggregate.ts#L49)
 
 ___
 
@@ -150,7 +150,7 @@ AggregateRoot.apply
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:59](https://github.com/sclable/nestjs-libs/blob/f3ed68a/packages/es-cqrs/src/aggregate.ts#L59)
+[packages/es-cqrs/src/aggregate.ts:59](https://github.com/sclable/nestjs-libs/blob/372489e/packages/es-cqrs/src/aggregate.ts#L59)
 
 ___
 
@@ -181,7 +181,7 @@ Takes care of upping the revision and saving the user ID
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:80](https://github.com/sclable/nestjs-libs/blob/f3ed68a/packages/es-cqrs/src/aggregate.ts#L80)
+[packages/es-cqrs/src/aggregate.ts:80](https://github.com/sclable/nestjs-libs/blob/372489e/packages/es-cqrs/src/aggregate.ts#L80)
 
 ___
 
@@ -199,7 +199,7 @@ AggregateRoot.getUncommittedEvents
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:55](https://github.com/sclable/nestjs-libs/blob/f3ed68a/packages/es-cqrs/src/aggregate.ts#L55)
+[packages/es-cqrs/src/aggregate.ts:55](https://github.com/sclable/nestjs-libs/blob/372489e/packages/es-cqrs/src/aggregate.ts#L55)
 
 ___
 
@@ -215,4 +215,4 @@ an incremented revision for events
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:67](https://github.com/sclable/nestjs-libs/blob/f3ed68a/packages/es-cqrs/src/aggregate.ts#L67)
+[packages/es-cqrs/src/aggregate.ts:67](https://github.com/sclable/nestjs-libs/blob/372489e/packages/es-cqrs/src/aggregate.ts#L67)
