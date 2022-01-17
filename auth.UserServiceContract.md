@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/67181f2/packages/auth/src/contracts/user-service.contract.ts#L11)
+[packages/auth/src/contracts/user-service.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/77e1206/packages/auth/src/contracts/user-service.contract.ts#L11)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/67181f2/packages/auth/src/contracts/user-service.contract.ts#L6)
+[packages/auth/src/contracts/user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/77e1206/packages/auth/src/contracts/user-service.contract.ts#L6)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/67181f2/packages/auth/src/contracts/user-service.contract.ts#L5)
+[packages/auth/src/contracts/user-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/77e1206/packages/auth/src/contracts/user-service.contract.ts#L5)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/67181f2/packages/auth/src/contracts/user-service.contract.ts#L7)
+[packages/auth/src/contracts/user-service.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/77e1206/packages/auth/src/contracts/user-service.contract.ts#L7)
 
 ___
 
@@ -127,4 +127,4 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/67181f2/packages/auth/src/contracts/user-service.contract.ts#L12)
+[packages/auth/src/contracts/user-service.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/77e1206/packages/auth/src/contracts/user-service.contract.ts#L12)
