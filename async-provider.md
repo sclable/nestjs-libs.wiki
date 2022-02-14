@@ -40,4 +40,4 @@ It returns an array of providers because for the `useClass` method an additional
 
 #### Defined in
 
-[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/adf6096/packages/async-provider/index.ts#L56)
+[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/f097e41/packages/async-provider/index.ts#L56)
