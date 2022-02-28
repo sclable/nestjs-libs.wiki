@@ -28,4 +28,4 @@ For defineing a provider with `useClass` or `useExisting` the provider must impl
 
 #### Defined in
 
-[packages/async-provider/index.ts:5](https://github.com/sclable/nestjs-libs/blob/e6638cd/packages/async-provider/index.ts#L5)
+[packages/async-provider/index.ts:5](https://github.com/sclable/nestjs-libs/blob/ab4e883/packages/async-provider/index.ts#L5)

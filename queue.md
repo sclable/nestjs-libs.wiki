@@ -24,8 +24,8 @@
 
 ### QUEUE\_SERVICE
 
-• **QUEUE\_SERVICE**: ``"QUEUE_SERVICE"``
+• `Const` **QUEUE\_SERVICE**: ``"QUEUE_SERVICE"``
 
 #### Defined in
 
-[packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/e6638cd/packages/queue/src/constants.ts#L1)
+[packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/ab4e883/packages/queue/src/constants.ts#L1)

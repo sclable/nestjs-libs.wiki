@@ -33,7 +33,7 @@
 
 ### LocalAuth
 
-▸ `Const` **LocalAuth**(): `CustomDecorator`<`string`\>
+▸ **LocalAuth**(): `CustomDecorator`<`string`\>
 
 #### Returns
 
@@ -41,13 +41,13 @@
 
 #### Defined in
 
-[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/e6638cd/packages/auth/src/decorators/local-auth.decorator.ts#L4)
+[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/ab4e883/packages/auth/src/decorators/local-auth.decorator.ts#L4)
 
 ___
 
 ### Public
 
-▸ `Const` **Public**(): `CustomDecorator`<`string`\>
+▸ **Public**(): `CustomDecorator`<`string`\>
 
 #### Returns
 
@@ -55,4 +55,4 @@ ___
 
 #### Defined in
 
-[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/e6638cd/packages/auth/src/decorators/public.decorator.ts#L4)
+[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/ab4e883/packages/auth/src/decorators/public.decorator.ts#L4)
