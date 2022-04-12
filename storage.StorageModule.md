@@ -34,13 +34,13 @@ export class AppModule {}
 
 ### Constructors
 
-- [constructor](../wiki/storage.StorageModule#constructor)
+- [constructor](../wiki/storage.StorageModule#constructor-1)
 
 ### Methods
 
-- [createQueueServiceProvider](../wiki/storage.StorageModule#createqueueserviceprovider)
-- [forRoot](../wiki/storage.StorageModule#forroot)
-- [forRootAsync](../wiki/storage.StorageModule#forrootasync)
+- [createQueueServiceProvider](../wiki/storage.StorageModule#createqueueserviceprovider-1)
+- [forRoot](../wiki/storage.StorageModule#forroot-1)
+- [forRootAsync](../wiki/storage.StorageModule#forrootasync-1)
 
 ## Constructors
 
@@ -60,7 +60,7 @@ export class AppModule {}
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/storage.module.ts#L66)
+[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/storage.module.ts#L66)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/storage.module.ts#L42)
+[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/storage.module.ts#L42)
 
 ___
 
@@ -100,4 +100,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/storage.module.ts#L54)
+[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/storage.module.ts#L54)

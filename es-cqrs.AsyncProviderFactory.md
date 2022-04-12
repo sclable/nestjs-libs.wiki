@@ -12,7 +12,7 @@
 
 ### Methods
 
-- [create](../wiki/es-cqrs.AsyncProviderFactory#create)
+- [create](../wiki/es-cqrs.AsyncProviderFactory#create-1)
 
 ## Methods
 
@@ -26,4 +26,4 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:4](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/async-provider.ts#L4)
+[packages/es-cqrs/src/interfaces/async-provider.ts:4](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/async-provider.ts#L4)

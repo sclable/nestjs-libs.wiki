@@ -5,7 +5,7 @@
 Event interface
 
 In order for the event-store to replay your events implement the `Event` interface and create a constructor according
-to [EventConstructor](../wiki/es-cqrs#eventconstructor), or for conveniency extend the [DefaultEvent](../wiki/es-cqrs.DefaultEvent) class:
+to [EventConstructor](../wiki/es-cqrs#eventconstructor-1), or for conveniency extend the [DefaultEvent](../wiki/es-cqrs.DefaultEvent) class:
 ```typescript
 constructor(
   public readonly aggregateId: string,
@@ -105,13 +105,13 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 ### Properties
 
-- [aggregateId](../wiki/es-cqrs.Event#aggregateid)
-- [aggregateType](../wiki/es-cqrs.Event#aggregatetype)
-- [createdAt](../wiki/es-cqrs.Event#createdat)
-- [customOptions](../wiki/es-cqrs.Event#customoptions)
-- [data](../wiki/es-cqrs.Event#data)
-- [revision](../wiki/es-cqrs.Event#revision)
-- [userId](../wiki/es-cqrs.Event#userid)
+- [aggregateId](../wiki/es-cqrs.Event#aggregateid-1)
+- [aggregateType](../wiki/es-cqrs.Event#aggregatetype-1)
+- [createdAt](../wiki/es-cqrs.Event#createdat-1)
+- [customOptions](../wiki/es-cqrs.Event#customoptions-1)
+- [data](../wiki/es-cqrs.Event#data-1)
+- [revision](../wiki/es-cqrs.Event#revision-1)
+- [userId](../wiki/es-cqrs.Event#userid-1)
 
 ## Properties
 
@@ -121,7 +121,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:96](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/event.ts#L96)
+[packages/es-cqrs/src/interfaces/event.ts:96](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/event.ts#L96)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:97](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/event.ts#L97)
+[packages/es-cqrs/src/interfaces/event.ts:97](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/event.ts#L97)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:99](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/event.ts#L99)
+[packages/es-cqrs/src/interfaces/event.ts:99](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/event.ts#L99)
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:103](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/event.ts#L103)
+[packages/es-cqrs/src/interfaces/event.ts:103](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/event.ts#L103)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:102](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/event.ts#L102)
+[packages/es-cqrs/src/interfaces/event.ts:102](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/event.ts#L102)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:98](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/event.ts#L98)
+[packages/es-cqrs/src/interfaces/event.ts:98](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/event.ts#L98)
 
 ___
 
@@ -181,4 +181,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:100](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/event.ts#L100)
+[packages/es-cqrs/src/interfaces/event.ts:100](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/event.ts#L100)

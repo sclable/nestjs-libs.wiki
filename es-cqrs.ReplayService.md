@@ -41,11 +41,11 @@ run()
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.ReplayService#constructor)
+- [constructor](../wiki/es-cqrs.ReplayService#constructor-1)
 
 ### Methods
 
-- [replay](../wiki/es-cqrs.ReplayService#replay)
+- [replay](../wiki/es-cqrs.ReplayService#replay-1)
 
 ## Constructors
 
@@ -64,7 +64,7 @@ run()
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/event-store/replay.service.ts#L57)
+[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/event-store/replay.service.ts#L57)
 
 ## Methods
 
@@ -86,4 +86,4 @@ run()
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/event-store/replay.service.ts#L68)
+[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/event-store/replay.service.ts#L68)

@@ -6,8 +6,8 @@
 
 ### Methods
 
-- [addConsumer](../wiki/queue.QueueServiceContract#addconsumer)
-- [sendMessage](../wiki/queue.QueueServiceContract#sendmessage)
+- [addConsumer](../wiki/queue.QueueServiceContract#addconsumer-1)
+- [sendMessage](../wiki/queue.QueueServiceContract#sendmessage-1)
 
 ## Methods
 
@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[packages/queue/src/contracts/queue-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/queue/src/contracts/queue-service.contract.ts#L5)
+[packages/queue/src/contracts/queue-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/queue/src/contracts/queue-service.contract.ts#L5)
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-[packages/queue/src/contracts/queue-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/queue/src/contracts/queue-service.contract.ts#L4)
+[packages/queue/src/contracts/queue-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/queue/src/contracts/queue-service.contract.ts#L4)

@@ -12,11 +12,11 @@
 
 ### Constructors
 
-- [constructor](../wiki/auth.MockGuard#constructor)
+- [constructor](../wiki/auth.MockGuard#constructor-1)
 
 ### Methods
 
-- [canActivate](../wiki/auth.MockGuard#canactivate)
+- [canActivate](../wiki/auth.MockGuard#canactivate-1)
 
 ## Constructors
 
@@ -60,4 +60,4 @@ AuthGuard(&#x27;mock&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/guards/mock.guard.ts#L6)
+[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/guards/mock.guard.ts#L6)

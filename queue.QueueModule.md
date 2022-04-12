@@ -6,12 +6,12 @@
 
 ### Constructors
 
-- [constructor](../wiki/queue.QueueModule#constructor)
+- [constructor](../wiki/queue.QueueModule#constructor-1)
 
 ### Methods
 
-- [forRoot](../wiki/queue.QueueModule#forroot)
-- [forRootAsync](../wiki/queue.QueueModule#forrootasync)
+- [forRoot](../wiki/queue.QueueModule#forroot-1)
+- [forRootAsync](../wiki/queue.QueueModule#forrootasync-1)
 
 ## Constructors
 
@@ -37,7 +37,7 @@
 
 #### Defined in
 
-[packages/queue/src/queue.module.ts:19](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/queue/src/queue.module.ts#L19)
+[packages/queue/src/queue.module.ts:19](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/queue/src/queue.module.ts#L19)
 
 ___
 
@@ -57,4 +57,4 @@ ___
 
 #### Defined in
 
-[packages/queue/src/queue.module.ts:40](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/queue/src/queue.module.ts#L40)
+[packages/queue/src/queue.module.ts:40](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/queue/src/queue.module.ts#L40)

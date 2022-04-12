@@ -6,14 +6,14 @@
 
 ### Methods
 
-- [createBucket](../wiki/storage.StorageDriverContract#createbucket)
-- [deleteObject](../wiki/storage.StorageDriverContract#deleteobject)
-- [getDownloadUrl](../wiki/storage.StorageDriverContract#getdownloadurl)
-- [getMetaData](../wiki/storage.StorageDriverContract#getmetadata)
-- [getObject](../wiki/storage.StorageDriverContract#getobject)
-- [getObjectStream](../wiki/storage.StorageDriverContract#getobjectstream)
-- [getUploadUrl](../wiki/storage.StorageDriverContract#getuploadurl)
-- [putObject](../wiki/storage.StorageDriverContract#putobject)
+- [createBucket](../wiki/storage.StorageDriverContract#createbucket-1)
+- [deleteObject](../wiki/storage.StorageDriverContract#deleteobject-1)
+- [getDownloadUrl](../wiki/storage.StorageDriverContract#getdownloadurl-1)
+- [getMetaData](../wiki/storage.StorageDriverContract#getmetadata-1)
+- [getObject](../wiki/storage.StorageDriverContract#getobject-1)
+- [getObjectStream](../wiki/storage.StorageDriverContract#getobjectstream-1)
+- [getUploadUrl](../wiki/storage.StorageDriverContract#getuploadurl-1)
+- [putObject](../wiki/storage.StorageDriverContract#putobject-1)
 
 ## Methods
 
@@ -33,7 +33,7 @@
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/contracts/storage-driver.contract.ts#L8)
+[packages/storage/src/contracts/storage-driver.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/contracts/storage-driver.contract.ts#L8)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:17](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/contracts/storage-driver.contract.ts#L17)
+[packages/storage/src/contracts/storage-driver.contract.ts:17](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/contracts/storage-driver.contract.ts#L17)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:19](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/contracts/storage-driver.contract.ts#L19)
+[packages/storage/src/contracts/storage-driver.contract.ts:19](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/contracts/storage-driver.contract.ts#L19)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:18](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/contracts/storage-driver.contract.ts#L18)
+[packages/storage/src/contracts/storage-driver.contract.ts:18](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/contracts/storage-driver.contract.ts#L18)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:15](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/contracts/storage-driver.contract.ts#L15)
+[packages/storage/src/contracts/storage-driver.contract.ts:15](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/contracts/storage-driver.contract.ts#L15)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:16](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/contracts/storage-driver.contract.ts#L16)
+[packages/storage/src/contracts/storage-driver.contract.ts:16](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/contracts/storage-driver.contract.ts#L16)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:21](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/contracts/storage-driver.contract.ts#L21)
+[packages/storage/src/contracts/storage-driver.contract.ts:21](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/contracts/storage-driver.contract.ts#L21)
 
 ___
 
@@ -184,4 +184,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/contracts/storage-driver.contract.ts#L9)
+[packages/storage/src/contracts/storage-driver.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/contracts/storage-driver.contract.ts#L9)

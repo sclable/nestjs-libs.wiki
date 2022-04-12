@@ -10,17 +10,17 @@ Inject it for
 
 ### Constructors
 
-- [constructor](../wiki/storage.StorageManager#constructor)
+- [constructor](../wiki/storage.StorageManager#constructor-1)
 
 ### Properties
 
-- [disks](../wiki/storage.StorageManager#disks)
+- [disks](../wiki/storage.StorageManager#disks-1)
 
 ### Methods
 
-- [disk](../wiki/storage.StorageManager#disk)
-- [initDisk](../wiki/storage.StorageManager#initdisk)
-- [assertNever](../wiki/storage.StorageManager#assertnever)
+- [disk](../wiki/storage.StorageManager#disk-1)
+- [initDisk](../wiki/storage.StorageManager#initdisk-1)
+- [assertNever](../wiki/storage.StorageManager#assertnever-1)
 
 ## Constructors
 
@@ -37,7 +37,7 @@ Inject it for
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:29](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/storage.manager.ts#L29)
+[packages/storage/src/storage.manager.ts:29](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/storage.manager.ts#L29)
 
 ## Properties
 
@@ -47,7 +47,7 @@ Inject it for
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:24](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/storage.manager.ts#L24)
+[packages/storage/src/storage.manager.ts:24](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/storage.manager.ts#L24)
 
 ## Methods
 
@@ -67,7 +67,7 @@ Inject it for
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:39](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/storage.manager.ts#L39)
+[packages/storage/src/storage.manager.ts:39](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/storage.manager.ts#L39)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:54](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/storage.manager.ts#L54)
+[packages/storage/src/storage.manager.ts:54](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/storage.manager.ts#L54)
 
 ___
 
@@ -107,4 +107,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:35](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/storage/src/storage.manager.ts#L35)
+[packages/storage/src/storage.manager.ts:35](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/storage/src/storage.manager.ts#L35)

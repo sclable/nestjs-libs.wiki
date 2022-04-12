@@ -21,15 +21,15 @@ The rate-limiting is based on the aggregate ID.
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.EventBus#constructor)
+- [constructor](../wiki/es-cqrs.EventBus#constructor-1)
 
 ### Properties
 
-- [limits](../wiki/es-cqrs.EventBus#limits)
+- [limits](../wiki/es-cqrs.EventBus#limits-1)
 
 ### Methods
 
-- [bind](../wiki/es-cqrs.EventBus#bind)
+- [bind](../wiki/es-cqrs.EventBus#bind-1)
 
 ## Constructors
 
@@ -64,7 +64,7 @@ node_modules/@nestjs/cqrs/dist/event-bus.d.ts:14
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
 
 ## Methods
 
@@ -89,4 +89,4 @@ EventBus.bind
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)

@@ -9,7 +9,7 @@
 
 ### Functions
 
-- [createAsyncProviders](../wiki/async-provider#createasyncproviders)
+- [createAsyncProviders](../wiki/async-provider#createasyncproviders-1)
 
 ## Functions
 
@@ -40,4 +40,4 @@ It returns an array of providers because for the `useClass` method an additional
 
 #### Defined in
 
-[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/async-provider/index.ts#L56)
+[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/async-provider/index.ts#L56)

@@ -17,7 +17,7 @@ class OptionsFactory implements EventStoreOptionsFactory {
 
 ### Methods
 
-- [createEventStoreOptions](../wiki/es-cqrs.EventStoreOptionsFactory#createeventstoreoptions)
+- [createEventStoreOptions](../wiki/es-cqrs.EventStoreOptionsFactory#createeventstoreoptions-1)
 
 ## Methods
 
@@ -31,4 +31,4 @@ class OptionsFactory implements EventStoreOptionsFactory {
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/event-store/event-store-options.ts#L36)
+[packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/event-store/event-store-options.ts#L36)

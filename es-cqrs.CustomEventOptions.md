@@ -6,9 +6,9 @@
 
 ### Properties
 
-- [queueById](../wiki/es-cqrs.CustomEventOptions#queuebyid)
-- [skipQueue](../wiki/es-cqrs.CustomEventOptions#skipqueue)
-- [version](../wiki/es-cqrs.CustomEventOptions#version)
+- [queueById](../wiki/es-cqrs.CustomEventOptions#queuebyid-1)
+- [skipQueue](../wiki/es-cqrs.CustomEventOptions#skipqueue-1)
+- [version](../wiki/es-cqrs.CustomEventOptions#version-1)
 
 ## Properties
 
@@ -22,7 +22,7 @@ Useful to group together event-handlers that belong to different aggregates but 
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:7](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/custom-event-options.ts#L7)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:7](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/custom-event-options.ts#L7)
 
 ___
 
@@ -34,7 +34,7 @@ Skip the event-handler from queueing
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:10](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/custom-event-options.ts#L10)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:10](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/custom-event-options.ts#L10)
 
 ___
 
@@ -46,4 +46,4 @@ Version of the event
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:13](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/interfaces/custom-event-options.ts#L13)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:13](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/interfaces/custom-event-options.ts#L13)

@@ -34,17 +34,17 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.DefaultEvent#constructor)
+- [constructor](../wiki/es-cqrs.DefaultEvent#constructor-1)
 
 ### Properties
 
-- [aggregateId](../wiki/es-cqrs.DefaultEvent#aggregateid)
-- [aggregateType](../wiki/es-cqrs.DefaultEvent#aggregatetype)
-- [createdAt](../wiki/es-cqrs.DefaultEvent#createdat)
-- [customOptions](../wiki/es-cqrs.DefaultEvent#customoptions)
-- [data](../wiki/es-cqrs.DefaultEvent#data)
-- [revision](../wiki/es-cqrs.DefaultEvent#revision)
-- [userId](../wiki/es-cqrs.DefaultEvent#userid)
+- [aggregateId](../wiki/es-cqrs.DefaultEvent#aggregateid-1)
+- [aggregateType](../wiki/es-cqrs.DefaultEvent#aggregatetype-1)
+- [createdAt](../wiki/es-cqrs.DefaultEvent#createdat-1)
+- [customOptions](../wiki/es-cqrs.DefaultEvent#customoptions-1)
+- [data](../wiki/es-cqrs.DefaultEvent#data-1)
+- [revision](../wiki/es-cqrs.DefaultEvent#revision-1)
+- [userId](../wiki/es-cqrs.DefaultEvent#userid-1)
 
 ## Constructors
 
@@ -72,7 +72,7 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 #### Defined in
 
-[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/default-event.ts#L17)
+[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/default-event.ts#L17)
 
 ## Properties
 
@@ -82,7 +82,7 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 #### Implementation of
 
-[Event](../wiki/es-cqrs.Event).[aggregateId](../wiki/es-cqrs.Event#aggregateid)
+[Event](../wiki/es-cqrs.Event).[aggregateId](../wiki/es-cqrs.Event#aggregateid-1)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Implementation of
 
-[Event](../wiki/es-cqrs.Event).[aggregateType](../wiki/es-cqrs.Event#aggregatetype)
+[Event](../wiki/es-cqrs.Event).[aggregateType](../wiki/es-cqrs.Event#aggregatetype-1)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Implementation of
 
-[Event](../wiki/es-cqrs.Event).[createdAt](../wiki/es-cqrs.Event#createdat)
+[Event](../wiki/es-cqrs.Event).[createdAt](../wiki/es-cqrs.Event#createdat-1)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Implementation of
 
-[Event](../wiki/es-cqrs.Event).[customOptions](../wiki/es-cqrs.Event#customoptions)
+[Event](../wiki/es-cqrs.Event).[customOptions](../wiki/es-cqrs.Event#customoptions-1)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Implementation of
 
-[Event](../wiki/es-cqrs.Event).[data](../wiki/es-cqrs.Event#data)
+[Event](../wiki/es-cqrs.Event).[data](../wiki/es-cqrs.Event#data-1)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Implementation of
 
-[Event](../wiki/es-cqrs.Event).[revision](../wiki/es-cqrs.Event#revision)
+[Event](../wiki/es-cqrs.Event).[revision](../wiki/es-cqrs.Event#revision-1)
 
 ___
 
@@ -142,4 +142,4 @@ ___
 
 #### Implementation of
 
-[Event](../wiki/es-cqrs.Event).[userId](../wiki/es-cqrs.Event#userid)
+[Event](../wiki/es-cqrs.Event).[userId](../wiki/es-cqrs.Event#userid-1)

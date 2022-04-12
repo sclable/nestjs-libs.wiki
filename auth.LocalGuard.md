@@ -12,11 +12,11 @@
 
 ### Constructors
 
-- [constructor](../wiki/auth.LocalGuard#constructor)
+- [constructor](../wiki/auth.LocalGuard#constructor-1)
 
 ### Methods
 
-- [canActivate](../wiki/auth.LocalGuard#canactivate)
+- [canActivate](../wiki/auth.LocalGuard#canactivate-1)
 
 ## Constructors
 
@@ -60,4 +60,4 @@ AuthGuard(&#x27;local&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/guards/local.guard.ts#L6)
+[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/guards/local.guard.ts#L6)

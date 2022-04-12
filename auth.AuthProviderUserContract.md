@@ -10,11 +10,11 @@
 
 ### Properties
 
-- [email](../wiki/auth.AuthProviderUserContract#email)
-- [externalId](../wiki/auth.AuthProviderUserContract#externalid)
-- [firstName](../wiki/auth.AuthProviderUserContract#firstname)
-- [lastName](../wiki/auth.AuthProviderUserContract#lastname)
-- [username](../wiki/auth.AuthProviderUserContract#username)
+- [email](../wiki/auth.AuthProviderUserContract#email-1)
+- [externalId](../wiki/auth.AuthProviderUserContract#externalid-1)
+- [firstName](../wiki/auth.AuthProviderUserContract#firstname-1)
+- [lastName](../wiki/auth.AuthProviderUserContract#lastname-1)
+- [username](../wiki/auth.AuthProviderUserContract#username-1)
 
 ## Properties
 
@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/auth-provider-user.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/contracts/auth-provider-user.contract.ts#L7)
+[packages/auth/src/contracts/auth-provider-user.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/contracts/auth-provider-user.contract.ts#L7)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/auth-provider-user.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/contracts/auth-provider-user.contract.ts#L6)
+[packages/auth/src/contracts/auth-provider-user.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/contracts/auth-provider-user.contract.ts#L6)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/auth-provider-user.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/contracts/auth-provider-user.contract.ts#L9)
+[packages/auth/src/contracts/auth-provider-user.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/contracts/auth-provider-user.contract.ts#L9)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/auth-provider-user.contract.ts:10](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/contracts/auth-provider-user.contract.ts#L10)
+[packages/auth/src/contracts/auth-provider-user.contract.ts:10](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/contracts/auth-provider-user.contract.ts#L10)
 
 ___
 
@@ -64,4 +64,4 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/auth-provider-user.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/contracts/auth-provider-user.contract.ts#L8)
+[packages/auth/src/contracts/auth-provider-user.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/contracts/auth-provider-user.contract.ts#L8)

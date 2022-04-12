@@ -10,19 +10,19 @@
 
 ### Constructors
 
-- [constructor](../wiki/auth.UserService#constructor)
+- [constructor](../wiki/auth.UserService#constructor-1)
 
 ### Properties
 
-- [users](../wiki/auth.UserService#users)
+- [users](../wiki/auth.UserService#users-1)
 
 ### Methods
 
-- [createFromExternalUserData](../wiki/auth.UserService#createfromexternaluserdata)
-- [getOneByExternalId](../wiki/auth.UserService#getonebyexternalid)
-- [getOneById](../wiki/auth.UserService#getonebyid)
-- [getOneByUsernameAndPassword](../wiki/auth.UserService#getonebyusernameandpassword)
-- [updateFromExternalUserData](../wiki/auth.UserService#updatefromexternaluserdata)
+- [createFromExternalUserData](../wiki/auth.UserService#createfromexternaluserdata-1)
+- [getOneByExternalId](../wiki/auth.UserService#getonebyexternalid-1)
+- [getOneById](../wiki/auth.UserService#getonebyid-1)
+- [getOneByUsernameAndPassword](../wiki/auth.UserService#getonebyusernameandpassword-1)
+- [updateFromExternalUserData](../wiki/auth.UserService#updatefromexternaluserdata-1)
 
 ## Constructors
 
@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:10](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/examples/services/user.service.ts#L10)
+[packages/auth/examples/services/user.service.ts:10](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/examples/services/user.service.ts#L10)
 
 ## Methods
 
@@ -58,11 +58,11 @@
 
 #### Implementation of
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[createFromExternalUserData](../wiki/auth.UserServiceContract#createfromexternaluserdata)
+[UserServiceContract](../wiki/auth.UserServiceContract).[createFromExternalUserData](../wiki/auth.UserServiceContract#createfromexternaluserdata-1)
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/examples/services/user.service.ts#L44)
+[packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/examples/services/user.service.ts#L44)
 
 ___
 
@@ -82,11 +82,11 @@ ___
 
 #### Implementation of
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[getOneByExternalId](../wiki/auth.UserServiceContract#getonebyexternalid)
+[UserServiceContract](../wiki/auth.UserServiceContract).[getOneByExternalId](../wiki/auth.UserServiceContract#getonebyexternalid-1)
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/examples/services/user.service.ts#L31)
+[packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/examples/services/user.service.ts#L31)
 
 ___
 
@@ -106,11 +106,11 @@ ___
 
 #### Implementation of
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[getOneById](../wiki/auth.UserServiceContract#getonebyid)
+[UserServiceContract](../wiki/auth.UserServiceContract).[getOneById](../wiki/auth.UserServiceContract#getonebyid-1)
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/examples/services/user.service.ts#L27)
+[packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/examples/services/user.service.ts#L27)
 
 ___
 
@@ -131,11 +131,11 @@ ___
 
 #### Implementation of
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[getOneByUsernameAndPassword](../wiki/auth.UserServiceContract#getonebyusernameandpassword)
+[UserServiceContract](../wiki/auth.UserServiceContract).[getOneByUsernameAndPassword](../wiki/auth.UserServiceContract#getonebyusernameandpassword-1)
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/examples/services/user.service.ts#L35)
+[packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/examples/services/user.service.ts#L35)
 
 ___
 
@@ -155,8 +155,8 @@ ___
 
 #### Implementation of
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[updateFromExternalUserData](../wiki/auth.UserServiceContract#updatefromexternaluserdata)
+[UserServiceContract](../wiki/auth.UserServiceContract).[updateFromExternalUserData](../wiki/auth.UserServiceContract#updatefromexternaluserdata-1)
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/examples/services/user.service.ts#L51)
+[packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/examples/services/user.service.ts#L51)

@@ -14,11 +14,11 @@ Exception for missing aggregate
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.RevisionConflictException#constructor)
+- [constructor](../wiki/es-cqrs.RevisionConflictException#constructor-1)
 
 ### Properties
 
-- [info](../wiki/es-cqrs.RevisionConflictException#info)
+- [info](../wiki/es-cqrs.RevisionConflictException#info-1)
 
 ## Constructors
 
@@ -34,11 +34,11 @@ Exception for missing aggregate
 
 #### Overrides
 
-[EventStoreException](../wiki/es-cqrs.EventStoreException).[constructor](../wiki/es-cqrs.EventStoreException#constructor)
+[EventStoreException](../wiki/es-cqrs.EventStoreException).[constructor](../wiki/es-cqrs.EventStoreException#constructor-1)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
+[packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
 
 ## Properties
 
@@ -48,4 +48,4 @@ Exception for missing aggregate
 
 #### Inherited from
 
-[EventStoreException](../wiki/es-cqrs.EventStoreException).[info](../wiki/es-cqrs.EventStoreException#info)
+[EventStoreException](../wiki/es-cqrs.EventStoreException).[info](../wiki/es-cqrs.EventStoreException#info-1)

@@ -12,11 +12,11 @@
 
 ### Constructors
 
-- [constructor](../wiki/auth.JwtGuard#constructor)
+- [constructor](../wiki/auth.JwtGuard#constructor-1)
 
 ### Methods
 
-- [canActivate](../wiki/auth.JwtGuard#canactivate)
+- [canActivate](../wiki/auth.JwtGuard#canactivate-1)
 
 ## Constructors
 
@@ -37,7 +37,7 @@ AuthGuard(&#x27;jwt&#x27;).constructor
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/guards/jwt.guard.ts#L10)
+[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/guards/jwt.guard.ts#L10)
 
 ## Methods
 
@@ -61,4 +61,4 @@ AuthGuard(&#x27;jwt&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/5bbde11/packages/auth/src/guards/jwt.guard.ts#L16)
+[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/1e555b5/packages/auth/src/guards/jwt.guard.ts#L16)
