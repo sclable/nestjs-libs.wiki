@@ -36,7 +36,7 @@ AuthGuard(&#x27;keycloak&#x27;).constructor
 
 #### Defined in
 
-[packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/55a520a/packages/auth/src/guards/keycloak.guard.ts#L9)
+[packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/fccf0f0/packages/auth/src/guards/keycloak.guard.ts#L9)
 
 ## Methods
 
@@ -60,4 +60,4 @@ AuthGuard(&#x27;keycloak&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/55a520a/packages/auth/src/guards/keycloak.guard.ts#L12)
+[packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/fccf0f0/packages/auth/src/guards/keycloak.guard.ts#L12)
