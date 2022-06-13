@@ -65,13 +65,13 @@ Example (`imports`): `app.module.ts`
 
 ### Properties
 
-- [inject](../wiki/es-cqrs.EventStoreAsyncOptions#inject-1)
-- [useClass](../wiki/es-cqrs.EventStoreAsyncOptions#useclass-1)
-- [useExisting](../wiki/es-cqrs.EventStoreAsyncOptions#useexisting-1)
+- [inject](../wiki/es-cqrs.EventStoreAsyncOptions#inject)
+- [useClass](../wiki/es-cqrs.EventStoreAsyncOptions#useclass)
+- [useExisting](../wiki/es-cqrs.EventStoreAsyncOptions#useexisting)
 
 ### Methods
 
-- [useFactory](../wiki/es-cqrs.EventStoreAsyncOptions#usefactory-1)
+- [useFactory](../wiki/es-cqrs.EventStoreAsyncOptions#usefactory)
 
 ## Properties
 
@@ -81,7 +81,7 @@ Example (`imports`): `app.module.ts`
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:95](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/event-store-options.ts#L95)
+[packages/es-cqrs/src/event-store/event-store-options.ts:95](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/event-store-options.ts#L95)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:96](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/event-store-options.ts#L96)
+[packages/es-cqrs/src/event-store/event-store-options.ts:96](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/event-store-options.ts#L96)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:97](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/event-store-options.ts#L97)
+[packages/es-cqrs/src/event-store/event-store-options.ts:97](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/event-store-options.ts#L97)
 
 ## Methods
 
@@ -121,4 +121,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:99](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/event-store-options.ts#L99)
+[packages/es-cqrs/src/event-store/event-store-options.ts:99](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/event-store-options.ts#L99)

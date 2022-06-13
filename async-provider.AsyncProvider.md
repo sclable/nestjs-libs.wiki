@@ -20,13 +20,13 @@ ASync provider interface
 
 ### Properties
 
-- [inject](../wiki/async-provider.AsyncProvider#inject-1)
-- [useClass](../wiki/async-provider.AsyncProvider#useclass-1)
-- [useExisting](../wiki/async-provider.AsyncProvider#useexisting-1)
+- [inject](../wiki/async-provider.AsyncProvider#inject)
+- [useClass](../wiki/async-provider.AsyncProvider#useclass)
+- [useExisting](../wiki/async-provider.AsyncProvider#useexisting)
 
 ### Methods
 
-- [useFactory](../wiki/async-provider.AsyncProvider#usefactory-1)
+- [useFactory](../wiki/async-provider.AsyncProvider#usefactory)
 
 ## Properties
 
@@ -36,7 +36,7 @@ ASync provider interface
 
 #### Defined in
 
-[packages/async-provider/index.ts:11](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/async-provider/index.ts#L11)
+[packages/async-provider/index.ts:11](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/async-provider/index.ts#L11)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[packages/async-provider/index.ts:12](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/async-provider/index.ts#L12)
+[packages/async-provider/index.ts:12](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/async-provider/index.ts#L12)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[packages/async-provider/index.ts:13](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/async-provider/index.ts#L13)
+[packages/async-provider/index.ts:13](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/async-provider/index.ts#L13)
 
 ## Methods
 
@@ -76,4 +76,4 @@ ___
 
 #### Defined in
 
-[packages/async-provider/index.ts:15](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/async-provider/index.ts#L15)
+[packages/async-provider/index.ts:15](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/async-provider/index.ts#L15)

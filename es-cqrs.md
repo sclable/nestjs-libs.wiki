@@ -31,20 +31,20 @@
 
 ### Type Aliases
 
-- [AggregateConstructor](../wiki/es-cqrs#aggregateconstructor-1)
-- [Command](../wiki/es-cqrs#command-1)
-- [EventConstructor](../wiki/es-cqrs#eventconstructor-1)
+- [AggregateConstructor](../wiki/es-cqrs#aggregateconstructor)
+- [Command](../wiki/es-cqrs#command)
+- [EventConstructor](../wiki/es-cqrs#eventconstructor)
 
 ### Variables
 
-- [InmemoryEventStoreProvider](../wiki/es-cqrs#inmemoryeventstoreprovider-1)
+- [InmemoryEventStoreProvider](../wiki/es-cqrs#inmemoryeventstoreprovider)
 
 ### Functions
 
-- [EventSourcableAggregate](../wiki/es-cqrs#eventsourcableaggregate-1)
-- [InjectRepository](../wiki/es-cqrs#injectrepository-1)
-- [createAsyncProvider](../wiki/es-cqrs#createasyncprovider-1)
-- [createAsyncProviders](../wiki/es-cqrs#createasyncproviders-1)
+- [EventSourcableAggregate](../wiki/es-cqrs#eventsourcableaggregate)
+- [InjectRepository](../wiki/es-cqrs#injectrepository)
+- [createAsyncProvider](../wiki/es-cqrs#createasyncprovider)
+- [createAsyncProviders](../wiki/es-cqrs#createasyncproviders)
 
 ## Type Aliases
 
@@ -71,7 +71,7 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:94](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/aggregate.ts#L94)
+[packages/es-cqrs/src/aggregate.ts:94](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/aggregate.ts#L94)
 
 ___
 
@@ -120,7 +120,7 @@ export class SomeCommandHandler implements ICommandHandler<AccountNameChangeComm
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/command.ts#L43)
+[packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/command.ts#L43)
 
 ___
 
@@ -148,7 +148,7 @@ Constructor signature used to reconstruct an [Event](../wiki/es-cqrs.Event) inst
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/event.ts#L109)
+[packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/event.ts#L109)
 
 ## Variables
 
@@ -158,7 +158,7 @@ Constructor signature used to reconstruct an [Event](../wiki/es-cqrs.Event) inst
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:98](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L98)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:98](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L98)
 
 ## Functions
 
@@ -172,7 +172,7 @@ Decorator to define events that can affect the aggregate
 
 | Name | Type |
 | :------ | :------ |
-| `...events` | [`EventConstructor`](../wiki/es-cqrs#eventconstructor-1)[] |
+| `...events` | [`EventConstructor`](../wiki/es-cqrs#eventconstructor)[] |
 
 #### Returns
 
@@ -180,7 +180,7 @@ Decorator to define events that can affect the aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts:7](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts#L7)
+[packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts:7](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts#L7)
 
 ___
 
@@ -200,7 +200,7 @@ Aggregate repository injector for command handlers
 
 | Name | Type |
 | :------ | :------ |
-| `aggregate` | [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor-1)<`T`\> |
+| `aggregate` | [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor)<`T`\> |
 
 #### Returns
 
@@ -249,7 +249,7 @@ or symbols as the injection token.
 
 #### Defined in
 
-[packages/es-cqrs/src/decorators/inject-repository.decorator.ts:9](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/decorators/inject-repository.decorator.ts#L9)
+[packages/es-cqrs/src/decorators/inject-repository.decorator.ts:9](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/decorators/inject-repository.decorator.ts#L9)
 
 ___
 
@@ -276,7 +276,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:16](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/async-provider.ts#L16)
+[packages/es-cqrs/src/interfaces/async-provider.ts:16](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/async-provider.ts#L16)
 
 ___
 
@@ -303,4 +303,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:46](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/async-provider.ts#L46)
+[packages/es-cqrs/src/interfaces/async-provider.ts:46](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/async-provider.ts#L46)

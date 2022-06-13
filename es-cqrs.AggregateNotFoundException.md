@@ -14,11 +14,11 @@ Exception for missing aggregate
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.AggregateNotFoundException#constructor-1)
+- [constructor](../wiki/es-cqrs.AggregateNotFoundException#constructor)
 
 ### Properties
 
-- [id](../wiki/es-cqrs.AggregateNotFoundException#id-1)
+- [id](../wiki/es-cqrs.AggregateNotFoundException#id)
 
 ## Constructors
 
@@ -38,7 +38,7 @@ Error.constructor
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
+[packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
 
 ## Properties
 

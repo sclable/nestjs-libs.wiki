@@ -16,8 +16,8 @@ persisting the aggregate by saving its events.
 
 ### Methods
 
-- [find](../wiki/es-cqrs.Repository#find-1)
-- [persist](../wiki/es-cqrs.Repository#persist-1)
+- [find](../wiki/es-cqrs.Repository#find)
+- [persist](../wiki/es-cqrs.Repository#persist)
 
 ## Methods
 
@@ -42,7 +42,7 @@ an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/repository.ts#L43)
+[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/repository.ts#L43)
 
 ___
 
@@ -64,4 +64,4 @@ Persist an aggregate by saving its events
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/repository.ts#L54)
+[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/repository.ts#L54)

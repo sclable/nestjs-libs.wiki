@@ -12,9 +12,9 @@
 
 ### Methods
 
-- [ack](../wiki/queue.QueueMessage#ack-1)
-- [getContent](../wiki/queue.QueueMessage#getcontent-1)
-- [reject](../wiki/queue.QueueMessage#reject-1)
+- [ack](../wiki/queue.QueueMessage#ack)
+- [getContent](../wiki/queue.QueueMessage#getcontent)
+- [reject](../wiki/queue.QueueMessage#reject)
 
 ## Methods
 
@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[packages/queue/src/messages/queue.message.ts:3](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/messages/queue.message.ts#L3)
+[packages/queue/src/messages/queue.message.ts:3](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/messages/queue.message.ts#L3)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[packages/queue/src/messages/queue.message.ts:2](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/messages/queue.message.ts#L2)
+[packages/queue/src/messages/queue.message.ts:2](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/messages/queue.message.ts#L2)
 
 ___
 
@@ -62,4 +62,4 @@ ___
 
 #### Defined in
 
-[packages/queue/src/messages/queue.message.ts:4](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/messages/queue.message.ts#L4)
+[packages/queue/src/messages/queue.message.ts:4](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/messages/queue.message.ts#L4)

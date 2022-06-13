@@ -10,7 +10,7 @@ Implement this factory to provide a custom event-store
 
 ### Methods
 
-- [createEventStore](../wiki/es-cqrs.EventStoreProviderFactory#createeventstore-1)
+- [createEventStore](../wiki/es-cqrs.EventStoreProviderFactory#createeventstore)
 
 ## Methods
 
@@ -34,4 +34,4 @@ Create event-store
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)

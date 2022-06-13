@@ -18,13 +18,13 @@
 
 ### Properties
 
-- [inject](../wiki/es-cqrs.AsyncProvider#inject-1)
-- [useClass](../wiki/es-cqrs.AsyncProvider#useclass-1)
-- [useExisting](../wiki/es-cqrs.AsyncProvider#useexisting-1)
+- [inject](../wiki/es-cqrs.AsyncProvider#inject)
+- [useClass](../wiki/es-cqrs.AsyncProvider#useclass)
+- [useExisting](../wiki/es-cqrs.AsyncProvider#useexisting)
 
 ### Methods
 
-- [useFactory](../wiki/es-cqrs.AsyncProvider#usefactory-1)
+- [useFactory](../wiki/es-cqrs.AsyncProvider#usefactory)
 
 ## Properties
 
@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:9](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/async-provider.ts#L9)
+[packages/es-cqrs/src/interfaces/async-provider.ts:9](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/async-provider.ts#L9)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:10](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/async-provider.ts#L10)
+[packages/es-cqrs/src/interfaces/async-provider.ts:10](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/async-provider.ts#L10)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:11](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/async-provider.ts#L11)
+[packages/es-cqrs/src/interfaces/async-provider.ts:11](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/async-provider.ts#L11)
 
 ## Methods
 
@@ -74,4 +74,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:13](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/interfaces/async-provider.ts#L13)
+[packages/es-cqrs/src/interfaces/async-provider.ts:13](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/interfaces/async-provider.ts#L13)

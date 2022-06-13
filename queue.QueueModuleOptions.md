@@ -6,8 +6,8 @@
 
 ### Properties
 
-- [config](../wiki/queue.QueueModuleOptions#config-1)
-- [type](../wiki/queue.QueueModuleOptions#type-1)
+- [config](../wiki/queue.QueueModuleOptions#config)
+- [type](../wiki/queue.QueueModuleOptions#type)
 
 ## Properties
 
@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[packages/queue/src/interfaces/queue-module-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/interfaces/queue-module-options.interface.ts#L10)
+[packages/queue/src/interfaces/queue-module-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/interfaces/queue-module-options.interface.ts#L10)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[packages/queue/src/interfaces/queue-module-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/interfaces/queue-module-options.interface.ts#L9)
+[packages/queue/src/interfaces/queue-module-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/interfaces/queue-module-options.interface.ts#L9)

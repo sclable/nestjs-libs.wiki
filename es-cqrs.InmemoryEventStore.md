@@ -14,22 +14,22 @@ Simplified version of inmemory wolkenkit-eventstore to demonstrate implementing 
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.InmemoryEventStore#constructor-1)
+- [constructor](../wiki/es-cqrs.InmemoryEventStore#constructor)
 
 ### Properties
 
-- [db](../wiki/es-cqrs.InmemoryEventStore#db-1)
+- [db](../wiki/es-cqrs.InmemoryEventStore#db)
 
 ### Methods
 
-- [close](../wiki/es-cqrs.InmemoryEventStore#close-1)
-- [getEvents](../wiki/es-cqrs.InmemoryEventStore#getevents-1)
-- [getReplay](../wiki/es-cqrs.InmemoryEventStore#getreplay-1)
-- [getReplayCount](../wiki/es-cqrs.InmemoryEventStore#getreplaycount-1)
-- [getSnapshot](../wiki/es-cqrs.InmemoryEventStore#getsnapshot-1)
-- [init](../wiki/es-cqrs.InmemoryEventStore#init-1)
-- [saveEvents](../wiki/es-cqrs.InmemoryEventStore#saveevents-1)
-- [saveSnapshot](../wiki/es-cqrs.InmemoryEventStore#savesnapshot-1)
+- [close](../wiki/es-cqrs.InmemoryEventStore#close)
+- [getEvents](../wiki/es-cqrs.InmemoryEventStore#getevents)
+- [getReplay](../wiki/es-cqrs.InmemoryEventStore#getreplay)
+- [getReplayCount](../wiki/es-cqrs.InmemoryEventStore#getreplaycount)
+- [getSnapshot](../wiki/es-cqrs.InmemoryEventStore#getsnapshot)
+- [init](../wiki/es-cqrs.InmemoryEventStore#init)
+- [saveEvents](../wiki/es-cqrs.InmemoryEventStore#saveevents)
+- [saveSnapshot](../wiki/es-cqrs.InmemoryEventStore#savesnapshot)
 
 ## Constructors
 
@@ -45,7 +45,7 @@ Simplified version of inmemory wolkenkit-eventstore to demonstrate implementing 
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:46](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L46)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:46](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L46)
 
 ## Properties
 
@@ -62,7 +62,7 @@ Simplified version of inmemory wolkenkit-eventstore to demonstrate implementing 
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:45](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L45)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:45](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L45)
 
 ## Methods
 
@@ -78,11 +78,11 @@ Close event-store
 
 #### Implementation of
 
-[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[close](../wiki/es-cqrs.EventStoreProvider#close-1)
+[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[close](../wiki/es-cqrs.EventStoreProvider#close)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:93](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L93)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:93](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L93)
 
 ___
 
@@ -105,11 +105,11 @@ Get events for an aggregate
 
 #### Implementation of
 
-[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[getEvents](../wiki/es-cqrs.EventStoreProvider#getevents-1)
+[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[getEvents](../wiki/es-cqrs.EventStoreProvider#getevents)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:52](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L52)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:52](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L52)
 
 ___
 
@@ -131,11 +131,11 @@ Get events to replay (default is all)
 
 #### Implementation of
 
-[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[getReplay](../wiki/es-cqrs.EventStoreProvider#getreplay-1)
+[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[getReplay](../wiki/es-cqrs.EventStoreProvider#getreplay)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:76](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L76)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:76](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L76)
 
 ___
 
@@ -157,11 +157,11 @@ Get count of events to replay (default is all)
 
 #### Implementation of
 
-[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[getReplayCount](../wiki/es-cqrs.EventStoreProvider#getreplaycount-1)
+[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[getReplayCount](../wiki/es-cqrs.EventStoreProvider#getreplaycount)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:83](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L83)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:83](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L83)
 
 ___
 
@@ -183,11 +183,11 @@ Get the latest snapshot of an aggregate
 
 #### Implementation of
 
-[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[getSnapshot](../wiki/es-cqrs.EventStoreProvider#getsnapshot-1)
+[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[getSnapshot](../wiki/es-cqrs.EventStoreProvider#getsnapshot)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:61](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L61)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:61](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L61)
 
 ___
 
@@ -203,11 +203,11 @@ Init event-store
 
 #### Implementation of
 
-[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[init](../wiki/es-cqrs.EventStoreProvider#init-1)
+[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[init](../wiki/es-cqrs.EventStoreProvider#init)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:90](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L90)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:90](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L90)
 
 ___
 
@@ -231,11 +231,11 @@ Events are accessed through `Aggregate.getUncommittedEvents()`
 
 #### Implementation of
 
-[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[saveEvents](../wiki/es-cqrs.EventStoreProvider#saveevents-1)
+[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[saveEvents](../wiki/es-cqrs.EventStoreProvider#saveevents)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:57](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L57)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:57](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L57)
 
 ___
 
@@ -257,8 +257,8 @@ Save a snapshot of an aggregate
 
 #### Implementation of
 
-[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[saveSnapshot](../wiki/es-cqrs.EventStoreProvider#savesnapshot-1)
+[EventStoreProvider](../wiki/es-cqrs.EventStoreProvider).[saveSnapshot](../wiki/es-cqrs.EventStoreProvider#savesnapshot)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:67](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L67)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:67](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L67)

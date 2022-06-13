@@ -12,12 +12,12 @@
 
 ### Constructors
 
-- [constructor](../wiki/auth.LocalAuthModule#constructor-1)
+- [constructor](../wiki/auth.LocalAuthModule#constructor)
 
 ### Methods
 
-- [forRootAsync](../wiki/auth.LocalAuthModule#forrootasync-1)
-- [getUserServiceProvider](../wiki/auth.LocalAuthModule#getuserserviceprovider-1)
+- [forRootAsync](../wiki/auth.LocalAuthModule#forrootasync)
+- [getUserServiceProvider](../wiki/auth.LocalAuthModule#getuserserviceprovider)
 
 ## Constructors
 
@@ -48,7 +48,7 @@ AuthModule.constructor
 
 #### Defined in
 
-[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/modules/local-auth.module.ts#L17)
+[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/modules/local-auth.module.ts#L17)
 
 ___
 
@@ -66,4 +66,4 @@ AuthModule.getUserServiceProvider
 
 #### Defined in
 
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/modules/auth.module.ts#L9)
+[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/modules/auth.module.ts#L9)

@@ -18,7 +18,7 @@
 
 ### Variables
 
-- [QUEUE\_SERVICE](../wiki/queue#queue_service-1)
+- [QUEUE\_SERVICE](../wiki/queue#queue_service)
 
 ## Variables
 
@@ -28,4 +28,4 @@
 
 #### Defined in
 
-[packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/constants.ts#L1)
+[packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/constants.ts#L1)

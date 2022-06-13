@@ -16,11 +16,11 @@ General exception for event store related errors
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.EventStoreException#constructor-1)
+- [constructor](../wiki/es-cqrs.EventStoreException#constructor)
 
 ### Properties
 
-- [info](../wiki/es-cqrs.EventStoreException#info-1)
+- [info](../wiki/es-cqrs.EventStoreException#info)
 
 ## Constructors
 
@@ -41,7 +41,7 @@ Error.constructor
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
 
 ## Properties
 

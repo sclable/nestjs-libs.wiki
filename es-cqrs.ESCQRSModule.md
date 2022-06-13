@@ -109,13 +109,13 @@ export class MyModule {}
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.ESCQRSModule#constructor-1)
+- [constructor](../wiki/es-cqrs.ESCQRSModule#constructor)
 
 ### Methods
 
-- [forFeature](../wiki/es-cqrs.ESCQRSModule#forfeature-1)
-- [forRoot](../wiki/es-cqrs.ESCQRSModule#forroot-1)
-- [forRootAsync](../wiki/es-cqrs.ESCQRSModule#forrootasync-1)
+- [forFeature](../wiki/es-cqrs.ESCQRSModule#forfeature)
+- [forRoot](../wiki/es-cqrs.ESCQRSModule#forroot)
+- [forRootAsync](../wiki/es-cqrs.ESCQRSModule#forrootasync)
 
 ## Constructors
 
@@ -139,7 +139,7 @@ export class MyModule {}
 
 | Name | Type |
 | :------ | :------ |
-| `aggregates` | [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor-1)<`T`\>[] |
+| `aggregates` | [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor)<`T`\>[] |
 
 #### Returns
 
@@ -147,7 +147,7 @@ export class MyModule {}
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/es-cqrs.module.ts#L143)
+[packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/es-cqrs.module.ts#L143)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/es-cqrs.module.ts#L123)
+[packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/es-cqrs.module.ts#L123)
 
 ___
 
@@ -189,4 +189,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/es-cqrs.module.ts#L133)
+[packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/es-cqrs.module.ts#L133)

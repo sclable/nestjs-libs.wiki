@@ -6,10 +6,10 @@
 
 ### Enumeration Members
 
-- [AZURE\_SERVICE\_BUS](../wiki/queue.QueueType#azure_service_bus-1)
-- [DUMMY](../wiki/queue.QueueType#dummy-1)
-- [INMEMORY](../wiki/queue.QueueType#inmemory-1)
-- [RABBITMQ](../wiki/queue.QueueType#rabbitmq-1)
+- [AZURE\_SERVICE\_BUS](../wiki/queue.QueueType#azure_service_bus)
+- [DUMMY](../wiki/queue.QueueType#dummy)
+- [INMEMORY](../wiki/queue.QueueType#inmemory)
+- [RABBITMQ](../wiki/queue.QueueType#rabbitmq)
 
 ## Enumeration Members
 
@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[packages/queue/src/enums/queue-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/enums/queue-type.enum.ts#L5)
+[packages/queue/src/enums/queue-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/enums/queue-type.enum.ts#L5)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[packages/queue/src/enums/queue-type.enum.ts:2](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/enums/queue-type.enum.ts#L2)
+[packages/queue/src/enums/queue-type.enum.ts:2](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/enums/queue-type.enum.ts#L2)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[packages/queue/src/enums/queue-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/enums/queue-type.enum.ts#L3)
+[packages/queue/src/enums/queue-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/enums/queue-type.enum.ts#L3)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[packages/queue/src/enums/queue-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/queue/src/enums/queue-type.enum.ts#L4)
+[packages/queue/src/enums/queue-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/queue/src/enums/queue-type.enum.ts#L4)

@@ -12,12 +12,12 @@
 
 ### Constructors
 
-- [constructor](../wiki/auth.KeycloakAuthModule#constructor-1)
+- [constructor](../wiki/auth.KeycloakAuthModule#constructor)
 
 ### Methods
 
-- [forRootAsync](../wiki/auth.KeycloakAuthModule#forrootasync-1)
-- [getUserServiceProvider](../wiki/auth.KeycloakAuthModule#getuserserviceprovider-1)
+- [forRootAsync](../wiki/auth.KeycloakAuthModule#forrootasync)
+- [getUserServiceProvider](../wiki/auth.KeycloakAuthModule#getuserserviceprovider)
 
 ## Constructors
 
@@ -48,7 +48,7 @@ AuthModule.constructor
 
 #### Defined in
 
-[packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/modules/keycloak-auth.module.ts#L18)
+[packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/modules/keycloak-auth.module.ts#L18)
 
 ___
 
@@ -66,4 +66,4 @@ AuthModule.getUserServiceProvider
 
 #### Defined in
 
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/modules/auth.module.ts#L9)
+[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/modules/auth.module.ts#L9)

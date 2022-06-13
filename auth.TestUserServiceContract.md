@@ -18,12 +18,12 @@
 
 ### Methods
 
-- [createFromExternalUserData](../wiki/auth.TestUserServiceContract#createfromexternaluserdata-1)
-- [getOneByExternalId](../wiki/auth.TestUserServiceContract#getonebyexternalid-1)
-- [getOneById](../wiki/auth.TestUserServiceContract#getonebyid-1)
-- [getOneByUsernameAndPassword](../wiki/auth.TestUserServiceContract#getonebyusernameandpassword-1)
-- [getTestUser](../wiki/auth.TestUserServiceContract#gettestuser-1)
-- [updateFromExternalUserData](../wiki/auth.TestUserServiceContract#updatefromexternaluserdata-1)
+- [createFromExternalUserData](../wiki/auth.TestUserServiceContract#createfromexternaluserdata)
+- [getOneByExternalId](../wiki/auth.TestUserServiceContract#getonebyexternalid)
+- [getOneById](../wiki/auth.TestUserServiceContract#getonebyid)
+- [getOneByUsernameAndPassword](../wiki/auth.TestUserServiceContract#getonebyusernameandpassword)
+- [getTestUser](../wiki/auth.TestUserServiceContract#gettestuser)
+- [updateFromExternalUserData](../wiki/auth.TestUserServiceContract#updatefromexternaluserdata)
 
 ## Methods
 
@@ -43,11 +43,11 @@
 
 #### Inherited from
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[createFromExternalUserData](../wiki/auth.UserServiceContract#createfromexternaluserdata-1)
+[UserServiceContract](../wiki/auth.UserServiceContract).[createFromExternalUserData](../wiki/auth.UserServiceContract#createfromexternaluserdata)
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/contracts/user-service.contract.ts#L11)
+[packages/auth/src/contracts/user-service.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/contracts/user-service.contract.ts#L11)
 
 ___
 
@@ -67,11 +67,11 @@ ___
 
 #### Inherited from
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[getOneByExternalId](../wiki/auth.UserServiceContract#getonebyexternalid-1)
+[UserServiceContract](../wiki/auth.UserServiceContract).[getOneByExternalId](../wiki/auth.UserServiceContract#getonebyexternalid)
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/contracts/user-service.contract.ts#L6)
+[packages/auth/src/contracts/user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/contracts/user-service.contract.ts#L6)
 
 ___
 
@@ -91,11 +91,11 @@ ___
 
 #### Inherited from
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[getOneById](../wiki/auth.UserServiceContract#getonebyid-1)
+[UserServiceContract](../wiki/auth.UserServiceContract).[getOneById](../wiki/auth.UserServiceContract#getonebyid)
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/contracts/user-service.contract.ts#L5)
+[packages/auth/src/contracts/user-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/contracts/user-service.contract.ts#L5)
 
 ___
 
@@ -116,11 +116,11 @@ ___
 
 #### Inherited from
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[getOneByUsernameAndPassword](../wiki/auth.UserServiceContract#getonebyusernameandpassword-1)
+[UserServiceContract](../wiki/auth.UserServiceContract).[getOneByUsernameAndPassword](../wiki/auth.UserServiceContract#getonebyusernameandpassword)
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/contracts/user-service.contract.ts#L7)
+[packages/auth/src/contracts/user-service.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/contracts/user-service.contract.ts#L7)
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/contracts/test-user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/contracts/test-user-service.contract.ts#L6)
+[packages/auth/src/contracts/test-user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/contracts/test-user-service.contract.ts#L6)
 
 ___
 
@@ -154,8 +154,8 @@ ___
 
 #### Inherited from
 
-[UserServiceContract](../wiki/auth.UserServiceContract).[updateFromExternalUserData](../wiki/auth.UserServiceContract#updatefromexternaluserdata-1)
+[UserServiceContract](../wiki/auth.UserServiceContract).[updateFromExternalUserData](../wiki/auth.UserServiceContract#updatefromexternaluserdata)
 
 #### Defined in
 
-[packages/auth/src/contracts/user-service.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/auth/src/contracts/user-service.contract.ts#L12)
+[packages/auth/src/contracts/user-service.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/auth/src/contracts/user-service.contract.ts#L12)

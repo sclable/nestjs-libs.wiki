@@ -16,17 +16,17 @@ Implement a handler for this event to know when the replay actually finishes
 
 ### Constructors
 
-- [constructor](../wiki/es-cqrs.ReplayFinished#constructor-1)
+- [constructor](../wiki/es-cqrs.ReplayFinished#constructor)
 
 ### Properties
 
-- [aggregateId](../wiki/es-cqrs.ReplayFinished#aggregateid-1)
-- [aggregateType](../wiki/es-cqrs.ReplayFinished#aggregatetype-1)
-- [createdAt](../wiki/es-cqrs.ReplayFinished#createdat-1)
-- [customOptions](../wiki/es-cqrs.ReplayFinished#customoptions-1)
-- [data](../wiki/es-cqrs.ReplayFinished#data-1)
-- [revision](../wiki/es-cqrs.ReplayFinished#revision-1)
-- [userId](../wiki/es-cqrs.ReplayFinished#userid-1)
+- [aggregateId](../wiki/es-cqrs.ReplayFinished#aggregateid)
+- [aggregateType](../wiki/es-cqrs.ReplayFinished#aggregatetype)
+- [createdAt](../wiki/es-cqrs.ReplayFinished#createdat)
+- [customOptions](../wiki/es-cqrs.ReplayFinished#customoptions)
+- [data](../wiki/es-cqrs.ReplayFinished#data)
+- [revision](../wiki/es-cqrs.ReplayFinished#revision)
+- [userId](../wiki/es-cqrs.ReplayFinished#userid)
 
 ## Constructors
 
@@ -48,11 +48,11 @@ Implement a handler for this event to know when the replay actually finishes
 
 #### Inherited from
 
-[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[constructor](../wiki/es-cqrs.DefaultEvent#constructor-1)
+[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[constructor](../wiki/es-cqrs.DefaultEvent#constructor)
 
 #### Defined in
 
-[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/a46d7e3/packages/es-cqrs/src/default-event.ts#L17)
+[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/default-event.ts#L17)
 
 ## Properties
 
@@ -62,7 +62,7 @@ Implement a handler for this event to know when the replay actually finishes
 
 #### Inherited from
 
-[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[aggregateId](../wiki/es-cqrs.DefaultEvent#aggregateid-1)
+[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[aggregateId](../wiki/es-cqrs.DefaultEvent#aggregateid)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Inherited from
 
-[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[aggregateType](../wiki/es-cqrs.DefaultEvent#aggregatetype-1)
+[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[aggregateType](../wiki/es-cqrs.DefaultEvent#aggregatetype)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Inherited from
 
-[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[createdAt](../wiki/es-cqrs.DefaultEvent#createdat-1)
+[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[createdAt](../wiki/es-cqrs.DefaultEvent#createdat)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Inherited from
 
-[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[customOptions](../wiki/es-cqrs.DefaultEvent#customoptions-1)
+[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[customOptions](../wiki/es-cqrs.DefaultEvent#customoptions)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Inherited from
 
-[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[data](../wiki/es-cqrs.DefaultEvent#data-1)
+[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[data](../wiki/es-cqrs.DefaultEvent#data)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Inherited from
 
-[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[revision](../wiki/es-cqrs.DefaultEvent#revision-1)
+[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[revision](../wiki/es-cqrs.DefaultEvent#revision)
 
 ___
 
@@ -122,4 +122,4 @@ ___
 
 #### Inherited from
 
-[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[userId](../wiki/es-cqrs.DefaultEvent#userid-1)
+[DefaultEvent](../wiki/es-cqrs.DefaultEvent).[userId](../wiki/es-cqrs.DefaultEvent#userid)
