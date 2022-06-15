@@ -50,7 +50,7 @@ EventBus<Event\>.constructor
 
 #### Defined in
 
-node_modules/@nestjs/cqrs/dist/event-bus.d.ts:14
+packages/es-cqrs/node_modules/@nestjs/cqrs/dist/event-bus.d.ts:15
 
 ## Properties
 
@@ -64,20 +64,20 @@ node_modules/@nestjs/cqrs/dist/event-bus.d.ts:14
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/3691664/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
 
 ## Methods
 
 ### bind
 
-▸ **bind**(`handler`, `name`): `void`
+▸ **bind**(`handler`, `id`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `handler` | `IEventHandler`<[`Event`](../wiki/es-cqrs.Event)\> |
-| `name` | `string` |
+| `id` | `string` |
 
 #### Returns
 
@@ -89,4 +89,4 @@ EventBus.bind
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/ec325fd/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/3691664/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)
