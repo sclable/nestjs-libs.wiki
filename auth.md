@@ -28,6 +28,7 @@
 
 - [LocalAuth](../wiki/auth#localauth)
 - [Public](../wiki/auth#public)
+- [RequestUser](../wiki/auth#requestuser)
 
 ## Functions
 
@@ -41,7 +42,7 @@
 
 #### Defined in
 
-[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/4105554/packages/auth/src/decorators/local-auth.decorator.ts#L4)
+[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/bd9037d/packages/auth/src/decorators/local-auth.decorator.ts#L4)
 
 ___
 
@@ -55,4 +56,24 @@ ___
 
 #### Defined in
 
-[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/4105554/packages/auth/src/decorators/public.decorator.ts#L4)
+[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/bd9037d/packages/auth/src/decorators/public.decorator.ts#L4)
+
+___
+
+### RequestUser
+
+▸ **RequestUser**(...`dataOrPipes`): `ParameterDecorator`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `...dataOrPipes` | `any`[] |
+
+#### Returns
+
+`ParameterDecorator`
+
+#### Defined in
+
+[packages/auth/src/decorators/user.decorator.ts:3](https://github.com/sclable/nestjs-libs/blob/bd9037d/packages/auth/src/decorators/user.decorator.ts#L3)
