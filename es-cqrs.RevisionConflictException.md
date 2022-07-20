@@ -2,6 +2,8 @@
 
 [es-cqrs](../wiki/es-cqrs).RevisionConflictException
 
+Exception for missing aggregate
+
 ## Hierarchy
 
 - [`EventStoreException`](../wiki/es-cqrs.EventStoreException)
@@ -36,7 +38,7 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
+[packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
 
 ## Properties
 
@@ -50,4 +52,4 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)

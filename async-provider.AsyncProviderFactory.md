@@ -2,6 +2,8 @@
 
 [async-provider](../wiki/async-provider).AsyncProviderFactory
 
+For defineing a provider with `useClass` or `useExisting` the provider must implement this interface
+
 ## Type parameters
 
 | Name |
@@ -26,4 +28,4 @@
 
 #### Defined in
 
-[packages/async-provider/index.ts:5](https://github.com/sclable/nestjs-libs/blob/6672929/packages/async-provider/index.ts#L5)
+[packages/async-provider/index.ts:5](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/async-provider/index.ts#L5)

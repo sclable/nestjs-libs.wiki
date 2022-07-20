@@ -2,6 +2,34 @@
 
 [storage](../wiki/storage).StorageModule
 
+The main module
+In the root module import `StorageModule.forRootAsync()`. The module only accepts async configuration options
+so provide a factory for getting the configuration.
+
+Example: `app.module.ts`
+```typescript
+import { Module } from '@nestjs/common'
+import { ConfigService } from '@nestjs/config'
+import { StorageModule, StorageModuleOptions, StorageType } from '@sclable/nestjs-storage'
+
+@Module({
+  imports: [
+    // ...
+    StorageModule.forRootAsync({
+      useFactory: (config: ConfigService) => ({
+        ...config.get<StorageModuleOptions>('storage', {
+          defaultDriver: StorageType.DUMMY,
+          config: {},
+        }),
+      }),
+      inject: [ConfigService],
+    }),
+    // ...
+  ],
+})
+export class AppModule {}
+```
+
 ## Table of contents
 
 ### Constructors
@@ -32,7 +60,7 @@
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/storage.module.ts#L66)
+[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/storage/src/storage.module.ts#L66)
 
 ___
 
@@ -52,7 +80,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/storage.module.ts#L42)
+[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/storage/src/storage.module.ts#L42)
 
 ___
 
@@ -72,4 +100,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/storage.module.ts#L54)
+[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/storage/src/storage.module.ts#L54)

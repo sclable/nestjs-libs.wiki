@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/6672929/packages/auth/src/decorators/local-auth.decorator.ts#L4)
+[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/auth/src/decorators/local-auth.decorator.ts#L4)
 
 ___
 
@@ -56,13 +56,15 @@ ___
 
 #### Defined in
 
-[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/6672929/packages/auth/src/decorators/public.decorator.ts#L4)
+[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/auth/src/decorators/public.decorator.ts#L4)
 
 ___
 
 ### RequestUser
 
 ▸ **RequestUser**(...`dataOrPipes`): `ParameterDecorator`
+
+Defines HTTP route param decorator
 
 #### Parameters
 

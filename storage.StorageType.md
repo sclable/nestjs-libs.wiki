@@ -2,6 +2,8 @@
 
 [storage](../wiki/storage).StorageType
 
+Supported storage types
+
 ## Table of contents
 
 ### Enumeration Members
@@ -15,38 +17,38 @@
 
 ### AZURE
 
-• **AZURE**
+• **AZURE** = ``"azure-blob-storage"``
 
 #### Defined in
 
-[packages/storage/src/enums/storage-type.enum.ts:6](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/enums/storage-type.enum.ts#L6)
+[packages/storage/src/enums/storage-type.enum.ts:6](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/storage/src/enums/storage-type.enum.ts#L6)
 
 ___
 
 ### DUMMY
 
-• **DUMMY**
+• **DUMMY** = ``"dummy"``
 
 #### Defined in
 
-[packages/storage/src/enums/storage-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/enums/storage-type.enum.ts#L3)
+[packages/storage/src/enums/storage-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/storage/src/enums/storage-type.enum.ts#L3)
 
 ___
 
 ### LOCAL
 
-• **LOCAL**
+• **LOCAL** = ``"local"``
 
 #### Defined in
 
-[packages/storage/src/enums/storage-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/enums/storage-type.enum.ts#L4)
+[packages/storage/src/enums/storage-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/storage/src/enums/storage-type.enum.ts#L4)
 
 ___
 
 ### MINIO
 
-• **MINIO**
+• **MINIO** = ``"minio"``
 
 #### Defined in
 
-[packages/storage/src/enums/storage-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/enums/storage-type.enum.ts#L5)
+[packages/storage/src/enums/storage-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/storage/src/enums/storage-type.enum.ts#L5)

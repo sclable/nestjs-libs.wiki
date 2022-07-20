@@ -2,6 +2,10 @@
 
 [es-cqrs](../wiki/es-cqrs).ReplayOptions
 
+Options to filter replayable events
+
+Filters are applied with AND between them
+
 ## Table of contents
 
 ### Properties
@@ -25,7 +29,7 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:11](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L11)
+[packages/es-cqrs/src/event-store/replay-options.ts:11](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L11)
 
 ___
 
@@ -35,7 +39,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:12](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L12)
+[packages/es-cqrs/src/event-store/replay-options.ts:12](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L12)
 
 ___
 
@@ -45,7 +49,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:17](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L17)
+[packages/es-cqrs/src/event-store/replay-options.ts:17](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L17)
 
 ___
 
@@ -53,9 +57,11 @@ ___
 
 • `Optional` **fromDate**: `Date`
 
+Minimun date is epoch, filter is expected to be inclusive
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:19](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L19)
+[packages/es-cqrs/src/event-store/replay-options.ts:19](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L19)
 
 ___
 
@@ -63,9 +69,11 @@ ___
 
 • `Optional` **fromPosition**: `number`
 
+Minimun position is 1, filter is expected to be inclusive
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:8](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L8)
+[packages/es-cqrs/src/event-store/replay-options.ts:8](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L8)
 
 ___
 
@@ -73,9 +81,11 @@ ___
 
 • `Optional` **fromRevision**: `number`
 
+Minimun revision is 1, filter is expected to be inclusive
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:14](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L14)
+[packages/es-cqrs/src/event-store/replay-options.ts:14](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L14)
 
 ___
 
@@ -83,9 +93,13 @@ ___
 
 • `Optional` **pagingSize**: `number`
 
+If paging size is not given, the default is 1000
+
+Please choose a number suitable for your application and DB
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:27](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L27)
+[packages/es-cqrs/src/event-store/replay-options.ts:27](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L27)
 
 ___
 
@@ -93,9 +107,11 @@ ___
 
 • `Optional` **toDate**: `Date`
 
+Maximum date is now, filter is expected to be inclusive
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:21](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L21)
+[packages/es-cqrs/src/event-store/replay-options.ts:21](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L21)
 
 ___
 
@@ -103,9 +119,11 @@ ___
 
 • `Optional` **toPosition**: `number`
 
+Maximum position is MAX_INT, filter is expected to be inclusive
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:10](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L10)
+[packages/es-cqrs/src/event-store/replay-options.ts:10](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L10)
 
 ___
 
@@ -113,6 +131,8 @@ ___
 
 • `Optional` **toRevision**: `number`
 
+Maximum revision is MAX_INT, filter is expected to be inclusive
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay-options.ts:16](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/replay-options.ts#L16)
+[packages/es-cqrs/src/event-store/replay-options.ts:16](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/es-cqrs/src/event-store/replay-options.ts#L16)

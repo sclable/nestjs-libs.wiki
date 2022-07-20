@@ -17,6 +17,14 @@
 
 ▸ **createAsyncProviders**<`T`\>(`provider`, `token`): `Provider`[]
 
+Creates an async provider
+
+It returns an array of providers because for the `useClass` method an additional provider need to be created
+
+**`Typeparam`**
+
+T type of the object provided by this provider
+
 #### Type parameters
 
 | Name |
@@ -25,10 +33,10 @@
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `provider` | [`AsyncProvider`](../wiki/async-provider.AsyncProvider)<`T`\> |
-| `token` | `string` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `provider` | [`AsyncProvider`](../wiki/async-provider.AsyncProvider)<`T`\> | an async provider |
+| `token` | `string` | token for the provider (use this token with the `@Inject(<token>)` decorator) |
 
 #### Returns
 
@@ -36,4 +44,4 @@
 
 #### Defined in
 
-[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/6672929/packages/async-provider/index.ts#L56)
+[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/async-provider/index.ts#L56)

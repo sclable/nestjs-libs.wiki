@@ -2,6 +2,8 @@
 
 [async-provider](../wiki/async-provider).AsyncProvider
 
+ASync provider interface
+
 ## Type parameters
 
 | Name |
@@ -31,7 +33,7 @@
 
 #### Defined in
 
-[packages/async-provider/index.ts:11](https://github.com/sclable/nestjs-libs/blob/6672929/packages/async-provider/index.ts#L11)
+[packages/async-provider/index.ts:11](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/async-provider/index.ts#L11)
 
 ___
 
@@ -41,7 +43,7 @@ ___
 
 #### Defined in
 
-[packages/async-provider/index.ts:12](https://github.com/sclable/nestjs-libs/blob/6672929/packages/async-provider/index.ts#L12)
+[packages/async-provider/index.ts:12](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/async-provider/index.ts#L12)
 
 ___
 
@@ -51,7 +53,7 @@ ___
 
 #### Defined in
 
-[packages/async-provider/index.ts:13](https://github.com/sclable/nestjs-libs/blob/6672929/packages/async-provider/index.ts#L13)
+[packages/async-provider/index.ts:13](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/async-provider/index.ts#L13)
 
 ___
 
@@ -75,4 +77,4 @@ ___
 
 #### Defined in
 
-[packages/async-provider/index.ts:15](https://github.com/sclable/nestjs-libs/blob/6672929/packages/async-provider/index.ts#L15)
+[packages/async-provider/index.ts:15](https://github.com/sclable/nestjs-libs/blob/de9c75a/packages/async-provider/index.ts#L15)
