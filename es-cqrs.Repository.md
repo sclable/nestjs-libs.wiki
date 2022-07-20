@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/repository.ts#L43)
+[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/repository.ts#L43)
 
 ___
 
@@ -54,4 +54,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/repository.ts#L54)
+[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/repository.ts#L54)

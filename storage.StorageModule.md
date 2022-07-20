@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/storage/src/storage.module.ts#L66)
+[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/storage.module.ts#L66)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/storage/src/storage.module.ts#L42)
+[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/storage.module.ts#L42)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/storage/src/storage.module.ts#L54)
+[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/storage.module.ts#L54)

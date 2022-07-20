@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:7](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/custom-event-options.ts#L7)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:7](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/interfaces/custom-event-options.ts#L7)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:10](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/custom-event-options.ts#L10)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:10](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/interfaces/custom-event-options.ts#L10)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:13](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/custom-event-options.ts#L13)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:13](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/interfaces/custom-event-options.ts#L13)

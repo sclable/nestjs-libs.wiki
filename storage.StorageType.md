@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[packages/storage/src/enums/storage-type.enum.ts:6](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/storage/src/enums/storage-type.enum.ts#L6)
+[packages/storage/src/enums/storage-type.enum.ts:6](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/enums/storage-type.enum.ts#L6)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/enums/storage-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/storage/src/enums/storage-type.enum.ts#L3)
+[packages/storage/src/enums/storage-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/enums/storage-type.enum.ts#L3)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/enums/storage-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/storage/src/enums/storage-type.enum.ts#L4)
+[packages/storage/src/enums/storage-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/enums/storage-type.enum.ts#L4)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/enums/storage-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/storage/src/enums/storage-type.enum.ts#L5)
+[packages/storage/src/enums/storage-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/6672929/packages/storage/src/enums/storage-type.enum.ts#L5)

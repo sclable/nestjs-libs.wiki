@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:20](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/event-store/event-store-options.ts#L20)
+[packages/es-cqrs/src/event-store/event-store-options.ts:20](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/event-store-options.ts#L20)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:15](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/event-store/event-store-options.ts#L15)
+[packages/es-cqrs/src/event-store/event-store-options.ts:15](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/event-store-options.ts#L15)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:10](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/event-store/event-store-options.ts#L10)
+[packages/es-cqrs/src/event-store/event-store-options.ts:10](https://github.com/sclable/nestjs-libs/blob/6672929/packages/es-cqrs/src/event-store/event-store-options.ts#L10)
