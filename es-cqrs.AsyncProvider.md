@@ -21,9 +21,6 @@
 - [inject](../wiki/es-cqrs.AsyncProvider#inject)
 - [useClass](../wiki/es-cqrs.AsyncProvider#useclass)
 - [useExisting](../wiki/es-cqrs.AsyncProvider#useexisting)
-
-### Methods
-
 - [useFactory](../wiki/es-cqrs.AsyncProvider#usefactory)
 
 ## Properties
@@ -34,7 +31,7 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:9](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/interfaces/async-provider.ts#L9)
+[packages/es-cqrs/src/interfaces/async-provider.ts:9](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/async-provider.ts#L9)
 
 ___
 
@@ -44,7 +41,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:10](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/interfaces/async-provider.ts#L10)
+[packages/es-cqrs/src/interfaces/async-provider.ts:10](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/async-provider.ts#L10)
 
 ___
 
@@ -54,24 +51,28 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:11](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/interfaces/async-provider.ts#L11)
+[packages/es-cqrs/src/interfaces/async-provider.ts:11](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/async-provider.ts#L11)
 
-## Methods
+___
 
 ### useFactory
 
-▸ `Optional` **useFactory**(...`args`): `T` \| `Promise`<`T`\>
+• `Optional` **useFactory**: (...`args`: `any`[]) => `T` \| `Promise`<`T`\>
 
-#### Parameters
+#### Type declaration
+
+▸ (...`args`): `T` \| `Promise`<`T`\>
+
+##### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `...args` | `any`[] |
 
-#### Returns
+##### Returns
 
 `T` \| `Promise`<`T`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:13](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/interfaces/async-provider.ts#L13)
+[packages/es-cqrs/src/interfaces/async-provider.ts:13](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/async-provider.ts#L13)

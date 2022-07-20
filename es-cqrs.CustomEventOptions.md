@@ -16,13 +16,9 @@
 
 • `Optional` **queueById**: `string`
 
-Custom ID to use for the event-handler queue
-
-Useful to group together event-handlers that belong to different aggregates but depend on each other
-
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:7](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/interfaces/custom-event-options.ts#L7)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:7](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/custom-event-options.ts#L7)
 
 ___
 
@@ -30,11 +26,9 @@ ___
 
 • `Optional` **skipQueue**: `boolean`
 
-Skip the event-handler from queueing
-
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:10](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/interfaces/custom-event-options.ts#L10)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:10](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/custom-event-options.ts#L10)
 
 ___
 
@@ -42,8 +36,6 @@ ___
 
 • `Optional` **version**: `number`
 
-Version of the event
-
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/custom-event-options.ts:13](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/interfaces/custom-event-options.ts#L13)
+[packages/es-cqrs/src/interfaces/custom-event-options.ts:13](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/custom-event-options.ts#L13)

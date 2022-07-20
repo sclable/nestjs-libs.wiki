@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/3358506/packages/auth/src/decorators/local-auth.decorator.ts#L4)
+[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/auth/src/decorators/local-auth.decorator.ts#L4)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/3358506/packages/auth/src/decorators/public.decorator.ts#L4)
+[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/auth/src/decorators/public.decorator.ts#L4)
 
 ___
 
@@ -76,4 +76,4 @@ ___
 
 #### Defined in
 
-[packages/auth/src/decorators/user.decorator.ts:3](https://github.com/sclable/nestjs-libs/blob/3358506/packages/auth/src/decorators/user.decorator.ts#L3)
+node_modules/@nestjs/common/decorators/http/create-route-param-metadata.decorator.d.ts:10

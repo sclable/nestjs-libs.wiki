@@ -2,8 +2,6 @@
 
 [es-cqrs](../wiki/es-cqrs).AggregateNotFoundException
 
-Exception for missing aggregate
-
 ## Hierarchy
 
 - `Error`
@@ -38,10 +36,14 @@ Error.constructor
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
+[packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
 
 ## Properties
 
 ### id
 
 • `Readonly` **id**: `string`
+
+#### Defined in
+
+[packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)

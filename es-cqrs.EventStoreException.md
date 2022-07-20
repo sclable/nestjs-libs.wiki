@@ -2,8 +2,6 @@
 
 [es-cqrs](../wiki/es-cqrs).EventStoreException
 
-General exception for event store related errors
-
 ## Hierarchy
 
 - `Error`
@@ -41,10 +39,14 @@ Error.constructor
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
 
 ## Properties
 
 ### info
 
 • `Readonly` **info**: `EventStoreExceptionInfo`
+
+#### Defined in
+
+[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)

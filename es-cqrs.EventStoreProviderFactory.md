@@ -2,10 +2,6 @@
 
 [es-cqrs](../wiki/es-cqrs).EventStoreProviderFactory
 
-EventStore provider factory
-
-Implement this factory to provide a custom event-store
-
 ## Table of contents
 
 ### Methods
@@ -18,15 +14,13 @@ Implement this factory to provide a custom event-store
 
 ▸ **createEventStore**(`options`, `logger`, `eventRegistry`): `Promise`<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\>
 
-Create event-store
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `options` | [`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions) | event-store options |
-| `logger` | `Logger` | nestjs logger |
-| `eventRegistry` | `EventRegistry` | register for event constructors |
+| Name | Type |
+| :------ | :------ |
+| `options` | [`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions) |
+| `logger` | `Logger` |
+| `eventRegistry` | `EventRegistry` |
 
 #### Returns
 
@@ -34,4 +28,4 @@ Create event-store
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)

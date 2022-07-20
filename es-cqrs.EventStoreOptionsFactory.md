@@ -2,17 +2,6 @@
 
 [es-cqrs](../wiki/es-cqrs).EventStoreOptionsFactory
 
-Implement this factory interface to create a options for the event store
-
-Example:
-```typescript
-class OptionsFactory implements EventStoreOptionsFactory {
-  public async createEventStoreOptions() {
-    return { logging: true }
-  }
-}
-```
-
 ## Table of contents
 
 ### Methods
@@ -31,4 +20,4 @@ class OptionsFactory implements EventStoreOptionsFactory {
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/event-store/event-store-options.ts#L36)
+[packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/event-store/event-store-options.ts#L36)

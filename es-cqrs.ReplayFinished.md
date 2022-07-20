@@ -2,10 +2,6 @@
 
 [es-cqrs](../wiki/es-cqrs).ReplayFinished
 
-Last event appended to replay list
-
-Implement a handler for this event to know when the replay actually finishes
-
 ## Hierarchy
 
 - [`DefaultEvent`](../wiki/es-cqrs.DefaultEvent)<`Record`<`string`, `never`\>\>
@@ -52,7 +48,7 @@ Implement a handler for this event to know when the replay actually finishes
 
 #### Defined in
 
-[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/3358506/packages/es-cqrs/src/default-event.ts#L17)
+[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/default-event.ts#L17)
 
 ## Properties
 
@@ -64,6 +60,10 @@ Implement a handler for this event to know when the replay actually finishes
 
 [DefaultEvent](../wiki/es-cqrs.DefaultEvent).[aggregateId](../wiki/es-cqrs.DefaultEvent#aggregateid)
 
+#### Defined in
+
+[packages/es-cqrs/src/default-event.ts:18](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/default-event.ts#L18)
+
 ___
 
 ### aggregateType
@@ -73,6 +73,10 @@ ___
 #### Inherited from
 
 [DefaultEvent](../wiki/es-cqrs.DefaultEvent).[aggregateType](../wiki/es-cqrs.DefaultEvent#aggregatetype)
+
+#### Defined in
+
+[packages/es-cqrs/src/default-event.ts:19](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/default-event.ts#L19)
 
 ___
 
@@ -84,6 +88,10 @@ ___
 
 [DefaultEvent](../wiki/es-cqrs.DefaultEvent).[createdAt](../wiki/es-cqrs.DefaultEvent#createdat)
 
+#### Defined in
+
+[packages/es-cqrs/src/default-event.ts:21](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/default-event.ts#L21)
+
 ___
 
 ### customOptions
@@ -93,6 +101,10 @@ ___
 #### Inherited from
 
 [DefaultEvent](../wiki/es-cqrs.DefaultEvent).[customOptions](../wiki/es-cqrs.DefaultEvent#customoptions)
+
+#### Defined in
+
+[packages/es-cqrs/src/default-event.ts:24](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/default-event.ts#L24)
 
 ___
 
@@ -104,6 +116,10 @@ ___
 
 [DefaultEvent](../wiki/es-cqrs.DefaultEvent).[data](../wiki/es-cqrs.DefaultEvent#data)
 
+#### Defined in
+
+[packages/es-cqrs/src/default-event.ts:23](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/default-event.ts#L23)
+
 ___
 
 ### revision
@@ -114,6 +130,10 @@ ___
 
 [DefaultEvent](../wiki/es-cqrs.DefaultEvent).[revision](../wiki/es-cqrs.DefaultEvent#revision)
 
+#### Defined in
+
+[packages/es-cqrs/src/default-event.ts:20](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/default-event.ts#L20)
+
 ___
 
 ### userId
@@ -123,3 +143,7 @@ ___
 #### Inherited from
 
 [DefaultEvent](../wiki/es-cqrs.DefaultEvent).[userId](../wiki/es-cqrs.DefaultEvent#userid)
+
+#### Defined in
+
+[packages/es-cqrs/src/default-event.ts:22](https://github.com/sclable/nestjs-libs/blob/40b1489/packages/es-cqrs/src/default-event.ts#L22)
