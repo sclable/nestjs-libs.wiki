@@ -46,7 +46,7 @@ an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/4239a60/packages/es-cqrs/src/repository.ts#L43)
+[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/1ac1655/packages/es-cqrs/src/repository.ts#L43)
 
 ___
 
@@ -68,4 +68,4 @@ Persist an aggregate by saving its events
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/4239a60/packages/es-cqrs/src/repository.ts#L54)
+[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/1ac1655/packages/es-cqrs/src/repository.ts#L54)
