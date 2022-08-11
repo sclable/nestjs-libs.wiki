@@ -26,4 +26,4 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:4](https://github.com/sclable/nestjs-libs/blob/deb038e/packages/es-cqrs/src/interfaces/async-provider.ts#L4)
+[packages/es-cqrs/src/interfaces/async-provider.ts:4](https://github.com/sclable/nestjs-libs/blob/6d03bf5/packages/es-cqrs/src/interfaces/async-provider.ts#L4)
