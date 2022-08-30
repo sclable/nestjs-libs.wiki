@@ -60,4 +60,4 @@ AuthGuard(&#x27;local&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/e2bd2bc/packages/auth/src/guards/local.guard.ts#L6)
+[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/d68eb0e/packages/auth/src/guards/local.guard.ts#L6)
