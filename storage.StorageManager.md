@@ -15,6 +15,8 @@ Inject it for
 ### Properties
 
 - [disks](../wiki/storage.StorageManager#disks)
+- [queueService](../wiki/storage.StorageManager#queueservice)
+- [storageModuleOptions](../wiki/storage.StorageManager#storagemoduleoptions)
 
 ### Methods
 
@@ -37,7 +39,7 @@ Inject it for
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:29](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/storage/src/storage.manager.ts#L29)
+[packages/storage/src/storage.manager.ts:29](https://github.com/sclable/nestjs-libs/blob/0892968/packages/storage/src/storage.manager.ts#L29)
 
 ## Properties
 
@@ -47,7 +49,27 @@ Inject it for
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:24](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/storage/src/storage.manager.ts#L24)
+[packages/storage/src/storage.manager.ts:24](https://github.com/sclable/nestjs-libs/blob/0892968/packages/storage/src/storage.manager.ts#L24)
+
+___
+
+### queueService
+
+• `Private` `Readonly` **queueService**: `QueueServiceContract`
+
+#### Defined in
+
+[packages/storage/src/storage.manager.ts:32](https://github.com/sclable/nestjs-libs/blob/0892968/packages/storage/src/storage.manager.ts#L32)
+
+___
+
+### storageModuleOptions
+
+• `Private` `Readonly` **storageModuleOptions**: [`StorageModuleOptions`](../wiki/storage.StorageModuleOptions)
+
+#### Defined in
+
+[packages/storage/src/storage.manager.ts:31](https://github.com/sclable/nestjs-libs/blob/0892968/packages/storage/src/storage.manager.ts#L31)
 
 ## Methods
 
@@ -67,7 +89,7 @@ Inject it for
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:39](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/storage/src/storage.manager.ts#L39)
+[packages/storage/src/storage.manager.ts:39](https://github.com/sclable/nestjs-libs/blob/0892968/packages/storage/src/storage.manager.ts#L39)
 
 ___
 
@@ -87,7 +109,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:54](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/storage/src/storage.manager.ts#L54)
+[packages/storage/src/storage.manager.ts:54](https://github.com/sclable/nestjs-libs/blob/0892968/packages/storage/src/storage.manager.ts#L54)
 
 ___
 
@@ -107,4 +129,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:35](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/storage/src/storage.manager.ts#L35)
+[packages/storage/src/storage.manager.ts:35](https://github.com/sclable/nestjs-libs/blob/0892968/packages/storage/src/storage.manager.ts#L35)

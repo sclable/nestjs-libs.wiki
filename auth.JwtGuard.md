@@ -14,6 +14,11 @@
 
 - [constructor](../wiki/auth.JwtGuard#constructor)
 
+### Properties
+
+- [localGuard](../wiki/auth.JwtGuard#localguard)
+- [reflector](../wiki/auth.JwtGuard#reflector)
+
 ### Methods
 
 - [canActivate](../wiki/auth.JwtGuard#canactivate)
@@ -37,7 +42,27 @@ AuthGuard(&#x27;jwt&#x27;).constructor
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/guards/jwt.guard.ts#L10)
+[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/guards/jwt.guard.ts#L10)
+
+## Properties
+
+### localGuard
+
+• `Private` `Readonly` **localGuard**: [`LocalGuard`](../wiki/auth.LocalGuard)
+
+#### Defined in
+
+[packages/auth/src/guards/jwt.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/guards/jwt.guard.ts#L12)
+
+___
+
+### reflector
+
+• `Private` `Readonly` **reflector**: `Reflector`
+
+#### Defined in
+
+[packages/auth/src/guards/jwt.guard.ts:11](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/guards/jwt.guard.ts#L11)
 
 ## Methods
 
@@ -61,4 +86,4 @@ AuthGuard(&#x27;jwt&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/guards/jwt.guard.ts#L16)
+[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/guards/jwt.guard.ts#L16)

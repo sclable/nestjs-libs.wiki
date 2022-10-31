@@ -23,6 +23,7 @@
 ### Properties
 
 - [jwtService](../wiki/auth.LocalAuthService#jwtservice)
+- [userService](../wiki/auth.LocalAuthService#userservice)
 
 ### Methods
 
@@ -60,7 +61,7 @@ AuthService&lt;UserType\&gt;.constructor
 
 #### Defined in
 
-[packages/auth/src/services/local-auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/local-auth.service.ts#L12)
+[packages/auth/src/services/local-auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/local-auth.service.ts#L12)
 
 ## Properties
 
@@ -74,7 +75,17 @@ AuthService.jwtService
 
 #### Defined in
 
-[packages/auth/src/services/local-auth.service.ts:14](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/local-auth.service.ts#L14)
+[packages/auth/src/services/local-auth.service.ts:14](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/local-auth.service.ts#L14)
+
+___
+
+### userService
+
+• `Private` `Readonly` **userService**: [`UserServiceContract`](../wiki/auth.UserServiceContract)<`UserType`\>
+
+#### Defined in
+
+[packages/auth/src/services/local-auth.service.ts:13](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/local-auth.service.ts#L13)
 
 ## Methods
 
@@ -98,7 +109,7 @@ AuthService.addToBlacklist
 
 #### Defined in
 
-[packages/auth/src/services/auth.service.ts:38](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/auth.service.ts#L38)
+[packages/auth/src/services/auth.service.ts:38](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/auth.service.ts#L38)
 
 ___
 
@@ -122,7 +133,7 @@ AuthService.decodeAuthorizationHeaderToken
 
 #### Defined in
 
-[packages/auth/src/services/auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/auth.service.ts#L21)
+[packages/auth/src/services/auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/auth.service.ts#L21)
 
 ___
 
@@ -142,7 +153,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/services/local-auth.service.ts:23](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/local-auth.service.ts#L23)
+[packages/auth/src/services/local-auth.service.ts:23](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/local-auth.service.ts#L23)
 
 ___
 
@@ -166,7 +177,7 @@ AuthService.getApplicationUser
 
 #### Defined in
 
-[packages/auth/src/services/local-auth.service.ts:35](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/local-auth.service.ts#L35)
+[packages/auth/src/services/local-auth.service.ts:35](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/local-auth.service.ts#L35)
 
 ___
 
@@ -190,7 +201,7 @@ AuthService.isBlackListed
 
 #### Defined in
 
-[packages/auth/src/services/auth.service.ts:34](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/auth.service.ts#L34)
+[packages/auth/src/services/auth.service.ts:34](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/auth.service.ts#L34)
 
 ___
 
@@ -214,7 +225,7 @@ AuthService.isValid
 
 #### Defined in
 
-[packages/auth/src/services/auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/auth.service.ts#L25)
+[packages/auth/src/services/auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/auth.service.ts#L25)
 
 ___
 
@@ -235,7 +246,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/services/local-auth.service.ts:19](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/local-auth.service.ts#L19)
+[packages/auth/src/services/local-auth.service.ts:19](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/local-auth.service.ts#L19)
 
 ___
 
@@ -260,4 +271,4 @@ AuthService.userDataChanged
 
 #### Defined in
 
-[packages/auth/src/services/auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/services/auth.service.ts#L12)
+[packages/auth/src/services/auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/services/auth.service.ts#L12)

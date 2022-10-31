@@ -14,6 +14,10 @@
 
 - [constructor](../wiki/auth.KeycloakGuard#constructor)
 
+### Properties
+
+- [reflector](../wiki/auth.KeycloakGuard#reflector)
+
 ### Methods
 
 - [canActivate](../wiki/auth.KeycloakGuard#canactivate)
@@ -36,7 +40,17 @@ AuthGuard(&#x27;keycloak&#x27;).constructor
 
 #### Defined in
 
-[packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/guards/keycloak.guard.ts#L9)
+[packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/guards/keycloak.guard.ts#L9)
+
+## Properties
+
+### reflector
+
+• `Private` `Readonly` **reflector**: `Reflector`
+
+#### Defined in
+
+[packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/guards/keycloak.guard.ts#L9)
 
 ## Methods
 
@@ -60,4 +74,4 @@ AuthGuard(&#x27;keycloak&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/auth/src/guards/keycloak.guard.ts#L12)
+[packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/0892968/packages/auth/src/guards/keycloak.guard.ts#L12)

@@ -18,10 +18,46 @@ T an [Aggregate](../wiki/es-cqrs.Aggregate)
 
 ## Table of contents
 
+### Properties
+
+- [aggregateType](../wiki/es-cqrs.Repository#aggregatetype)
+- [eventStore](../wiki/es-cqrs.Repository#eventstore)
+- [publisher](../wiki/es-cqrs.Repository#publisher)
+
 ### Methods
 
 - [find](../wiki/es-cqrs.Repository#find)
 - [persist](../wiki/es-cqrs.Repository#persist)
+
+## Properties
+
+### aggregateType
+
+• `Private` `Readonly` **aggregateType**: [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor)<`T`\>
+
+#### Defined in
+
+[packages/es-cqrs/src/repository.ts:27](https://github.com/sclable/nestjs-libs/blob/0892968/packages/es-cqrs/src/repository.ts#L27)
+
+___
+
+### eventStore
+
+• `Private` `Readonly` **eventStore**: [`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)
+
+#### Defined in
+
+[packages/es-cqrs/src/repository.ts:29](https://github.com/sclable/nestjs-libs/blob/0892968/packages/es-cqrs/src/repository.ts#L29)
+
+___
+
+### publisher
+
+• `Private` `Readonly` **publisher**: `EventPublisher`<[`Event`](../wiki/es-cqrs.Event)\>
+
+#### Defined in
+
+[packages/es-cqrs/src/repository.ts:28](https://github.com/sclable/nestjs-libs/blob/0892968/packages/es-cqrs/src/repository.ts#L28)
 
 ## Methods
 
@@ -46,7 +82,7 @@ an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/es-cqrs/src/repository.ts#L43)
+[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/0892968/packages/es-cqrs/src/repository.ts#L43)
 
 ___
 
@@ -68,4 +104,4 @@ Persist an aggregate by saving its events
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/05efe2d/packages/es-cqrs/src/repository.ts#L54)
+[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/0892968/packages/es-cqrs/src/repository.ts#L54)
