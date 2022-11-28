@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:11](https://github.com/sclable/nestjs-libs/blob/b6729c7/packages/auth/src/interfaces/auth-modul-options.interface.ts#L11)
+[packages/auth/src/interfaces/auth-modul-options.interface.ts:11](https://github.com/sclable/nestjs-libs/blob/95fbee3/packages/auth/src/interfaces/auth-modul-options.interface.ts#L11)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/b6729c7/packages/auth/src/interfaces/auth-modul-options.interface.ts#L10)
+[packages/auth/src/interfaces/auth-modul-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/95fbee3/packages/auth/src/interfaces/auth-modul-options.interface.ts#L10)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:4](https://github.com/sclable/nestjs-libs/blob/b6729c7/packages/auth/src/interfaces/auth-modul-options.interface.ts#L4)
+[packages/auth/src/interfaces/auth-modul-options.interface.ts:4](https://github.com/sclable/nestjs-libs/blob/95fbee3/packages/auth/src/interfaces/auth-modul-options.interface.ts#L4)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/b6729c7/packages/auth/src/interfaces/auth-modul-options.interface.ts#L9)
+[packages/auth/src/interfaces/auth-modul-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/95fbee3/packages/auth/src/interfaces/auth-modul-options.interface.ts#L9)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:8](https://github.com/sclable/nestjs-libs/blob/b6729c7/packages/auth/src/interfaces/auth-modul-options.interface.ts#L8)
+[packages/auth/src/interfaces/auth-modul-options.interface.ts:8](https://github.com/sclable/nestjs-libs/blob/95fbee3/packages/auth/src/interfaces/auth-modul-options.interface.ts#L8)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:7](https://github.com/sclable/nestjs-libs/blob/b6729c7/packages/auth/src/interfaces/auth-modul-options.interface.ts#L7)
+[packages/auth/src/interfaces/auth-modul-options.interface.ts:7](https://github.com/sclable/nestjs-libs/blob/95fbee3/packages/auth/src/interfaces/auth-modul-options.interface.ts#L7)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:6](https://github.com/sclable/nestjs-libs/blob/b6729c7/packages/auth/src/interfaces/auth-modul-options.interface.ts#L6)
+[packages/auth/src/interfaces/auth-modul-options.interface.ts:6](https://github.com/sclable/nestjs-libs/blob/95fbee3/packages/auth/src/interfaces/auth-modul-options.interface.ts#L6)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:5](https://github.com/sclable/nestjs-libs/blob/b6729c7/packages/auth/src/interfaces/auth-modul-options.interface.ts#L5)
+[packages/auth/src/interfaces/auth-modul-options.interface.ts:5](https://github.com/sclable/nestjs-libs/blob/95fbee3/packages/auth/src/interfaces/auth-modul-options.interface.ts#L5)
