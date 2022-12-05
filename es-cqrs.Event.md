@@ -121,7 +121,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:96](https://github.com/sclable/nestjs-libs/blob/3e12005/packages/es-cqrs/src/interfaces/event.ts#L96)
+[packages/es-cqrs/src/interfaces/event.ts:96](https://github.com/sclable/nestjs-libs/blob/bb5c6b5/packages/es-cqrs/src/interfaces/event.ts#L96)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:97](https://github.com/sclable/nestjs-libs/blob/3e12005/packages/es-cqrs/src/interfaces/event.ts#L97)
+[packages/es-cqrs/src/interfaces/event.ts:97](https://github.com/sclable/nestjs-libs/blob/bb5c6b5/packages/es-cqrs/src/interfaces/event.ts#L97)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:99](https://github.com/sclable/nestjs-libs/blob/3e12005/packages/es-cqrs/src/interfaces/event.ts#L99)
+[packages/es-cqrs/src/interfaces/event.ts:99](https://github.com/sclable/nestjs-libs/blob/bb5c6b5/packages/es-cqrs/src/interfaces/event.ts#L99)
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:103](https://github.com/sclable/nestjs-libs/blob/3e12005/packages/es-cqrs/src/interfaces/event.ts#L103)
+[packages/es-cqrs/src/interfaces/event.ts:103](https://github.com/sclable/nestjs-libs/blob/bb5c6b5/packages/es-cqrs/src/interfaces/event.ts#L103)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:102](https://github.com/sclable/nestjs-libs/blob/3e12005/packages/es-cqrs/src/interfaces/event.ts#L102)
+[packages/es-cqrs/src/interfaces/event.ts:102](https://github.com/sclable/nestjs-libs/blob/bb5c6b5/packages/es-cqrs/src/interfaces/event.ts#L102)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:98](https://github.com/sclable/nestjs-libs/blob/3e12005/packages/es-cqrs/src/interfaces/event.ts#L98)
+[packages/es-cqrs/src/interfaces/event.ts:98](https://github.com/sclable/nestjs-libs/blob/bb5c6b5/packages/es-cqrs/src/interfaces/event.ts#L98)
 
 ___
 
@@ -181,4 +181,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:100](https://github.com/sclable/nestjs-libs/blob/3e12005/packages/es-cqrs/src/interfaces/event.ts#L100)
+[packages/es-cqrs/src/interfaces/event.ts:100](https://github.com/sclable/nestjs-libs/blob/bb5c6b5/packages/es-cqrs/src/interfaces/event.ts#L100)

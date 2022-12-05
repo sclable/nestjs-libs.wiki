@@ -22,7 +22,7 @@
 
 ### constructor
 
-• **new LocalGuard**(...`args`)
+• **new LocalGuard**(`...args`)
 
 #### Parameters
 
@@ -60,4 +60,4 @@ AuthGuard(&#x27;local&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/3e12005/packages/auth/src/guards/local.guard.ts#L6)
+[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/bb5c6b5/packages/auth/src/guards/local.guard.ts#L6)
