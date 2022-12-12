@@ -48,7 +48,7 @@ AuthModule.constructor
 
 #### Defined in
 
-[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/f0dd1ef/packages/auth/src/modules/local-auth.module.ts#L17)
+[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/221d0cf/packages/auth/src/modules/local-auth.module.ts#L17)
 
 ___
 
@@ -66,4 +66,4 @@ AuthModule.getUserServiceProvider
 
 #### Defined in
 
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/f0dd1ef/packages/auth/src/modules/auth.module.ts#L9)
+[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/221d0cf/packages/auth/src/modules/auth.module.ts#L9)
