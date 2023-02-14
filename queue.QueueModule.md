@@ -37,7 +37,7 @@
 
 #### Defined in
 
-[packages/queue/src/queue.module.ts:19](https://github.com/sclable/nestjs-libs/blob/3484f38/packages/queue/src/queue.module.ts#L19)
+[packages/queue/src/queue.module.ts:19](https://github.com/sclable/nestjs-libs/blob/21f71d8/packages/queue/src/queue.module.ts#L19)
 
 ___
 
@@ -57,4 +57,4 @@ ___
 
 #### Defined in
 
-[packages/queue/src/queue.module.ts:40](https://github.com/sclable/nestjs-libs/blob/3484f38/packages/queue/src/queue.module.ts#L40)
+[packages/queue/src/queue.module.ts:40](https://github.com/sclable/nestjs-libs/blob/21f71d8/packages/queue/src/queue.module.ts#L40)
