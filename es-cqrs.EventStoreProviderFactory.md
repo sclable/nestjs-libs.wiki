@@ -34,4 +34,4 @@ Create event-store
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/19aabf6/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/46b8f21/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)

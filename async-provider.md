@@ -44,4 +44,4 @@ T type of the object provided by this provider
 
 #### Defined in
 
-[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/19aabf6/packages/async-provider/index.ts#L56)
+[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/46b8f21/packages/async-provider/index.ts#L56)
