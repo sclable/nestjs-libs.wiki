@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/87684f1/packages/auth/src/decorators/local-auth.decorator.ts#L4)
+[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/9d42267/packages/auth/src/decorators/local-auth.decorator.ts#L4)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/87684f1/packages/auth/src/decorators/public.decorator.ts#L4)
+[packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/9d42267/packages/auth/src/decorators/public.decorator.ts#L4)
 
 ___
 
