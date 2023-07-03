@@ -37,7 +37,7 @@ T an [[Aggregate]]
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:27](https://github.com/sclable/nestjs-libs/blob/c7e4682/packages/es-cqrs/src/repository.ts#L27)
+[packages/es-cqrs/src/repository.ts:27](https://github.com/sclable/nestjs-libs/blob/727e4e4/packages/es-cqrs/src/repository.ts#L27)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:29](https://github.com/sclable/nestjs-libs/blob/c7e4682/packages/es-cqrs/src/repository.ts#L29)
+[packages/es-cqrs/src/repository.ts:29](https://github.com/sclable/nestjs-libs/blob/727e4e4/packages/es-cqrs/src/repository.ts#L29)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:28](https://github.com/sclable/nestjs-libs/blob/c7e4682/packages/es-cqrs/src/repository.ts#L28)
+[packages/es-cqrs/src/repository.ts:28](https://github.com/sclable/nestjs-libs/blob/727e4e4/packages/es-cqrs/src/repository.ts#L28)
 
 ## Methods
 
@@ -82,7 +82,7 @@ an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/c7e4682/packages/es-cqrs/src/repository.ts#L43)
+[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/727e4e4/packages/es-cqrs/src/repository.ts#L43)
 
 ___
 
@@ -104,4 +104,4 @@ Persist an aggregate by saving its events
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/c7e4682/packages/es-cqrs/src/repository.ts#L54)
+[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/727e4e4/packages/es-cqrs/src/repository.ts#L54)
