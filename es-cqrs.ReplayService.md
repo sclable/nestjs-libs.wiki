@@ -71,7 +71,7 @@ run()
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/f699900/packages/es-cqrs/src/event-store/replay.service.ts#L57)
+[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/9d60ff0/packages/es-cqrs/src/event-store/replay.service.ts#L57)
 
 ## Properties
 
@@ -81,7 +81,7 @@ run()
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:59](https://github.com/sclable/nestjs-libs/blob/f699900/packages/es-cqrs/src/event-store/replay.service.ts#L59)
+[packages/es-cqrs/src/event-store/replay.service.ts:59](https://github.com/sclable/nestjs-libs/blob/9d60ff0/packages/es-cqrs/src/event-store/replay.service.ts#L59)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:58](https://github.com/sclable/nestjs-libs/blob/f699900/packages/es-cqrs/src/event-store/replay.service.ts#L58)
+[packages/es-cqrs/src/event-store/replay.service.ts:58](https://github.com/sclable/nestjs-libs/blob/9d60ff0/packages/es-cqrs/src/event-store/replay.service.ts#L58)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:60](https://github.com/sclable/nestjs-libs/blob/f699900/packages/es-cqrs/src/event-store/replay.service.ts#L60)
+[packages/es-cqrs/src/event-store/replay.service.ts:60](https://github.com/sclable/nestjs-libs/blob/9d60ff0/packages/es-cqrs/src/event-store/replay.service.ts#L60)
 
 ___
 
@@ -111,17 +111,13 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:61](https://github.com/sclable/nestjs-libs/blob/f699900/packages/es-cqrs/src/event-store/replay.service.ts#L61)
+[packages/es-cqrs/src/event-store/replay.service.ts:61](https://github.com/sclable/nestjs-libs/blob/9d60ff0/packages/es-cqrs/src/event-store/replay.service.ts#L61)
 
 ## Methods
 
 ### replay
 
 ▸ **replay**(`replayOptions?`): `Promise`<`number`\>
-
-**`Retuns`**
-
-number of events replayed
 
 #### Parameters
 
@@ -133,6 +129,10 @@ number of events replayed
 
 `Promise`<`number`\>
 
+**`Retuns`**
+
+number of events replayed
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/f699900/packages/es-cqrs/src/event-store/replay.service.ts#L68)
+[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/9d60ff0/packages/es-cqrs/src/event-store/replay.service.ts#L68)

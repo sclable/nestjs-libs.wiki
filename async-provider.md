@@ -21,10 +21,6 @@ Creates an async provider
 
 It returns an array of providers because for the `useClass` method an additional provider need to be created
 
-**`Typeparam`**
-
-T type of the object provided by this provider
-
 #### Type parameters
 
 | Name |
@@ -42,6 +38,10 @@ T type of the object provided by this provider
 
 `Provider`[]
 
+**`Typeparam`**
+
+T type of the object provided by this provider
+
 #### Defined in
 
-[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/f699900/packages/async-provider/index.ts#L56)
+[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/9d60ff0/packages/async-provider/index.ts#L56)
