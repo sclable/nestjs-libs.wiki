@@ -28,4 +28,4 @@
 
 #### Defined in
 
-[packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/0a51af7/packages/queue/src/constants.ts#L1)
+[packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/bac25fd/packages/queue/src/constants.ts#L1)
