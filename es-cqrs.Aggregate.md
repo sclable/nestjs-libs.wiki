@@ -76,7 +76,7 @@ export class AccountAggregate extends Aggregate {
 
 ### constructor
 
-• **new Aggregate**(`id`, `userId`)
+• **new Aggregate**(`id`, `userId`): [`Aggregate`](../wiki/es-cqrs.Aggregate)
 
 #### Parameters
 
@@ -85,13 +85,17 @@ export class AccountAggregate extends Aggregate {
 | `id` | `string` |
 | `userId` | `string` |
 
+#### Returns
+
+[`Aggregate`](../wiki/es-cqrs.Aggregate)
+
 #### Overrides
 
 AggregateRoot&lt;Event\&gt;.constructor
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/aggregate.ts#L51)
+[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/aggregate.ts#L51)
 
 ## Properties
 
@@ -105,7 +109,7 @@ EventSourcedAggregate.id
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/aggregate.ts#L51)
+[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/aggregate.ts#L51)
 
 ___
 
@@ -119,7 +123,7 @@ EventSourcedAggregate.revision
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/aggregate.ts#L49)
+[packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/aggregate.ts#L49)
 
 ___
 
@@ -133,7 +137,7 @@ EventSourcedAggregate.userId
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/aggregate.ts#L51)
+[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/aggregate.ts#L51)
 
 ## Methods
 
@@ -158,13 +162,13 @@ AggregateRoot.apply
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:59](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/aggregate.ts#L59)
+[packages/es-cqrs/src/aggregate.ts:59](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/aggregate.ts#L59)
 
 ___
 
 ### applyEvent
 
-▸ `Protected` **applyEvent**<`T`\>(`event`, `data`): `void`
+▸ **applyEvent**<`T`\>(`event`, `data`): `void`
 
 Apply event helper
 
@@ -193,7 +197,7 @@ T event data type
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:83](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/aggregate.ts#L83)
+[packages/es-cqrs/src/aggregate.ts:83](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/aggregate.ts#L83)
 
 ___
 
@@ -211,7 +215,7 @@ AggregateRoot.getUncommittedEvents
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:55](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/aggregate.ts#L55)
+[packages/es-cqrs/src/aggregate.ts:55](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/aggregate.ts#L55)
 
 ___
 
@@ -227,4 +231,4 @@ an incremented revision for events
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:70](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/aggregate.ts#L70)
+[packages/es-cqrs/src/aggregate.ts:70](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/aggregate.ts#L70)

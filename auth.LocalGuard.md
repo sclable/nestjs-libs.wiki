@@ -22,13 +22,17 @@
 
 ### constructor
 
-• **new LocalGuard**(`...args`)
+• **new LocalGuard**(`...args`): [`LocalGuard`](../wiki/auth.LocalGuard)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `...args` | `any`[] |
+
+#### Returns
+
+[`LocalGuard`](../wiki/auth.LocalGuard)
 
 #### Inherited from
 
@@ -60,4 +64,4 @@ AuthGuard(&#x27;local&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/auth/src/guards/local.guard.ts#L6)
+[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/auth/src/guards/local.guard.ts#L6)

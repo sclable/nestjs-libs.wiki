@@ -23,7 +23,11 @@
 
 ### constructor
 
-• **new LocalAuthModule**()
+• **new LocalAuthModule**(): [`LocalAuthModule`](../wiki/auth.LocalAuthModule)
+
+#### Returns
+
+[`LocalAuthModule`](../wiki/auth.LocalAuthModule)
 
 #### Inherited from
 
@@ -33,7 +37,7 @@ AuthModule.constructor
 
 ### forRootAsync
 
-▸ `Static` **forRootAsync**(`asyncOptions`, `provideControllers?`): `DynamicModule`
+▸ **forRootAsync**(`asyncOptions`, `provideControllers?`): `DynamicModule`
 
 #### Parameters
 
@@ -48,13 +52,13 @@ AuthModule.constructor
 
 #### Defined in
 
-[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/auth/src/modules/local-auth.module.ts#L17)
+[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/auth/src/modules/local-auth.module.ts#L17)
 
 ___
 
 ### getUserServiceProvider
 
-▸ `Static` `Protected` **getUserServiceProvider**(): `Provider`<[`UserServiceContract`](../wiki/auth.UserServiceContract)<[`ApplicationUserContract`](../wiki/auth.ApplicationUserContract)\>\>
+▸ **getUserServiceProvider**(): `Provider`<[`UserServiceContract`](../wiki/auth.UserServiceContract)<[`ApplicationUserContract`](../wiki/auth.ApplicationUserContract)\>\>
 
 #### Returns
 
@@ -66,4 +70,4 @@ AuthModule.getUserServiceProvider
 
 #### Defined in
 
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/auth/src/modules/auth.module.ts#L9)
+[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/auth/src/modules/auth.module.ts#L9)

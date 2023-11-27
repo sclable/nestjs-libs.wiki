@@ -22,13 +22,17 @@
 
 ### constructor
 
-• **new MockGuard**(`...args`)
+• **new MockGuard**(`...args`): [`MockGuard`](../wiki/auth.MockGuard)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `...args` | `any`[] |
+
+#### Returns
+
+[`MockGuard`](../wiki/auth.MockGuard)
 
 #### Inherited from
 
@@ -60,4 +64,4 @@ AuthGuard(&#x27;mock&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/auth/src/guards/mock.guard.ts#L6)
+[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/auth/src/guards/mock.guard.ts#L6)

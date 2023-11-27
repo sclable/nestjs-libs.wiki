@@ -58,7 +58,7 @@ run()
 
 ### constructor
 
-• **new ReplayService**(`eventStore`, `eventBus`, `logger`, `options`)
+• **new ReplayService**(`eventStore`, `eventBus`, `logger`, `options`): [`ReplayService`](../wiki/es-cqrs.ReplayService)
 
 #### Parameters
 
@@ -69,9 +69,13 @@ run()
 | `logger` | `Logger` |
 | `options` | [`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions) |
 
+#### Returns
+
+[`ReplayService`](../wiki/es-cqrs.ReplayService)
+
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/event-store/replay.service.ts#L57)
+[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/event-store/replay.service.ts#L57)
 
 ## Properties
 
@@ -81,7 +85,7 @@ run()
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:59](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/event-store/replay.service.ts#L59)
+[packages/es-cqrs/src/event-store/replay.service.ts:59](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/event-store/replay.service.ts#L59)
 
 ___
 
@@ -91,7 +95,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:58](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/event-store/replay.service.ts#L58)
+[packages/es-cqrs/src/event-store/replay.service.ts:58](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/event-store/replay.service.ts#L58)
 
 ___
 
@@ -101,7 +105,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:60](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/event-store/replay.service.ts#L60)
+[packages/es-cqrs/src/event-store/replay.service.ts:60](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/event-store/replay.service.ts#L60)
 
 ___
 
@@ -111,7 +115,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:61](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/event-store/replay.service.ts#L61)
+[packages/es-cqrs/src/event-store/replay.service.ts:61](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/event-store/replay.service.ts#L61)
 
 ## Methods
 
@@ -135,4 +139,4 @@ number of events replayed
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/6a3bcb6/packages/es-cqrs/src/event-store/replay.service.ts#L68)
+[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/53b9e49/packages/es-cqrs/src/event-store/replay.service.ts#L68)
