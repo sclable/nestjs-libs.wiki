@@ -1,4 +1,4 @@
-# Interface: AsyncProvider<T\>
+# Interface: AsyncProvider\<T\>
 
 [es-cqrs](../wiki/es-cqrs).AsyncProvider
 
@@ -10,7 +10,7 @@
 
 ## Hierarchy
 
-- `Pick`<`ModuleMetadata`, ``"imports"``\>
+- `Pick`\<`ModuleMetadata`, ``"imports"``\>
 
   ↳ **`AsyncProvider`**
 
@@ -31,37 +31,37 @@
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:9](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/async-provider.ts#L9)
+[packages/es-cqrs/src/interfaces/async-provider.ts:9](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/async-provider.ts#L9)
 
 ___
 
 ### useClass
 
-• `Optional` **useClass**: `Type`<[`AsyncProviderFactory`](../wiki/es-cqrs.AsyncProviderFactory)<`T`\>\>
+• `Optional` **useClass**: `Type`\<[`AsyncProviderFactory`](../wiki/es-cqrs.AsyncProviderFactory)\<`T`\>\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:10](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/async-provider.ts#L10)
+[packages/es-cqrs/src/interfaces/async-provider.ts:10](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/async-provider.ts#L10)
 
 ___
 
 ### useExisting
 
-• `Optional` **useExisting**: `Type`<[`AsyncProviderFactory`](../wiki/es-cqrs.AsyncProviderFactory)<`T`\>\>
+• `Optional` **useExisting**: `Type`\<[`AsyncProviderFactory`](../wiki/es-cqrs.AsyncProviderFactory)\<`T`\>\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:11](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/async-provider.ts#L11)
+[packages/es-cqrs/src/interfaces/async-provider.ts:11](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/async-provider.ts#L11)
 
 ___
 
 ### useFactory
 
-• `Optional` **useFactory**: (...`args`: `any`[]) => `T` \| `Promise`<`T`\>
+• `Optional` **useFactory**: (...`args`: `any`[]) => `T` \| `Promise`\<`T`\>
 
 #### Type declaration
 
-▸ (`...args`): `T` \| `Promise`<`T`\>
+▸ (`...args`): `T` \| `Promise`\<`T`\>
 
 ##### Parameters
 
@@ -71,8 +71,8 @@ ___
 
 ##### Returns
 
-`T` \| `Promise`<`T`\>
+`T` \| `Promise`\<`T`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:13](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/async-provider.ts#L13)
+[packages/es-cqrs/src/interfaces/async-provider.ts:13](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/async-provider.ts#L13)

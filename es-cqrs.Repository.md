@@ -1,4 +1,4 @@
-# Class: Repository<T\>
+# Class: Repository\<T\>
 
 [es-cqrs](../wiki/es-cqrs).Repository
 
@@ -33,11 +33,11 @@ T an [[Aggregate]]
 
 ### aggregateType
 
-• `Private` `Readonly` **aggregateType**: [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor)<`T`\>
+• `Private` `Readonly` **aggregateType**: [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor)\<`T`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:27](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/repository.ts#L27)
+[packages/es-cqrs/src/repository.ts:27](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/repository.ts#L27)
 
 ___
 
@@ -47,23 +47,23 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:29](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/repository.ts#L29)
+[packages/es-cqrs/src/repository.ts:29](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/repository.ts#L29)
 
 ___
 
 ### publisher
 
-• `Private` `Readonly` **publisher**: `EventPublisher`<[`Event`](../wiki/es-cqrs.Event)\>
+• `Private` `Readonly` **publisher**: `EventPublisher`\<[`Event`](../wiki/es-cqrs.Event)\>
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:28](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/repository.ts#L28)
+[packages/es-cqrs/src/repository.ts:28](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/repository.ts#L28)
 
 ## Methods
 
 ### find
 
-▸ **find**(`id`, `userId?`): `Promise`<`T`\>
+▸ **find**(`id`, `userId?`): `Promise`\<`T`\>
 
 Recreate an aggregate from the events
 
@@ -76,19 +76,19 @@ Recreate an aggregate from the events
 
 #### Returns
 
-`Promise`<`T`\>
+`Promise`\<`T`\>
 
 an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/repository.ts#L43)
+[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/repository.ts#L43)
 
 ___
 
 ### persist
 
-▸ **persist**(`aggregate`): `Promise`<`void`\>
+▸ **persist**(`aggregate`): `Promise`\<`void`\>
 
 Persist an aggregate by saving its events
 
@@ -100,8 +100,8 @@ Persist an aggregate by saving its events
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`\<`void`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/repository.ts#L54)
+[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/repository.ts#L54)

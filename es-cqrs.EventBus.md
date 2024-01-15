@@ -13,7 +13,7 @@ The rate-limiting is based on the aggregate ID.
 
 ## Hierarchy
 
-- `EventBus`<[`Event`](../wiki/es-cqrs.Event)\>
+- `EventBus`\<[`Event`](../wiki/es-cqrs.Event)\>
 
   ↳ **`EventBus`**
 
@@ -41,9 +41,9 @@ The rate-limiting is based on the aggregate ID.
 
 | Name | Type |
 | :------ | :------ |
-| `commandBus` | `CommandBus`<`ICommand`\> |
+| `commandBus` | `CommandBus`\<`ICommand`\> |
 | `moduleRef` | `ModuleRef` |
-| `unhandledExceptionBus` | `UnhandledExceptionBus`<`ICommand` \| `IEvent`\> |
+| `unhandledExceptionBus` | `UnhandledExceptionBus`\<`ICommand` \| `IEvent`\> |
 
 #### Returns
 
@@ -51,7 +51,7 @@ The rate-limiting is based on the aggregate ID.
 
 #### Inherited from
 
-EventBus<Event\>.constructor
+EventBus\<Event\>.constructor
 
 #### Defined in
 
@@ -69,7 +69,7 @@ node_modules/@nestjs/cqrs/dist/event-bus.d.ts:17
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
 
 ## Methods
 
@@ -81,7 +81,7 @@ node_modules/@nestjs/cqrs/dist/event-bus.d.ts:17
 
 | Name | Type |
 | :------ | :------ |
-| `handler` | `IEventHandler`<[`Event`](../wiki/es-cqrs.Event)\> |
+| `handler` | `IEventHandler`\<[`Event`](../wiki/es-cqrs.Event)\> |
 | `id` | `string` |
 
 #### Returns
@@ -94,4 +94,4 @@ EventBus.bind
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)

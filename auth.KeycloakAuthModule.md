@@ -43,7 +43,7 @@ AuthModule.constructor
 
 | Name | Type | Default value |
 | :------ | :------ | :------ |
-| `asyncOptions` | `AsyncProvider`<`AuthModuleOptions`\> | `undefined` |
+| `asyncOptions` | `AsyncProvider`\<`AuthModuleOptions`\> | `undefined` |
 | `provideControllers` | `boolean` | `true` |
 
 #### Returns
@@ -52,17 +52,17 @@ AuthModule.constructor
 
 #### Defined in
 
-[packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/auth/src/modules/keycloak-auth.module.ts#L18)
+[packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/auth/src/modules/keycloak-auth.module.ts#L18)
 
 ___
 
 ### getUserServiceProvider
 
-▸ **getUserServiceProvider**(): `Provider`<[`UserServiceContract`](../wiki/auth.UserServiceContract)<[`ApplicationUserContract`](../wiki/auth.ApplicationUserContract)\>\>
+▸ **getUserServiceProvider**(): `Provider`\<[`UserServiceContract`](../wiki/auth.UserServiceContract)\<[`ApplicationUserContract`](../wiki/auth.ApplicationUserContract)\>\>
 
 #### Returns
 
-`Provider`<[`UserServiceContract`](../wiki/auth.UserServiceContract)<[`ApplicationUserContract`](../wiki/auth.ApplicationUserContract)\>\>
+`Provider`\<[`UserServiceContract`](../wiki/auth.UserServiceContract)\<[`ApplicationUserContract`](../wiki/auth.ApplicationUserContract)\>\>
 
 #### Inherited from
 
@@ -70,4 +70,4 @@ AuthModule.getUserServiceProvider
 
 #### Defined in
 
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/auth/src/modules/auth.module.ts#L9)
+[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/auth/src/modules/auth.module.ts#L9)

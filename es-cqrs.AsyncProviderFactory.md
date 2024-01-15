@@ -1,4 +1,4 @@
-# Interface: AsyncProviderFactory<T\>
+# Interface: AsyncProviderFactory\<T\>
 
 [es-cqrs](../wiki/es-cqrs).AsyncProviderFactory
 
@@ -18,12 +18,12 @@
 
 ### create
 
-▸ **create**(): `T` \| `Promise`<`T`\>
+▸ **create**(): `T` \| `Promise`\<`T`\>
 
 #### Returns
 
-`T` \| `Promise`<`T`\>
+`T` \| `Promise`\<`T`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/async-provider.ts:4](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/async-provider.ts#L4)
+[packages/es-cqrs/src/interfaces/async-provider.ts:4](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/async-provider.ts#L4)

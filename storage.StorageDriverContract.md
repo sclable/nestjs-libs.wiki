@@ -19,7 +19,7 @@
 
 ### createBucket
 
-▸ **createBucket**(`bucket`): `Promise`<`void`\>
+▸ **createBucket**(`bucket`): `Promise`\<`void`\>
 
 #### Parameters
 
@@ -29,17 +29,17 @@
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`\<`void`\>
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/contracts/storage-driver.contract.ts#L8)
+[packages/storage/src/contracts/storage-driver.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/contracts/storage-driver.contract.ts#L8)
 
 ___
 
 ### deleteObject
 
-▸ **deleteObject**(`bucket`, `id`): `Promise`<`boolean`\>
+▸ **deleteObject**(`bucket`, `id`): `Promise`\<`boolean`\>
 
 #### Parameters
 
@@ -50,17 +50,17 @@ ___
 
 #### Returns
 
-`Promise`<`boolean`\>
+`Promise`\<`boolean`\>
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:17](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/contracts/storage-driver.contract.ts#L17)
+[packages/storage/src/contracts/storage-driver.contract.ts:17](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/contracts/storage-driver.contract.ts#L17)
 
 ___
 
 ### getDownloadUrl
 
-▸ **getDownloadUrl**(`bucket`, `id`, `filename`): `Promise`<`string`\>
+▸ **getDownloadUrl**(`bucket`, `id`, `filename`): `Promise`\<`string`\>
 
 #### Parameters
 
@@ -72,17 +72,17 @@ ___
 
 #### Returns
 
-`Promise`<`string`\>
+`Promise`\<`string`\>
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:19](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/contracts/storage-driver.contract.ts#L19)
+[packages/storage/src/contracts/storage-driver.contract.ts:19](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/contracts/storage-driver.contract.ts#L19)
 
 ___
 
 ### getMetaData
 
-▸ **getMetaData**(`bucket`, `id`): `Promise`<``null`` \| `FileMetaData`\>
+▸ **getMetaData**(`bucket`, `id`): `Promise`\<``null`` \| `FileMetaData`\>
 
 #### Parameters
 
@@ -93,17 +93,17 @@ ___
 
 #### Returns
 
-`Promise`<``null`` \| `FileMetaData`\>
+`Promise`\<``null`` \| `FileMetaData`\>
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:18](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/contracts/storage-driver.contract.ts#L18)
+[packages/storage/src/contracts/storage-driver.contract.ts:18](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/contracts/storage-driver.contract.ts#L18)
 
 ___
 
 ### getObject
 
-▸ **getObject**(`bucket`, `id`): `Promise`<`Buffer`\>
+▸ **getObject**(`bucket`, `id`): `Promise`\<`Buffer`\>
 
 #### Parameters
 
@@ -114,17 +114,17 @@ ___
 
 #### Returns
 
-`Promise`<`Buffer`\>
+`Promise`\<`Buffer`\>
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:15](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/contracts/storage-driver.contract.ts#L15)
+[packages/storage/src/contracts/storage-driver.contract.ts:15](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/contracts/storage-driver.contract.ts#L15)
 
 ___
 
 ### getObjectStream
 
-▸ **getObjectStream**(`bucket`, `id`): `Promise`<`ReadableStream`\>
+▸ **getObjectStream**(`bucket`, `id`): `Promise`\<`ReadableStream`\>
 
 #### Parameters
 
@@ -135,17 +135,17 @@ ___
 
 #### Returns
 
-`Promise`<`ReadableStream`\>
+`Promise`\<`ReadableStream`\>
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:16](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/contracts/storage-driver.contract.ts#L16)
+[packages/storage/src/contracts/storage-driver.contract.ts:16](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/contracts/storage-driver.contract.ts#L16)
 
 ___
 
 ### getUploadUrl
 
-▸ **getUploadUrl**(`bucket`, `id`, `onUploaded`): `Promise`<`string`\>
+▸ **getUploadUrl**(`bucket`, `id`, `onUploaded`): `Promise`\<`string`\>
 
 #### Parameters
 
@@ -157,17 +157,17 @@ ___
 
 #### Returns
 
-`Promise`<`string`\>
+`Promise`\<`string`\>
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:21](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/contracts/storage-driver.contract.ts#L21)
+[packages/storage/src/contracts/storage-driver.contract.ts:21](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/contracts/storage-driver.contract.ts#L21)
 
 ___
 
 ### putObject
 
-▸ **putObject**(`bucket`, `id`, `content`, `metadata?`): `Promise`<`string`\>
+▸ **putObject**(`bucket`, `id`, `content`, `metadata?`): `Promise`\<`string`\>
 
 #### Parameters
 
@@ -180,8 +180,8 @@ ___
 
 #### Returns
 
-`Promise`<`string`\>
+`Promise`\<`string`\>
 
 #### Defined in
 
-[packages/storage/src/contracts/storage-driver.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/contracts/storage-driver.contract.ts#L9)
+[packages/storage/src/contracts/storage-driver.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/contracts/storage-driver.contract.ts#L9)

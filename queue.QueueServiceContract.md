@@ -13,7 +13,7 @@
 
 ### addConsumer
 
-▸ **addConsumer**<`PayloadType`\>(`queueName`, `consumer`): `Promise`<`void`\>
+▸ **addConsumer**\<`PayloadType`\>(`queueName`, `consumer`): `Promise`\<`void`\>
 
 #### Type parameters
 
@@ -26,21 +26,21 @@
 | Name | Type |
 | :------ | :------ |
 | `queueName` | `string` |
-| `consumer` | (`msg`: [`QueueMessage`](../wiki/queue.QueueMessage)<`PayloadType`\>) => `void` \| `Promise`<`void`\> |
+| `consumer` | (`msg`: [`QueueMessage`](../wiki/queue.QueueMessage)\<`PayloadType`\>) => `void` \| `Promise`\<`void`\> |
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`\<`void`\>
 
 #### Defined in
 
-[packages/queue/src/contracts/queue-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/queue/src/contracts/queue-service.contract.ts#L5)
+[packages/queue/src/contracts/queue-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/queue/src/contracts/queue-service.contract.ts#L5)
 
 ___
 
 ### sendMessage
 
-▸ **sendMessage**<`PayloadType`\>(`queueName`, `payload`): `Promise`<`void`\>
+▸ **sendMessage**\<`PayloadType`\>(`queueName`, `payload`): `Promise`\<`void`\>
 
 #### Type parameters
 
@@ -57,8 +57,8 @@ ___
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`\<`void`\>
 
 #### Defined in
 
-[packages/queue/src/contracts/queue-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/queue/src/contracts/queue-service.contract.ts#L4)
+[packages/queue/src/contracts/queue-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/queue/src/contracts/queue-service.contract.ts#L4)

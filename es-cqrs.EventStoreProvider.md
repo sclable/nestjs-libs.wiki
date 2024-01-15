@@ -28,23 +28,23 @@ The user is responsible for implementing this interface to provide an event-stor
 
 ### close
 
-▸ **close**(): `Promise`<`void`\>
+▸ **close**(): `Promise`\<`void`\>
 
 Close event-store
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`\<`void`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:39](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L39)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:39](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L39)
 
 ___
 
 ### getEvents
 
-▸ **getEvents**(`aggregateId`, `fromRevision`): `Promise`<[`Event`](../wiki/es-cqrs.Event)[]\>
+▸ **getEvents**(`aggregateId`, `fromRevision`): `Promise`\<[`Event`](../wiki/es-cqrs.Event)[]\>
 
 Get events for an aggregate
 
@@ -57,17 +57,17 @@ Get events for an aggregate
 
 #### Returns
 
-`Promise`<[`Event`](../wiki/es-cqrs.Event)[]\>
+`Promise`\<[`Event`](../wiki/es-cqrs.Event)[]\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:21](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L21)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:21](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L21)
 
 ___
 
 ### getReplay
 
-▸ **getReplay**(`options?`): `Promise`<[`Event`](../wiki/es-cqrs.Event)[]\>
+▸ **getReplay**(`options?`): `Promise`\<[`Event`](../wiki/es-cqrs.Event)[]\>
 
 Get events to replay (default is all)
 
@@ -79,17 +79,17 @@ Get events to replay (default is all)
 
 #### Returns
 
-`Promise`<[`Event`](../wiki/es-cqrs.Event)[]\>
+`Promise`\<[`Event`](../wiki/es-cqrs.Event)[]\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:33](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L33)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:33](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L33)
 
 ___
 
 ### getReplayCount
 
-▸ **getReplayCount**(`options?`): `Promise`<`number`\>
+▸ **getReplayCount**(`options?`): `Promise`\<`number`\>
 
 Get count of events to replay (default is all)
 
@@ -101,17 +101,17 @@ Get count of events to replay (default is all)
 
 #### Returns
 
-`Promise`<`number`\>
+`Promise`\<`number`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:35](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L35)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:35](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L35)
 
 ___
 
 ### getSnapshot
 
-▸ **getSnapshot**(`aggregateId`): `Promise`<`undefined` \| `EventSourcedAggregate`\>
+▸ **getSnapshot**(`aggregateId`): `Promise`\<`undefined` \| `EventSourcedAggregate`\>
 
 Get the latest snapshot of an aggregate
 
@@ -123,33 +123,33 @@ Get the latest snapshot of an aggregate
 
 #### Returns
 
-`Promise`<`undefined` \| `EventSourcedAggregate`\>
+`Promise`\<`undefined` \| `EventSourcedAggregate`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:29](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L29)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:29](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L29)
 
 ___
 
 ### init
 
-▸ **init**(): `Promise`<`void`\>
+▸ **init**(): `Promise`\<`void`\>
 
 Init event-store
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`\<`void`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:37](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L37)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:37](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L37)
 
 ___
 
 ### saveEvents
 
-▸ **saveEvents**(`aggregate`): `Promise`<`void`\>
+▸ **saveEvents**(`aggregate`): `Promise`\<`void`\>
 
 Save events for an aggregate
 
@@ -163,17 +163,17 @@ Events are accessed through `Aggregate.getUncommittedEvents()`
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`\<`void`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:27](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L27)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:27](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L27)
 
 ___
 
 ### saveSnapshot
 
-▸ **saveSnapshot**(`aggregate`): `Promise`<`void`\>
+▸ **saveSnapshot**(`aggregate`): `Promise`\<`void`\>
 
 Save a snapshot of an aggregate
 
@@ -185,8 +185,8 @@ Save a snapshot of an aggregate
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`\<`void`\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:31](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L31)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:31](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L31)

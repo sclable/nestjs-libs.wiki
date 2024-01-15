@@ -23,12 +23,12 @@ class OptionsFactory implements EventStoreOptionsFactory {
 
 ### createEventStoreOptions
 
-▸ **createEventStoreOptions**(): [`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions) \| `Promise`<[`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions)\>
+▸ **createEventStoreOptions**(): [`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions) \| `Promise`\<[`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions)\>
 
 #### Returns
 
-[`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions) \| `Promise`<[`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions)\>
+[`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions) \| `Promise`\<[`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions)\>
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/event-store/event-store-options.ts#L36)
+[packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/event-store/event-store-options.ts#L36)

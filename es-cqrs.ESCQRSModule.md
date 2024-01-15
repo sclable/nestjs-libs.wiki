@@ -131,7 +131,7 @@ export class MyModule {}
 
 ### forFeature
 
-▸ **forFeature**<`T`\>(`aggregates`): `DynamicModule`
+▸ **forFeature**\<`T`\>(`aggregates`): `DynamicModule`
 
 #### Type parameters
 
@@ -143,7 +143,7 @@ export class MyModule {}
 
 | Name | Type |
 | :------ | :------ |
-| `aggregates` | [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor)<`T`\>[] |
+| `aggregates` | [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor)\<`T`\>[] |
 
 #### Returns
 
@@ -151,7 +151,7 @@ export class MyModule {}
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/es-cqrs.module.ts#L143)
+[packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/es-cqrs.module.ts#L143)
 
 ___
 
@@ -164,7 +164,7 @@ ___
 | Name | Type | Default value |
 | :------ | :------ | :------ |
 | `options` | [`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions) | `undefined` |
-| `eventStoreProvider` | [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\> | `InmemoryEventStoreProvider` |
+| `eventStoreProvider` | [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)\<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\> | `InmemoryEventStoreProvider` |
 
 #### Returns
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/es-cqrs.module.ts#L123)
+[packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/es-cqrs.module.ts#L123)
 
 ___
 
@@ -184,8 +184,8 @@ ___
 
 | Name | Type | Default value |
 | :------ | :------ | :------ |
-| `options` | [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)<[`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions)\> | `undefined` |
-| `eventStoreProvider` | [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\> | `InmemoryEventStoreProvider` |
+| `options` | [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)\<[`EventStoreOptions`](../wiki/es-cqrs.EventStoreOptions)\> | `undefined` |
+| `eventStoreProvider` | [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)\<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\> | `InmemoryEventStoreProvider` |
 
 #### Returns
 
@@ -193,4 +193,4 @@ ___
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/es-cqrs.module.ts#L133)
+[packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/es-cqrs.module.ts#L133)

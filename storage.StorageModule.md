@@ -56,15 +56,15 @@ export class AppModule {}
 
 ### createQueueServiceProvider
 
-▸ **createQueueServiceProvider**(): `Provider`<`undefined` \| `QueueServiceContract`\>
+▸ **createQueueServiceProvider**(): `Provider`\<`undefined` \| `QueueServiceContract`\>
 
 #### Returns
 
-`Provider`<`undefined` \| `QueueServiceContract`\>
+`Provider`\<`undefined` \| `QueueServiceContract`\>
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/storage.module.ts#L66)
+[packages/storage/src/storage.module.ts:66](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/storage.module.ts#L66)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/storage.module.ts#L42)
+[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/storage.module.ts#L42)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `asyncOptions` | `AsyncProvider`<[`StorageModuleOptions`](../wiki/storage.StorageModuleOptions)\> |
+| `asyncOptions` | `AsyncProvider`\<[`StorageModuleOptions`](../wiki/storage.StorageModuleOptions)\> |
 
 #### Returns
 
@@ -104,4 +104,4 @@ ___
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/storage/src/storage.module.ts#L54)
+[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/storage/src/storage.module.ts#L54)

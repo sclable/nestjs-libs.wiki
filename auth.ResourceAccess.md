@@ -4,4 +4,4 @@
 
 ## Indexable
 
-▪ [key: `string`]: { `roles`: `string`[]  }
+▪ [key: `string`]: \{ `roles`: `string`[]  }

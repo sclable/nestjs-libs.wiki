@@ -41,7 +41,7 @@
 
 #### Defined in
 
-[packages/queue/src/queue.module.ts:19](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/queue/src/queue.module.ts#L19)
+[packages/queue/src/queue.module.ts:19](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/queue/src/queue.module.ts#L19)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `asyncOptions` | `AsyncProvider`<[`QueueModuleOptions`](../wiki/queue.QueueModuleOptions)\> |
+| `asyncOptions` | `AsyncProvider`\<[`QueueModuleOptions`](../wiki/queue.QueueModuleOptions)\> |
 
 #### Returns
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-[packages/queue/src/queue.module.ts:40](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/queue/src/queue.module.ts#L40)
+[packages/queue/src/queue.module.ts:40](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/queue/src/queue.module.ts#L40)

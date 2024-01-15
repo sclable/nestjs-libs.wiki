@@ -46,7 +46,7 @@ node_modules/@nestjs/passport/dist/interfaces/type.interface.d.ts:2
 
 ### canActivate
 
-▸ **canActivate**(`context`): `boolean` \| `Promise`<`boolean`\> \| `Observable`<`boolean`\>
+▸ **canActivate**(`context`): `boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
 #### Parameters
 
@@ -56,7 +56,7 @@ node_modules/@nestjs/passport/dist/interfaces/type.interface.d.ts:2
 
 #### Returns
 
-`boolean` \| `Promise`<`boolean`\> \| `Observable`<`boolean`\>
+`boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
 #### Overrides
 
@@ -64,4 +64,4 @@ AuthGuard(&#x27;mock&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/auth/src/guards/mock.guard.ts#L6)
+[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/auth/src/guards/mock.guard.ts#L6)

@@ -16,7 +16,7 @@ Implement this factory to provide a custom event-store
 
 ### createEventStore
 
-▸ **createEventStore**(`options`, `logger`, `eventRegistry`): `Promise`<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\>
+▸ **createEventStore**(`options`, `logger`, `eventRegistry`): `Promise`\<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\>
 
 Create event-store
 
@@ -30,8 +30,8 @@ Create event-store
 
 #### Returns
 
-`Promise`<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\>
+`Promise`\<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\>
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/388d58c/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/7a4a06a/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)
