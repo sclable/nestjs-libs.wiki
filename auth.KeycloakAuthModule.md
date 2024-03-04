@@ -52,7 +52,7 @@ AuthModule.constructor
 
 #### Defined in
 
-[packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/9519f91/packages/auth/src/modules/keycloak-auth.module.ts#L18)
+[packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/812652e/packages/auth/src/modules/keycloak-auth.module.ts#L18)
 
 ___
 
@@ -70,4 +70,4 @@ AuthModule.getUserServiceProvider
 
 #### Defined in
 
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/9519f91/packages/auth/src/modules/auth.module.ts#L9)
+[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/812652e/packages/auth/src/modules/auth.module.ts#L9)
