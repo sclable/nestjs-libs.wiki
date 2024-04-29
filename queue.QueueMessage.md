@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[packages/queue/src/messages/queue.message.ts:3](https://github.com/sclable/nestjs-libs/blob/375fbf04d4d1f6fc139dd2ffaaa10a50fa760678/packages/queue/src/messages/queue.message.ts#L3)
+[packages/queue/src/messages/queue.message.ts:3](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/queue/src/messages/queue.message.ts#L3)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[packages/queue/src/messages/queue.message.ts:2](https://github.com/sclable/nestjs-libs/blob/375fbf04d4d1f6fc139dd2ffaaa10a50fa760678/packages/queue/src/messages/queue.message.ts#L2)
+[packages/queue/src/messages/queue.message.ts:2](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/queue/src/messages/queue.message.ts#L2)
 
 ___
 
@@ -62,4 +62,4 @@ ___
 
 #### Defined in
 
-[packages/queue/src/messages/queue.message.ts:4](https://github.com/sclable/nestjs-libs/blob/375fbf04d4d1f6fc139dd2ffaaa10a50fa760678/packages/queue/src/messages/queue.message.ts#L4)
+[packages/queue/src/messages/queue.message.ts:4](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/queue/src/messages/queue.message.ts#L4)
