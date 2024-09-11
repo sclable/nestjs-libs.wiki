@@ -64,4 +64,4 @@ AuthGuard(&#x27;mock&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/src/guards/mock.guard.ts#L6)
+[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/src/guards/mock.guard.ts#L6)

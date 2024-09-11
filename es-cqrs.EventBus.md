@@ -69,7 +69,7 @@ node_modules/@nestjs/cqrs/dist/event-bus.d.ts:17
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
 
 ## Methods
 
@@ -94,4 +94,4 @@ EventBus.bind
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)

@@ -46,7 +46,7 @@ AuthGuard(&#x27;jwt&#x27;).constructor
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/src/guards/jwt.guard.ts#L10)
+[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/src/guards/jwt.guard.ts#L10)
 
 ## Properties
 
@@ -56,7 +56,7 @@ AuthGuard(&#x27;jwt&#x27;).constructor
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/src/guards/jwt.guard.ts#L12)
+[packages/auth/src/guards/jwt.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/src/guards/jwt.guard.ts#L12)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:11](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/src/guards/jwt.guard.ts#L11)
+[packages/auth/src/guards/jwt.guard.ts:11](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/src/guards/jwt.guard.ts#L11)
 
 ## Methods
 
@@ -90,4 +90,4 @@ AuthGuard(&#x27;jwt&#x27;).canActivate
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/src/guards/jwt.guard.ts#L16)
+[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/src/guards/jwt.guard.ts#L16)

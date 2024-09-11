@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:10](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/examples/services/user.service.ts#L10)
+[packages/auth/examples/services/user.service.ts:10](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/examples/services/user.service.ts#L10)
 
 ## Methods
 
@@ -66,7 +66,7 @@
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/examples/services/user.service.ts#L44)
+[packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/examples/services/user.service.ts#L44)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/examples/services/user.service.ts#L31)
+[packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/examples/services/user.service.ts#L31)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/examples/services/user.service.ts#L27)
+[packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/examples/services/user.service.ts#L27)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/examples/services/user.service.ts#L35)
+[packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/examples/services/user.service.ts#L35)
 
 ___
 
@@ -163,4 +163,4 @@ ___
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/1bcc4067ceffec12d6cfdeb467135560c68f0931/packages/auth/examples/services/user.service.ts#L51)
+[packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/auth/examples/services/user.service.ts#L51)
