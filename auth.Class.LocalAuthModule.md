@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/auth/src/modules/local-auth.module.ts#L17)
+[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/auth/src/modules/local-auth.module.ts#L17)
 
 ***
 
@@ -56,4 +56,4 @@
 
 #### Defined in
 
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/auth/src/modules/auth.module.ts#L9)
+[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/auth/src/modules/auth.module.ts#L9)

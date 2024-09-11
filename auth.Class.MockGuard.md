@@ -54,4 +54,4 @@ proceed.
 
 #### Defined in
 
-[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/auth/src/guards/mock.guard.ts#L6)
+[packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/auth/src/guards/mock.guard.ts#L6)

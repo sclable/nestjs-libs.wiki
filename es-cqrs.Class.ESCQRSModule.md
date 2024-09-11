@@ -135,7 +135,7 @@ export class MyModule {}
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/es-cqrs/src/es-cqrs.module.ts#L143)
+[packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/es-cqrs.module.ts#L143)
 
 ***
 
@@ -155,7 +155,7 @@ export class MyModule {}
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/es-cqrs/src/es-cqrs.module.ts#L123)
+[packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/es-cqrs.module.ts#L123)
 
 ***
 
@@ -175,4 +175,4 @@ export class MyModule {}
 
 #### Defined in
 
-[packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/es-cqrs/src/es-cqrs.module.ts#L133)
+[packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/es-cqrs.module.ts#L133)

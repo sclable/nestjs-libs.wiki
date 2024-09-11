@@ -67,7 +67,7 @@ Example (`imports`): `app.module.ts`
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:95](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/es-cqrs/src/event-store/event-store-options.ts#L95)
+[packages/es-cqrs/src/event-store/event-store-options.ts:95](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/event-store/event-store-options.ts#L95)
 
 ***
 
@@ -77,7 +77,7 @@ Example (`imports`): `app.module.ts`
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:96](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/es-cqrs/src/event-store/event-store-options.ts#L96)
+[packages/es-cqrs/src/event-store/event-store-options.ts:96](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/event-store/event-store-options.ts#L96)
 
 ***
 
@@ -87,7 +87,7 @@ Example (`imports`): `app.module.ts`
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:97](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/es-cqrs/src/event-store/event-store-options.ts#L97)
+[packages/es-cqrs/src/event-store/event-store-options.ts:97](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/event-store/event-store-options.ts#L97)
 
 ***
 
@@ -105,4 +105,4 @@ Example (`imports`): `app.module.ts`
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/event-store-options.ts:99](https://github.com/sclable/nestjs-libs/blob/2e439d38e38d35da8df647929c4f029414e8dc91/packages/es-cqrs/src/event-store/event-store-options.ts#L99)
+[packages/es-cqrs/src/event-store/event-store-options.ts:99](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/event-store/event-store-options.ts#L99)
