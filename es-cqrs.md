@@ -1,273 +1,49 @@
-# Module: es-cqrs
+[@sclable/nestjs-libs](../wiki/Home) / es-cqrs
 
-## Table of contents
+# es-cqrs
+
+## Index
 
 ### Classes
 
-- [Aggregate](../wiki/es-cqrs.Aggregate)
-- [AggregateNotFoundException](../wiki/es-cqrs.AggregateNotFoundException)
-- [DefaultEvent](../wiki/es-cqrs.DefaultEvent)
-- [ESCQRSModule](../wiki/es-cqrs.ESCQRSModule)
-- [EventBus](../wiki/es-cqrs.EventBus)
-- [EventStoreException](../wiki/es-cqrs.EventStoreException)
-- [InmemoryEventStore](../wiki/es-cqrs.InmemoryEventStore)
-- [ReplayFinished](../wiki/es-cqrs.ReplayFinished)
-- [ReplayService](../wiki/es-cqrs.ReplayService)
-- [Repository](../wiki/es-cqrs.Repository)
-- [RevisionConflictException](../wiki/es-cqrs.RevisionConflictException)
+- [Aggregate](../wiki/es-cqrs.Class.Aggregate)
+- [AggregateNotFoundException](../wiki/es-cqrs.Class.AggregateNotFoundException)
+- [DefaultEvent](../wiki/es-cqrs.Class.DefaultEvent)
+- [ESCQRSModule](../wiki/es-cqrs.Class.ESCQRSModule)
+- [EventBus](../wiki/es-cqrs.Class.EventBus)
+- [EventStoreException](../wiki/es-cqrs.Class.EventStoreException)
+- [InmemoryEventStore](../wiki/es-cqrs.Class.InmemoryEventStore)
+- [ReplayFinished](../wiki/es-cqrs.Class.ReplayFinished)
+- [ReplayService](../wiki/es-cqrs.Class.ReplayService)
+- [Repository](../wiki/es-cqrs.Class.Repository)
+- [RevisionConflictException](../wiki/es-cqrs.Class.RevisionConflictException)
 
 ### Interfaces
 
-- [AsyncProvider](../wiki/es-cqrs.AsyncProvider)
-- [AsyncProviderFactory](../wiki/es-cqrs.AsyncProviderFactory)
-- [CustomEventOptions](../wiki/es-cqrs.CustomEventOptions)
-- [Event](../wiki/es-cqrs.Event)
-- [EventStoreAsyncOptions](../wiki/es-cqrs.EventStoreAsyncOptions)
-- [EventStoreOptions](../wiki/es-cqrs.EventStoreOptions)
-- [EventStoreOptionsFactory](../wiki/es-cqrs.EventStoreOptionsFactory)
-- [EventStoreProvider](../wiki/es-cqrs.EventStoreProvider)
-- [EventStoreProviderFactory](../wiki/es-cqrs.EventStoreProviderFactory)
-- [ReplayOptions](../wiki/es-cqrs.ReplayOptions)
+- [AsyncProvider](../wiki/es-cqrs.Interface.AsyncProvider)
+- [AsyncProviderFactory](../wiki/es-cqrs.Interface.AsyncProviderFactory)
+- [CustomEventOptions](../wiki/es-cqrs.Interface.CustomEventOptions)
+- [Event](../wiki/es-cqrs.Interface.Event)
+- [EventStoreAsyncOptions](../wiki/es-cqrs.Interface.EventStoreAsyncOptions)
+- [EventStoreOptions](../wiki/es-cqrs.Interface.EventStoreOptions)
+- [EventStoreOptionsFactory](../wiki/es-cqrs.Interface.EventStoreOptionsFactory)
+- [EventStoreProvider](../wiki/es-cqrs.Interface.EventStoreProvider)
+- [EventStoreProviderFactory](../wiki/es-cqrs.Interface.EventStoreProviderFactory)
+- [ReplayOptions](../wiki/es-cqrs.Interface.ReplayOptions)
 
 ### Type Aliases
 
-- [AggregateConstructor](../wiki/es-cqrs#aggregateconstructor)
-- [Command](../wiki/es-cqrs#command)
-- [EventConstructor](../wiki/es-cqrs#eventconstructor)
+- [AggregateConstructor](../wiki/es-cqrs.TypeAlias.AggregateConstructor)
+- [Command](../wiki/es-cqrs.TypeAlias.Command)
+- [EventConstructor](../wiki/es-cqrs.TypeAlias.EventConstructor)
 
 ### Variables
 
-- [InmemoryEventStoreProvider](../wiki/es-cqrs#inmemoryeventstoreprovider)
+- [InmemoryEventStoreProvider](../wiki/es-cqrs.Variable.InmemoryEventStoreProvider)
 
 ### Functions
 
-- [EventSourcableAggregate](../wiki/es-cqrs#eventsourcableaggregate)
-- [InjectRepository](../wiki/es-cqrs#injectrepository)
-- [createAsyncProvider](../wiki/es-cqrs#createasyncprovider)
-- [createAsyncProviders](../wiki/es-cqrs#createasyncproviders)
-
-## Type Aliases
-
-### AggregateConstructor
-
-Ƭ **AggregateConstructor**\<`T`\>: (`id`: `string`, `userId`: `string`) => `T`
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`Aggregate`](../wiki/es-cqrs.Aggregate) |
-
-#### Type declaration
-
-• (`id`, `userId`): `T`
-
-##### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `id` | `string` |
-| `userId` | `string` |
-
-##### Returns
-
-`T`
-
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:97](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/aggregate.ts#L97)
-
-___
-
-### Command
-
-Ƭ **Command**: `INestCommand`
-
-Command interface
-
-Implement this to create unique commands. There is no restriction on what the command class can have.
-
-Example:
-```typescript
-import { Command } from '@sclable/es-cqrs'
-import { v4 } from 'uuid'
-
-export class CreateAccountCommand implements Command {}
-
-export class AccountNameChangeCommand implements Command {
-  public constructor(public readonly id: string, public readonly name: string) {}
-}
-```
-
-To handle these commands implement the `ICommandHandler` interface so that it finds or creates the needed aggregate,
-call the modifying method that will create the event and persist the aggregate in the repository. The `resolve`
-method should return the object needed for this command to finish (usually an ID).
-
-Example:
-```typescript
-import { CommandHandler, ICommandHandler, InjectRepository, Repository } from '@sclable/es-cqrs'
-import { AccountNameChangeCommand } from './commands'
-import { AccountAggregate } from './aggregates'
-
-@CommandHandler(AccountNameChangeCommand)
-export class SomeCommandHandler implements ICommandHandler<AccountNameChangeCommand> {
-
-  public constructor(@InjectRepository(AccountAggregate) private readonly repo: Repository<AccountAggregate>) {}
-
-  async execute(command: AccountNameChangeCommand): Promise<any> {
-    const agg = await this.repo.find(command.id)
-    agg.changeName(command.name)
-    return this.repo.persist(agg)
-  }
-}
-```
-
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/interfaces/command.ts#L43)
-
-___
-
-### EventConstructor
-
-Ƭ **EventConstructor**: (`aggregateId`: `string`, `aggregateType`: `string`, `revision`: `number`, `createdAt`: `Date`, `userId`: `string`, `data`: `any`, `customOptions?`: [`CustomEventOptions`](../wiki/es-cqrs.CustomEventOptions)) => [`Event`](../wiki/es-cqrs.Event)
-
-Constructor signature used to reconstruct an [[Event]] instance from the event store
-
-#### Type declaration
-
-• (`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions?`): [`Event`](../wiki/es-cqrs.Event)
-
-##### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `aggregateId` | `string` |
-| `aggregateType` | `string` |
-| `revision` | `number` |
-| `createdAt` | `Date` |
-| `userId` | `string` |
-| `data` | `any` |
-| `customOptions?` | [`CustomEventOptions`](../wiki/es-cqrs.CustomEventOptions) |
-
-##### Returns
-
-[`Event`](../wiki/es-cqrs.Event)
-
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/interfaces/event.ts#L109)
-
-## Variables
-
-### InmemoryEventStoreProvider
-
-• `Const` **InmemoryEventStoreProvider**: [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)\<[`EventStoreProvider`](../wiki/es-cqrs.EventStoreProvider)\>
-
-#### Defined in
-
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:98](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L98)
-
-## Functions
-
-### EventSourcableAggregate
-
-▸ **EventSourcableAggregate**(`...events`): `ClassDecorator`
-
-Decorator to define events that can affect the aggregate
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `...events` | [`EventConstructor`](../wiki/es-cqrs#eventconstructor)[] |
-
-#### Returns
-
-`ClassDecorator`
-
-#### Defined in
-
-[packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts:7](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts#L7)
-
-___
-
-### InjectRepository
-
-▸ **InjectRepository**\<`T`\>(`aggregate`): `PropertyDecorator` & `ParameterDecorator`
-
-Aggregate repository injector for command handlers
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`Aggregate`](../wiki/es-cqrs.Aggregate) |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `aggregate` | [`AggregateConstructor`](../wiki/es-cqrs#aggregateconstructor)\<`T`\> |
-
-#### Returns
-
-`PropertyDecorator` & `ParameterDecorator`
-
-#### Defined in
-
-[packages/es-cqrs/src/decorators/inject-repository.decorator.ts:9](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/decorators/inject-repository.decorator.ts#L9)
-
-___
-
-### createAsyncProvider
-
-▸ **createAsyncProvider**\<`T`\>(`provider`, `token`): `Provider`
-
-#### Type parameters
-
-| Name |
-| :------ |
-| `T` |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `provider` | [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)\<`T`\> |
-| `token` | `string` |
-
-#### Returns
-
-`Provider`
-
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/async-provider.ts:16](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/interfaces/async-provider.ts#L16)
-
-___
-
-### createAsyncProviders
-
-▸ **createAsyncProviders**\<`T`\>(`provider`, `token`): `Provider`[]
-
-#### Type parameters
-
-| Name |
-| :------ |
-| `T` |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `provider` | [`AsyncProvider`](../wiki/es-cqrs.AsyncProvider)\<`T`\> |
-| `token` | `string` |
-
-#### Returns
-
-`Provider`[]
-
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/async-provider.ts:46](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/es-cqrs/src/interfaces/async-provider.ts#L46)
+- [createAsyncProvider](../wiki/es-cqrs.Function.createAsyncProvider)
+- [createAsyncProviders](../wiki/es-cqrs.Function.createAsyncProviders)
+- [EventSourcableAggregate](../wiki/es-cqrs.Function.EventSourcableAggregate)
+- [InjectRepository](../wiki/es-cqrs.Function.InjectRepository)

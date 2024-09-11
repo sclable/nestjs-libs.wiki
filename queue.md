@@ -1,31 +1,23 @@
-# Module: queue
+[@sclable/nestjs-libs](../wiki/Home) / queue
 
-## Table of contents
+# queue
+
+## Index
 
 ### Enumerations
 
-- [QueueType](../wiki/queue.QueueType)
+- [QueueType](../wiki/queue.Enumeration.QueueType)
 
 ### Classes
 
-- [QueueModule](../wiki/queue.QueueModule)
+- [QueueModule](../wiki/queue.Class.QueueModule)
 
 ### Interfaces
 
-- [QueueMessage](../wiki/queue.QueueMessage)
-- [QueueModuleOptions](../wiki/queue.QueueModuleOptions)
-- [QueueServiceContract](../wiki/queue.QueueServiceContract)
+- [QueueMessage](../wiki/queue.Interface.QueueMessage)
+- [QueueModuleOptions](../wiki/queue.Interface.QueueModuleOptions)
+- [QueueServiceContract](../wiki/queue.Interface.QueueServiceContract)
 
 ### Variables
 
-- [QUEUE\_SERVICE](../wiki/queue#queue_service)
-
-## Variables
-
-### QUEUE\_SERVICE
-
-• `Const` **QUEUE\_SERVICE**: ``"QUEUE_SERVICE"``
-
-#### Defined in
-
-[packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/90382b45ce8bd0cd356d5a214519f1f7d9cb4a3a/packages/queue/src/constants.ts#L1)
+- [QUEUE\_SERVICE](../wiki/queue.Variable.QUEUE_SERVICE)

@@ -1,7 +1,4 @@
-## @sclable/nestjs-libs
-
-
-### Modules
+## API
 
 - [async-provider](../wiki/async-provider)
 - [auth](../wiki/auth)

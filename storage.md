@@ -1,17 +1,19 @@
-# Module: storage
+[@sclable/nestjs-libs](../wiki/Home) / storage
 
-## Table of contents
+# storage
+
+## Index
 
 ### Enumerations
 
-- [StorageType](../wiki/storage.StorageType)
+- [StorageType](../wiki/storage.Enumeration.StorageType)
 
 ### Classes
 
-- [StorageManager](../wiki/storage.StorageManager)
-- [StorageModule](../wiki/storage.StorageModule)
+- [StorageManager](../wiki/storage.Class.StorageManager)
+- [StorageModule](../wiki/storage.Class.StorageModule)
 
 ### Interfaces
 
-- [StorageDriverContract](../wiki/storage.StorageDriverContract)
-- [StorageModuleOptions](../wiki/storage.StorageModuleOptions)
+- [StorageDriverContract](../wiki/storage.Interface.StorageDriverContract)
+- [StorageModuleOptions](../wiki/storage.Interface.StorageModuleOptions)
