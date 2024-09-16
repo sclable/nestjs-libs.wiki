@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/auth/src/modules/keycloak-auth.module.ts#L18)
+[packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/modules/keycloak-auth.module.ts#L18)
 
 ***
 
@@ -56,4 +56,4 @@
 
 #### Defined in
 
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/auth/src/modules/auth.module.ts#L9)
+[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/modules/auth.module.ts#L9)

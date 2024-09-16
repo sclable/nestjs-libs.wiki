@@ -45,4 +45,4 @@ export class SomeCommandHandler implements ICommandHandler<AccountNameChangeComm
 
 ## Defined in
 
-[packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/interfaces/command.ts#L43)
+[packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/interfaces/command.ts#L43)

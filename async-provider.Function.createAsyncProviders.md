@@ -30,4 +30,4 @@ token for the provider (use this token with the `@Inject(<token>)` decorator)
 
 ## Defined in
 
-[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/async-provider/index.ts#L56)
+[packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/async-provider/index.ts#L56)

@@ -73,7 +73,7 @@ export class AccountAggregate extends Aggregate {
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/aggregate.ts#L51)
+[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/aggregate.ts#L51)
 
 ## Properties
 
@@ -87,7 +87,7 @@ export class AccountAggregate extends Aggregate {
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/aggregate.ts#L51)
+[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/aggregate.ts#L51)
 
 ***
 
@@ -101,7 +101,7 @@ export class AccountAggregate extends Aggregate {
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/aggregate.ts#L49)
+[packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/aggregate.ts#L49)
 
 ***
 
@@ -115,7 +115,7 @@ export class AccountAggregate extends Aggregate {
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/aggregate.ts#L51)
+[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/aggregate.ts#L51)
 
 ## Methods
 
@@ -147,7 +147,7 @@ The event to apply.
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:59](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/aggregate.ts#L59)
+[packages/es-cqrs/src/aggregate.ts:59](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/aggregate.ts#L59)
 
 ***
 
@@ -181,7 +181,7 @@ event data
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:83](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/aggregate.ts#L83)
+[packages/es-cqrs/src/aggregate.ts:83](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/aggregate.ts#L83)
 
 ***
 
@@ -203,7 +203,7 @@ All uncommitted events.
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:55](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/aggregate.ts#L55)
+[packages/es-cqrs/src/aggregate.ts:55](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/aggregate.ts#L55)
 
 ***
 
@@ -219,4 +219,4 @@ an incremented revision for events
 
 #### Defined in
 
-[packages/es-cqrs/src/aggregate.ts:70](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/es-cqrs/src/aggregate.ts#L70)
+[packages/es-cqrs/src/aggregate.ts:70](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/es-cqrs/src/aggregate.ts#L70)

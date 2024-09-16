@@ -24,7 +24,7 @@ Inject it for
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:29](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/storage/src/storage.manager.ts#L29)
+[packages/storage/src/storage.manager.ts:29](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/storage/src/storage.manager.ts#L29)
 
 ## Methods
 
@@ -42,4 +42,4 @@ Inject it for
 
 #### Defined in
 
-[packages/storage/src/storage.manager.ts:39](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/storage/src/storage.manager.ts#L39)
+[packages/storage/src/storage.manager.ts:39](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/storage/src/storage.manager.ts#L39)

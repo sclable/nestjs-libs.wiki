@@ -20,7 +20,7 @@ ASync provider interface
 
 #### Defined in
 
-[packages/async-provider/index.ts:11](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/async-provider/index.ts#L11)
+[packages/async-provider/index.ts:11](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/async-provider/index.ts#L11)
 
 ***
 
@@ -30,7 +30,7 @@ ASync provider interface
 
 #### Defined in
 
-[packages/async-provider/index.ts:12](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/async-provider/index.ts#L12)
+[packages/async-provider/index.ts:12](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/async-provider/index.ts#L12)
 
 ***
 
@@ -40,7 +40,7 @@ ASync provider interface
 
 #### Defined in
 
-[packages/async-provider/index.ts:13](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/async-provider/index.ts#L13)
+[packages/async-provider/index.ts:13](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/async-provider/index.ts#L13)
 
 ***
 
@@ -58,4 +58,4 @@ ASync provider interface
 
 #### Defined in
 
-[packages/async-provider/index.ts:15](https://github.com/sclable/nestjs-libs/blob/2f3d3503c803ba2a5f4b4ced6121dac3add7a940/packages/async-provider/index.ts#L15)
+[packages/async-provider/index.ts:15](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/async-provider/index.ts#L15)
