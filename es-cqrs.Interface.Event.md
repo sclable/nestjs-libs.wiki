@@ -103,7 +103,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:96](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/es-cqrs/src/interfaces/event.ts#L96)
+[packages/es-cqrs/src/interfaces/event.ts:96](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/interfaces/event.ts#L96)
 
 ***
 
@@ -113,7 +113,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:97](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/es-cqrs/src/interfaces/event.ts#L97)
+[packages/es-cqrs/src/interfaces/event.ts:97](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/interfaces/event.ts#L97)
 
 ***
 
@@ -123,7 +123,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:99](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/es-cqrs/src/interfaces/event.ts#L99)
+[packages/es-cqrs/src/interfaces/event.ts:99](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/interfaces/event.ts#L99)
 
 ***
 
@@ -133,7 +133,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:103](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/es-cqrs/src/interfaces/event.ts#L103)
+[packages/es-cqrs/src/interfaces/event.ts:103](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/interfaces/event.ts#L103)
 
 ***
 
@@ -143,7 +143,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:102](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/es-cqrs/src/interfaces/event.ts#L102)
+[packages/es-cqrs/src/interfaces/event.ts:102](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/interfaces/event.ts#L102)
 
 ***
 
@@ -153,7 +153,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:98](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/es-cqrs/src/interfaces/event.ts#L98)
+[packages/es-cqrs/src/interfaces/event.ts:98](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/interfaces/event.ts#L98)
 
 ***
 
@@ -163,4 +163,4 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:100](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/es-cqrs/src/interfaces/event.ts#L100)
+[packages/es-cqrs/src/interfaces/event.ts:100](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/interfaces/event.ts#L100)
