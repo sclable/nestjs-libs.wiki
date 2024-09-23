@@ -56,7 +56,7 @@ export class AppModule {}
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/storage/src/storage.module.ts#L42)
+[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/storage/src/storage.module.ts#L42)
 
 ***
 
@@ -74,4 +74,4 @@ export class AppModule {}
 
 #### Defined in
 
-[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/storage/src/storage.module.ts#L54)
+[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/storage/src/storage.module.ts#L54)

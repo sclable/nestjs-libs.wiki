@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/application-user.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/contracts/application-user.contract.ts#L9)
+[packages/auth/src/contracts/application-user.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/src/contracts/application-user.contract.ts#L9)
 
 ***
 
@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/application-user.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/contracts/application-user.contract.ts#L8)
+[packages/auth/src/contracts/application-user.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/src/contracts/application-user.contract.ts#L8)
 
 ***
 
@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/application-user.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/contracts/application-user.contract.ts#L11)
+[packages/auth/src/contracts/application-user.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/src/contracts/application-user.contract.ts#L11)
 
 ***
 
@@ -48,7 +48,7 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/application-user.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/contracts/application-user.contract.ts#L7)
+[packages/auth/src/contracts/application-user.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/src/contracts/application-user.contract.ts#L7)
 
 ***
 
@@ -58,7 +58,7 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/application-user.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/contracts/application-user.contract.ts#L12)
+[packages/auth/src/contracts/application-user.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/src/contracts/application-user.contract.ts#L12)
 
 ***
 
@@ -68,7 +68,7 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/application-user.contract.ts:13](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/contracts/application-user.contract.ts#L13)
+[packages/auth/src/contracts/application-user.contract.ts:13](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/src/contracts/application-user.contract.ts#L13)
 
 ***
 
@@ -78,4 +78,4 @@
 
 #### Defined in
 
-[packages/auth/src/contracts/application-user.contract.ts:10](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/src/contracts/application-user.contract.ts#L10)
+[packages/auth/src/contracts/application-user.contract.ts:10](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/src/contracts/application-user.contract.ts#L10)

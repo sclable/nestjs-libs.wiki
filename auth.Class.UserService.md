@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/examples/services/user.service.ts#L44)
+[packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/examples/services/user.service.ts#L44)
 
 ***
 
@@ -58,7 +58,7 @@
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/examples/services/user.service.ts#L31)
+[packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/examples/services/user.service.ts#L31)
 
 ***
 
@@ -80,7 +80,7 @@
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/examples/services/user.service.ts#L27)
+[packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/examples/services/user.service.ts#L27)
 
 ***
 
@@ -104,7 +104,7 @@
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/examples/services/user.service.ts#L35)
+[packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/examples/services/user.service.ts#L35)
 
 ***
 
@@ -126,4 +126,4 @@
 
 #### Defined in
 
-[packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/c4ae80366cc944332826e51d4f5cc72fab3f6266/packages/auth/examples/services/user.service.ts#L51)
+[packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/e59f2ba6c29b25acb0e921b58540365770a624e3/packages/auth/examples/services/user.service.ts#L51)
