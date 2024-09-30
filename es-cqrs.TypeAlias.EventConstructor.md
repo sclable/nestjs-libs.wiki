@@ -28,4 +28,4 @@ Constructor signature used to reconstruct an [[Event]] instance from the event s
 
 ## Defined in
 
-[packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/interfaces/event.ts#L109)
+[packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event.ts#L109)

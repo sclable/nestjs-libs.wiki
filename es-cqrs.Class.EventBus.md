@@ -63,4 +63,4 @@ node\_modules/@nestjs/cqrs/dist/event-bus.d.ts:17
 
 #### Defined in
 
-[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)
+[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)

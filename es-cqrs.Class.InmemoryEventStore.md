@@ -26,7 +26,7 @@ Simplified version of inmemory wolkenkit-eventstore to demonstrate implementing 
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:46](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L46)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:46](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L46)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Close event-store
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:93](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L93)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:93](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L93)
 
 ***
 
@@ -72,7 +72,7 @@ Get events for an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:52](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L52)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:52](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L52)
 
 ***
 
@@ -96,7 +96,7 @@ Get events to replay (default is all)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:76](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L76)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:76](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L76)
 
 ***
 
@@ -120,7 +120,7 @@ Get count of events to replay (default is all)
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:83](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L83)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:83](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L83)
 
 ***
 
@@ -144,7 +144,7 @@ Get the latest snapshot of an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:61](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L61)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:61](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L61)
 
 ***
 
@@ -164,7 +164,7 @@ Init event-store
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:90](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L90)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:90](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L90)
 
 ***
 
@@ -190,7 +190,7 @@ Events are accessed through `Aggregate.getUncommittedEvents()`
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:57](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L57)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:57](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L57)
 
 ***
 
@@ -214,4 +214,4 @@ Save a snapshot of an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/event-store/inmemory-event-store.ts:67](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L67)
+[packages/es-cqrs/src/event-store/inmemory-event-store.ts:67](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L67)

@@ -14,4 +14,4 @@
 
 ## Defined in
 
-[packages/auth/src/decorators/user.decorator.ts:3](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/auth/src/decorators/user.decorator.ts#L3)
+[packages/auth/src/decorators/user.decorator.ts:3](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/auth/src/decorators/user.decorator.ts#L3)

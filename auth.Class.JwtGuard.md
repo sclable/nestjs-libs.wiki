@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/auth/src/guards/jwt.guard.ts#L10)
+[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/auth/src/guards/jwt.guard.ts#L10)
 
 ## Methods
 
@@ -56,4 +56,4 @@ proceed.
 
 #### Defined in
 
-[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/e633c771579a2d56103de3d378a0d62a08dc5400/packages/auth/src/guards/jwt.guard.ts#L16)
+[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/auth/src/guards/jwt.guard.ts#L16)
