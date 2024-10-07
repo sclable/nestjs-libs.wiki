@@ -21,7 +21,7 @@ Close event-store
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:39](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event-store-provider.ts#L39)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:39](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L39)
 
 ***
 
@@ -43,7 +43,7 @@ Get events for an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:21](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event-store-provider.ts#L21)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:21](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L21)
 
 ***
 
@@ -63,7 +63,7 @@ Get events to replay (default is all)
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:33](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event-store-provider.ts#L33)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:33](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L33)
 
 ***
 
@@ -83,7 +83,7 @@ Get count of events to replay (default is all)
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:35](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event-store-provider.ts#L35)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:35](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L35)
 
 ***
 
@@ -103,7 +103,7 @@ Get the latest snapshot of an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:29](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event-store-provider.ts#L29)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:29](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L29)
 
 ***
 
@@ -119,7 +119,7 @@ Init event-store
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:37](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event-store-provider.ts#L37)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:37](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L37)
 
 ***
 
@@ -141,7 +141,7 @@ Events are accessed through `Aggregate.getUncommittedEvents()`
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:27](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event-store-provider.ts#L27)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:27](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L27)
 
 ***
 
@@ -161,4 +161,4 @@ Save a snapshot of an aggregate
 
 #### Defined in
 
-[packages/es-cqrs/src/interfaces/event-store-provider.ts:31](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/es-cqrs/src/interfaces/event-store-provider.ts#L31)
+[packages/es-cqrs/src/interfaces/event-store-provider.ts:31](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event-store-provider.ts#L31)

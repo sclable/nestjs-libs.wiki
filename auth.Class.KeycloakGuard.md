@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/auth/src/guards/keycloak.guard.ts#L9)
+[packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/guards/keycloak.guard.ts#L9)
 
 ## Methods
 
@@ -54,4 +54,4 @@ proceed.
 
 #### Defined in
 
-[packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/auth/src/guards/keycloak.guard.ts#L12)
+[packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/guards/keycloak.guard.ts#L12)

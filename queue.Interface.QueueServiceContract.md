@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[packages/queue/src/contracts/queue-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/queue/src/contracts/queue-service.contract.ts#L5)
+[packages/queue/src/contracts/queue-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/queue/src/contracts/queue-service.contract.ts#L5)
 
 ***
 
@@ -48,4 +48,4 @@
 
 #### Defined in
 
-[packages/queue/src/contracts/queue-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/ba3cf907b71a1da141cc1ec9dad88cc9e1b11f65/packages/queue/src/contracts/queue-service.contract.ts#L4)
+[packages/queue/src/contracts/queue-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/queue/src/contracts/queue-service.contract.ts#L4)
