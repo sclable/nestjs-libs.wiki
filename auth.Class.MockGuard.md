@@ -2,7 +2,7 @@
 
 # Class: MockGuard
 
-Defined in: [packages/auth/src/guards/mock.guard.ts:5](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/mock.guard.ts#L5)
+Defined in: [packages/auth/src/guards/mock.guard.ts:5](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/auth/src/guards/mock.guard.ts#L5)
 
 ## Extends
 
@@ -36,7 +36,7 @@ Defined in: node\_modules/@nestjs/passport/dist/interfaces/type.interface.d.ts:2
 
 > **canActivate**(`context`): `boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
-Defined in: [packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/mock.guard.ts#L6)
+Defined in: [packages/auth/src/guards/mock.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/auth/src/guards/mock.guard.ts#L6)
 
 #### Parameters
 

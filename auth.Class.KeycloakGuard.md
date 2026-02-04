@@ -2,7 +2,7 @@
 
 # Class: KeycloakGuard
 
-Defined in: [packages/auth/src/guards/keycloak.guard.ts:8](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/keycloak.guard.ts#L8)
+Defined in: [packages/auth/src/guards/keycloak.guard.ts:8](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/auth/src/guards/keycloak.guard.ts#L8)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/auth/src/guards/keycloak.guard.ts:8](https://github.com/sc
 
 > **new KeycloakGuard**(`reflector`): `KeycloakGuard`
 
-Defined in: [packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/keycloak.guard.ts#L9)
+Defined in: [packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/auth/src/guards/keycloak.guard.ts#L9)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sc
 
 > **canActivate**(`context`): `boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
-Defined in: [packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/keycloak.guard.ts#L12)
+Defined in: [packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/auth/src/guards/keycloak.guard.ts#L12)
 
 #### Parameters
 

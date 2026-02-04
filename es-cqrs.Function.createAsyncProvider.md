@@ -4,7 +4,7 @@
 
 > **createAsyncProvider**\<`T`\>(`provider`, `token`): `Provider`
 
-Defined in: [packages/es-cqrs/src/interfaces/async-provider.ts:16](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/async-provider.ts#L16)
+Defined in: [packages/es-cqrs/src/interfaces/async-provider.ts:16](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/es-cqrs/src/interfaces/async-provider.ts#L16)
 
 ## Type Parameters
 
