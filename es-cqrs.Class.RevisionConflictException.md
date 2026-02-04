@@ -2,6 +2,8 @@
 
 # Class: RevisionConflictException
 
+Defined in: [packages/es-cqrs/src/event-store/revision-conflict.exception.ts:6](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L6)
+
 Exception for missing aggregate
 
 ## Extends
@@ -10,25 +12,25 @@ Exception for missing aggregate
 
 ## Constructors
 
-### new RevisionConflictException()
+### Constructor
 
-> **new RevisionConflictException**(`info`): [`RevisionConflictException`](../wiki/es-cqrs.Class.RevisionConflictException)
+> **new RevisionConflictException**(`info`): `RevisionConflictException`
+
+Defined in: [packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
 
 #### Parameters
 
-• **info**: `EventStoreExceptionInfo`
+##### info
+
+`EventStoreExceptionInfo`
 
 #### Returns
 
-[`RevisionConflictException`](../wiki/es-cqrs.Class.RevisionConflictException)
+`RevisionConflictException`
 
 #### Overrides
 
-[`EventStoreException`](../wiki/es-cqrs.Class.EventStoreException).[`constructor`](../wiki/es-cqrs.Class.EventStoreException#constructors)
-
-#### Defined in
-
-[packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
+[`EventStoreException`](../wiki/es-cqrs.Class.EventStoreException).[`constructor`](../wiki/es-cqrs.Class.EventStoreException#constructor)
 
 ## Properties
 
@@ -36,10 +38,8 @@ Exception for missing aggregate
 
 > `readonly` **info**: `EventStoreExceptionInfo`
 
+Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+
 #### Inherited from
 
 [`EventStoreException`](../wiki/es-cqrs.Class.EventStoreException).[`info`](../wiki/es-cqrs.Class.EventStoreException#info)
-
-#### Defined in
-
-[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)

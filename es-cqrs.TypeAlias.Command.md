@@ -2,7 +2,9 @@
 
 # Type Alias: Command
 
-> **Command**: `INestCommand`
+> **Command** = `INestCommand`
+
+Defined in: [packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/command.ts#L43)
 
 Command interface
 
@@ -42,7 +44,3 @@ export class SomeCommandHandler implements ICommandHandler<AccountNameChangeComm
   }
 }
 ```
-
-## Defined in
-
-[packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/command.ts#L43)

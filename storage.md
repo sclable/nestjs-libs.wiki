@@ -2,18 +2,16 @@
 
 # storage
 
-## Index
-
-### Enumerations
+## Enumerations
 
 - [StorageType](../wiki/storage.Enumeration.StorageType)
 
-### Classes
+## Classes
 
 - [StorageManager](../wiki/storage.Class.StorageManager)
 - [StorageModule](../wiki/storage.Class.StorageModule)
 
-### Interfaces
+## Interfaces
 
 - [StorageDriverContract](../wiki/storage.Interface.StorageDriverContract)
 - [StorageModuleOptions](../wiki/storage.Interface.StorageModuleOptions)

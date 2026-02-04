@@ -2,11 +2,15 @@
 
 # Interface: QueueModuleOptions
 
+Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:8](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/queue/src/interfaces/queue-module-options.interface.ts#L8)
+
 ## Properties
 
 ### config
 
 > **config**: `object`
+
+Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/queue/src/interfaces/queue-module-options.interface.ts#L10)
 
 #### azure-service-bus?
 
@@ -24,16 +28,10 @@
 
 > `optional` **rabbitmq**: `RabbitmqAdapterOptions`
 
-#### Defined in
-
-[packages/queue/src/interfaces/queue-module-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/queue/src/interfaces/queue-module-options.interface.ts#L10)
-
 ***
 
 ### type
 
 > **type**: [`QueueType`](../wiki/queue.Enumeration.QueueType)
 
-#### Defined in
-
-[packages/queue/src/interfaces/queue-module-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/queue/src/interfaces/queue-module-options.interface.ts#L9)
+Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/queue/src/interfaces/queue-module-options.interface.ts#L9)

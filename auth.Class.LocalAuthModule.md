@@ -2,19 +2,21 @@
 
 # Class: LocalAuthModule
 
+Defined in: [packages/auth/src/modules/local-auth.module.ts:16](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/modules/local-auth.module.ts#L16)
+
 ## Extends
 
 - `AuthModule`
 
 ## Constructors
 
-### new LocalAuthModule()
+### Constructor
 
-> **new LocalAuthModule**(): [`LocalAuthModule`](../wiki/auth.Class.LocalAuthModule)
+> **new LocalAuthModule**(): `LocalAuthModule`
 
 #### Returns
 
-[`LocalAuthModule`](../wiki/auth.Class.LocalAuthModule)
+`LocalAuthModule`
 
 #### Inherited from
 
@@ -26,25 +28,29 @@
 
 > `static` **forRootAsync**(`asyncOptions`, `provideControllers`): `DynamicModule`
 
+Defined in: [packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/modules/local-auth.module.ts#L17)
+
 #### Parameters
 
-• **asyncOptions**: `AsyncProvider`\<`AuthModuleOptions`\>
+##### asyncOptions
 
-• **provideControllers**: `boolean` = `true`
+`AsyncProvider`\<`AuthModuleOptions`\>
+
+##### provideControllers
+
+`boolean` = `true`
 
 #### Returns
 
 `DynamicModule`
-
-#### Defined in
-
-[packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/modules/local-auth.module.ts#L17)
 
 ***
 
 ### getUserServiceProvider()
 
 > `protected` `static` **getUserServiceProvider**(): `Provider`\<[`UserServiceContract`](../wiki/auth.Interface.UserServiceContract)\<[`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)\>\>
+
+Defined in: [packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/modules/auth.module.ts#L9)
 
 #### Returns
 
@@ -53,7 +59,3 @@
 #### Inherited from
 
 `AuthModule.getUserServiceProvider`
-
-#### Defined in
-
-[packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/modules/auth.module.ts#L9)

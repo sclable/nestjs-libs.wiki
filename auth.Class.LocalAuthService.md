@@ -2,37 +2,43 @@
 
 # Class: LocalAuthService\<UserType\>
 
+Defined in: [packages/auth/src/services/local-auth.service.ts:9](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/local-auth.service.ts#L9)
+
 ## Extends
 
 - `AuthService`\<`UserType`\>
 
 ## Type Parameters
 
-• **UserType** *extends* [`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)
+### UserType
+
+`UserType` *extends* [`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)
 
 ## Constructors
 
-### new LocalAuthService()
+### Constructor
 
-> **new LocalAuthService**\<`UserType`\>(`userService`, `jwtService`): [`LocalAuthService`](../wiki/auth.Class.LocalAuthService)\<`UserType`\>
+> **new LocalAuthService**\<`UserType`\>(`userService`, `jwtService`): `LocalAuthService`\<`UserType`\>
+
+Defined in: [packages/auth/src/services/local-auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/local-auth.service.ts#L12)
 
 #### Parameters
 
-• **userService**: [`UserServiceContract`](../wiki/auth.Interface.UserServiceContract)\<`UserType`\>
+##### userService
 
-• **jwtService**: `JwtService`
+[`UserServiceContract`](../wiki/auth.Interface.UserServiceContract)\<`UserType`\>
+
+##### jwtService
+
+`JwtService`
 
 #### Returns
 
-[`LocalAuthService`](../wiki/auth.Class.LocalAuthService)\<`UserType`\>
+`LocalAuthService`\<`UserType`\>
 
 #### Overrides
 
 `AuthService<UserType>.constructor`
-
-#### Defined in
-
-[packages/auth/src/services/local-auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/local-auth.service.ts#L12)
 
 ## Properties
 
@@ -40,13 +46,11 @@
 
 > `protected` `readonly` **jwtService**: `JwtService`
 
+Defined in: [packages/auth/src/services/local-auth.service.ts:14](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/local-auth.service.ts#L14)
+
 #### Inherited from
 
 `AuthService.jwtService`
-
-#### Defined in
-
-[packages/auth/src/services/local-auth.service.ts:14](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/local-auth.service.ts#L14)
 
 ## Methods
 
@@ -54,9 +58,13 @@
 
 > **addToBlacklist**(`jwtPayload`): `void`
 
+Defined in: [packages/auth/src/services/auth.service.ts:38](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/auth.service.ts#L38)
+
 #### Parameters
 
-• **jwtPayload**: `JwtPayload`
+##### jwtPayload
+
+`JwtPayload`
 
 #### Returns
 
@@ -66,19 +74,19 @@
 
 `AuthService.addToBlacklist`
 
-#### Defined in
-
-[packages/auth/src/services/auth.service.ts:38](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/auth.service.ts#L38)
-
 ***
 
 ### decodeAuthorizationHeaderToken()
 
 > **decodeAuthorizationHeaderToken**(`headerToken`): `JwtPayload`
 
+Defined in: [packages/auth/src/services/auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/auth.service.ts#L21)
+
 #### Parameters
 
-• **headerToken**: `string`
+##### headerToken
+
+`string`
 
 #### Returns
 
@@ -88,49 +96,45 @@
 
 `AuthService.decodeAuthorizationHeaderToken`
 
-#### Defined in
-
-[packages/auth/src/services/auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/auth.service.ts#L21)
-
 ***
 
 ### getAccessToken()
 
 > **getAccessToken**(`user`): `Promise`\<`string`\>
 
+Defined in: [packages/auth/src/services/local-auth.service.ts:23](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/local-auth.service.ts#L23)
+
 #### Parameters
 
-• **user**: [`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)
+##### user
+
+[`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)
 
 #### Returns
 
 `Promise`\<`string`\>
 
-#### Defined in
-
-[packages/auth/src/services/local-auth.service.ts:23](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/local-auth.service.ts#L23)
-
 ***
 
 ### getApplicationUser()
 
-> **getApplicationUser**(`token`): `Promise`\<`null` \| `UserType`\>
+> **getApplicationUser**(`token`): `Promise`\<`UserType` \| `null`\>
+
+Defined in: [packages/auth/src/services/local-auth.service.ts:35](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/local-auth.service.ts#L35)
 
 #### Parameters
 
-• **token**: `JwtPayload`
+##### token
+
+`JwtPayload`
 
 #### Returns
 
-`Promise`\<`null` \| `UserType`\>
+`Promise`\<`UserType` \| `null`\>
 
 #### Overrides
 
 `AuthService.getApplicationUser`
-
-#### Defined in
-
-[packages/auth/src/services/local-auth.service.ts:35](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/local-auth.service.ts#L35)
 
 ***
 
@@ -138,9 +142,13 @@
 
 > **isBlackListed**(`jwtPayload`): `boolean`
 
+Defined in: [packages/auth/src/services/auth.service.ts:34](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/auth.service.ts#L34)
+
 #### Parameters
 
-• **jwtPayload**: `JwtPayload`
+##### jwtPayload
+
+`JwtPayload`
 
 #### Returns
 
@@ -150,19 +158,19 @@
 
 `AuthService.isBlackListed`
 
-#### Defined in
-
-[packages/auth/src/services/auth.service.ts:34](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/auth.service.ts#L34)
-
 ***
 
 ### isValid()
 
 > **isValid**(`jwtPayload`): `boolean`
 
+Defined in: [packages/auth/src/services/auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/auth.service.ts#L25)
+
 #### Parameters
 
-• **jwtPayload**: `JwtPayload`
+##### jwtPayload
+
+`JwtPayload`
 
 #### Returns
 
@@ -172,29 +180,27 @@
 
 `AuthService.isValid`
 
-#### Defined in
-
-[packages/auth/src/services/auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/auth.service.ts#L25)
-
 ***
 
 ### validateUser()
 
-> **validateUser**(`username`, `password`): `Promise`\<`null` \| `UserType`\>
+> **validateUser**(`username`, `password`): `Promise`\<`UserType` \| `null`\>
+
+Defined in: [packages/auth/src/services/local-auth.service.ts:19](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/local-auth.service.ts#L19)
 
 #### Parameters
 
-• **username**: `string`
+##### username
 
-• **password**: `string`
+`string`
+
+##### password
+
+`string`
 
 #### Returns
 
-`Promise`\<`null` \| `UserType`\>
-
-#### Defined in
-
-[packages/auth/src/services/local-auth.service.ts:19](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/local-auth.service.ts#L19)
+`Promise`\<`UserType` \| `null`\>
 
 ***
 
@@ -202,11 +208,17 @@
 
 > `protected` `static` **userDataChanged**(`user`, `token`): `boolean`
 
+Defined in: [packages/auth/src/services/auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/services/auth.service.ts#L12)
+
 #### Parameters
 
-• **user**: [`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)
+##### user
 
-• **token**: `JwtPayload`
+[`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)
+
+##### token
+
+`JwtPayload`
 
 #### Returns
 
@@ -215,7 +227,3 @@
 #### Inherited from
 
 `AuthService.userDataChanged`
-
-#### Defined in
-
-[packages/auth/src/services/auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/services/auth.service.ts#L12)

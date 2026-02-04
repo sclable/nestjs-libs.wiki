@@ -2,6 +2,8 @@
 
 # Class: ReplayService
 
+Defined in: [packages/es-cqrs/src/event-store/replay.service.ts:56](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/replay.service.ts#L56)
+
 This service is used to replay events from the event store
 
 Can be run in a separate script.
@@ -39,37 +41,47 @@ run()
 
 ## Constructors
 
-### new ReplayService()
+### Constructor
 
-> **new ReplayService**(`eventStore`, `eventBus`, `logger`, `options`): [`ReplayService`](../wiki/es-cqrs.Class.ReplayService)
+> **new ReplayService**(`eventStore`, `eventBus`, `logger`, `options`): `ReplayService`
+
+Defined in: [packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/replay.service.ts#L57)
 
 #### Parameters
 
-• **eventStore**: [`EventStoreProvider`](../wiki/es-cqrs.Interface.EventStoreProvider)
+##### eventStore
 
-• **eventBus**: [`EventBus`](../wiki/es-cqrs.Class.EventBus)
+[`EventStoreProvider`](../wiki/es-cqrs.Interface.EventStoreProvider)
 
-• **logger**: `Logger`
+##### eventBus
 
-• **options**: [`EventStoreOptions`](../wiki/es-cqrs.Interface.EventStoreOptions)
+[`EventBus`](../wiki/es-cqrs.Class.EventBus)
+
+##### logger
+
+`Logger`
+
+##### options
+
+[`EventStoreOptions`](../wiki/es-cqrs.Interface.EventStoreOptions)
 
 #### Returns
 
-[`ReplayService`](../wiki/es-cqrs.Class.ReplayService)
-
-#### Defined in
-
-[packages/es-cqrs/src/event-store/replay.service.ts:57](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/event-store/replay.service.ts#L57)
+`ReplayService`
 
 ## Methods
 
 ### replay()
 
-> **replay**(`replayOptions`?): `Promise`\<`number`\>
+> **replay**(`replayOptions?`): `Promise`\<`number`\>
+
+Defined in: [packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/replay.service.ts#L68)
 
 #### Parameters
 
-• **replayOptions?**: [`ReplayOptions`](../wiki/es-cqrs.Interface.ReplayOptions)
+##### replayOptions?
+
+[`ReplayOptions`](../wiki/es-cqrs.Interface.ReplayOptions)
 
 replay options
 
@@ -78,7 +90,3 @@ replay options
 `Promise`\<`number`\>
 
 number of events replayed
-
-#### Defined in
-
-[packages/es-cqrs/src/event-store/replay.service.ts:68](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/event-store/replay.service.ts#L68)

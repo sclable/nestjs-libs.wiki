@@ -2,6 +2,8 @@
 
 # Class: DefaultEvent\<T\>
 
+Defined in: [packages/es-cqrs/src/default-event.ts:16](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L16)
+
 Default [[Event]] implementation
 
 Usage:
@@ -20,7 +22,9 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 ## Type Parameters
 
-• **T**
+### T
+
+`T`
 
 ## Implements
 
@@ -28,33 +32,45 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 ## Constructors
 
-### new DefaultEvent()
+### Constructor
 
-> **new DefaultEvent**\<`T`\>(`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions`?): [`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent)\<`T`\>
+> **new DefaultEvent**\<`T`\>(`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions?`): `DefaultEvent`\<`T`\>
+
+Defined in: [packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L17)
 
 #### Parameters
 
-• **aggregateId**: `string`
+##### aggregateId
 
-• **aggregateType**: `string`
+`string`
 
-• **revision**: `number`
+##### aggregateType
 
-• **createdAt**: `Date`
+`string`
 
-• **userId**: `string`
+##### revision
 
-• **data**: `T`
+`number`
 
-• **customOptions?**: [`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
+##### createdAt
+
+`Date`
+
+##### userId
+
+`string`
+
+##### data
+
+`T`
+
+##### customOptions?
+
+[`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
 
 #### Returns
 
-[`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent)\<`T`\>
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L17)
+`DefaultEvent`\<`T`\>
 
 ## Properties
 
@@ -62,13 +78,11 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 > `readonly` **aggregateId**: `string`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:18](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L18)
+
 #### Implementation of
 
 [`Event`](../wiki/es-cqrs.Interface.Event).[`aggregateId`](../wiki/es-cqrs.Interface.Event#aggregateid)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:18](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L18)
 
 ***
 
@@ -76,13 +90,11 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 > `readonly` **aggregateType**: `string`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:19](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L19)
+
 #### Implementation of
 
 [`Event`](../wiki/es-cqrs.Interface.Event).[`aggregateType`](../wiki/es-cqrs.Interface.Event#aggregatetype)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:19](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L19)
 
 ***
 
@@ -90,13 +102,11 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 > `readonly` **createdAt**: `Date`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:21](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L21)
+
 #### Implementation of
 
 [`Event`](../wiki/es-cqrs.Interface.Event).[`createdAt`](../wiki/es-cqrs.Interface.Event#createdat)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:21](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L21)
 
 ***
 
@@ -104,13 +114,11 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 > `readonly` `optional` **customOptions**: [`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
 
+Defined in: [packages/es-cqrs/src/default-event.ts:24](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L24)
+
 #### Implementation of
 
 [`Event`](../wiki/es-cqrs.Interface.Event).[`customOptions`](../wiki/es-cqrs.Interface.Event#customoptions)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:24](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L24)
 
 ***
 
@@ -118,13 +126,11 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 > `readonly` **data**: `T`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:23](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L23)
+
 #### Implementation of
 
 [`Event`](../wiki/es-cqrs.Interface.Event).[`data`](../wiki/es-cqrs.Interface.Event#data)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:23](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L23)
 
 ***
 
@@ -132,13 +138,11 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 > `readonly` **revision**: `number`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:20](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L20)
+
 #### Implementation of
 
 [`Event`](../wiki/es-cqrs.Interface.Event).[`revision`](../wiki/es-cqrs.Interface.Event#revision)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:20](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L20)
 
 ***
 
@@ -146,10 +150,8 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 > `readonly` **userId**: `string`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:22](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L22)
+
 #### Implementation of
 
 [`Event`](../wiki/es-cqrs.Interface.Event).[`userId`](../wiki/es-cqrs.Interface.Event#userid)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:22](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L22)

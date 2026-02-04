@@ -2,13 +2,17 @@
 
 # Interface: UserServiceContract\<UserType\>
 
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/contracts/user-service.contract.ts#L4)
+
 ## Extended by
 
 - [`TestUserServiceContract`](../wiki/auth.Interface.TestUserServiceContract)
 
 ## Type Parameters
 
-• **UserType** *extends* [`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)
+### UserType
+
+`UserType` *extends* [`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)
 
 ## Methods
 
@@ -16,73 +20,75 @@
 
 > **createFromExternalUserData**(`userData`): `UserID` \| `Promise`\<`UserID`\>
 
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/contracts/user-service.contract.ts#L11)
+
 #### Parameters
 
-• **userData**: [`AuthProviderUserContract`](../wiki/auth.Interface.AuthProviderUserContract)
+##### userData
+
+[`AuthProviderUserContract`](../wiki/auth.Interface.AuthProviderUserContract)
 
 #### Returns
 
 `UserID` \| `Promise`\<`UserID`\>
 
-#### Defined in
-
-[packages/auth/src/contracts/user-service.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/contracts/user-service.contract.ts#L11)
-
 ***
 
 ### getOneByExternalId()
 
-> **getOneByExternalId**(`externalId`): `null` \| `UserType` \| `Promise`\<`null` \| `UserType`\>
+> **getOneByExternalId**(`externalId`): `UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
+
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/contracts/user-service.contract.ts#L6)
 
 #### Parameters
 
-• **externalId**: `UserID`
+##### externalId
+
+`UserID`
 
 #### Returns
 
-`null` \| `UserType` \| `Promise`\<`null` \| `UserType`\>
-
-#### Defined in
-
-[packages/auth/src/contracts/user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/contracts/user-service.contract.ts#L6)
+`UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
 
 ***
 
 ### getOneById()
 
-> **getOneById**(`userId`): `null` \| `UserType` \| `Promise`\<`null` \| `UserType`\>
+> **getOneById**(`userId`): `UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
+
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/contracts/user-service.contract.ts#L5)
 
 #### Parameters
 
-• **userId**: `UserID`
+##### userId
+
+`UserID`
 
 #### Returns
 
-`null` \| `UserType` \| `Promise`\<`null` \| `UserType`\>
-
-#### Defined in
-
-[packages/auth/src/contracts/user-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/contracts/user-service.contract.ts#L5)
+`UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
 
 ***
 
 ### getOneByUsernameAndPassword()
 
-> **getOneByUsernameAndPassword**(`username`, `password`): `null` \| `UserType` \| `Promise`\<`null` \| `UserType`\>
+> **getOneByUsernameAndPassword**(`username`, `password`): `UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
+
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/contracts/user-service.contract.ts#L7)
 
 #### Parameters
 
-• **username**: `string`
+##### username
 
-• **password**: `string`
+`string`
+
+##### password
+
+`string`
 
 #### Returns
 
-`null` \| `UserType` \| `Promise`\<`null` \| `UserType`\>
-
-#### Defined in
-
-[packages/auth/src/contracts/user-service.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/contracts/user-service.contract.ts#L7)
+`UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
 
 ***
 
@@ -90,14 +96,14 @@
 
 > **updateFromExternalUserData**(`userData`): `UserID` \| `Promise`\<`UserID`\>
 
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/contracts/user-service.contract.ts#L12)
+
 #### Parameters
 
-• **userData**: [`AuthProviderUserContract`](../wiki/auth.Interface.AuthProviderUserContract)
+##### userData
+
+[`AuthProviderUserContract`](../wiki/auth.Interface.AuthProviderUserContract)
 
 #### Returns
 
 `UserID` \| `Promise`\<`UserID`\>
-
-#### Defined in
-
-[packages/auth/src/contracts/user-service.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/contracts/user-service.contract.ts#L12)

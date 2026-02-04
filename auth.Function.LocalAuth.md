@@ -4,10 +4,8 @@
 
 > **LocalAuth**(): `CustomDecorator`\<`string`\>
 
+Defined in: [packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/decorators/local-auth.decorator.ts#L4)
+
 ## Returns
 
 `CustomDecorator`\<`string`\>
-
-## Defined in
-
-[packages/auth/src/decorators/local-auth.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/decorators/local-auth.decorator.ts#L4)

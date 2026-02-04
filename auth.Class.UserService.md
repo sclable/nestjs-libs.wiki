@@ -2,19 +2,21 @@
 
 # Class: UserService
 
+Defined in: [packages/auth/examples/services/user.service.ts:9](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/examples/services/user.service.ts#L9)
+
 ## Implements
 
 - [`UserServiceContract`](../wiki/auth.Interface.UserServiceContract)\<[`ApplicationUser`](../wiki/auth.Interface.ApplicationUser)\>
 
 ## Constructors
 
-### new UserService()
+### Constructor
 
-> **new UserService**(): [`UserService`](../wiki/auth.Class.UserService)
+> **new UserService**(): `UserService`
 
 #### Returns
 
-[`UserService`](../wiki/auth.Class.UserService)
+`UserService`
 
 ## Methods
 
@@ -22,9 +24,13 @@
 
 > **createFromExternalUserData**(`userData`): `UserID`
 
+Defined in: [packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/examples/services/user.service.ts#L44)
+
 #### Parameters
 
-• **userData**: [`AuthProviderUserContract`](../wiki/auth.Interface.AuthProviderUserContract)
+##### userData
+
+[`AuthProviderUserContract`](../wiki/auth.Interface.AuthProviderUserContract)
 
 #### Returns
 
@@ -34,77 +40,75 @@
 
 [`UserServiceContract`](../wiki/auth.Interface.UserServiceContract).[`createFromExternalUserData`](../wiki/auth.Interface.UserServiceContract#createfromexternaluserdata)
 
-#### Defined in
-
-[packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/examples/services/user.service.ts#L44)
-
 ***
 
 ### getOneByExternalId()
 
-> **getOneByExternalId**(`id`): `null` \| [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser)
+> **getOneByExternalId**(`id`): [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
+
+Defined in: [packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/examples/services/user.service.ts#L31)
 
 #### Parameters
 
-• **id**: `string`
+##### id
+
+`string`
 
 #### Returns
 
-`null` \| [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser)
+[`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
 
 #### Implementation of
 
 [`UserServiceContract`](../wiki/auth.Interface.UserServiceContract).[`getOneByExternalId`](../wiki/auth.Interface.UserServiceContract#getonebyexternalid)
 
-#### Defined in
-
-[packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/examples/services/user.service.ts#L31)
-
 ***
 
 ### getOneById()
 
-> **getOneById**(`id`): `null` \| [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser)
+> **getOneById**(`id`): [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
+
+Defined in: [packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/examples/services/user.service.ts#L27)
 
 #### Parameters
 
-• **id**: `string`
+##### id
+
+`string`
 
 #### Returns
 
-`null` \| [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser)
+[`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
 
 #### Implementation of
 
 [`UserServiceContract`](../wiki/auth.Interface.UserServiceContract).[`getOneById`](../wiki/auth.Interface.UserServiceContract#getonebyid)
 
-#### Defined in
-
-[packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/examples/services/user.service.ts#L27)
-
 ***
 
 ### getOneByUsernameAndPassword()
 
-> **getOneByUsernameAndPassword**(`username`, `password`): `null` \| [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser)
+> **getOneByUsernameAndPassword**(`username`, `password`): [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
+
+Defined in: [packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/examples/services/user.service.ts#L35)
 
 #### Parameters
 
-• **username**: `string`
+##### username
 
-• **password**: `string`
+`string`
+
+##### password
+
+`string`
 
 #### Returns
 
-`null` \| [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser)
+[`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
 
 #### Implementation of
 
 [`UserServiceContract`](../wiki/auth.Interface.UserServiceContract).[`getOneByUsernameAndPassword`](../wiki/auth.Interface.UserServiceContract#getonebyusernameandpassword)
-
-#### Defined in
-
-[packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/examples/services/user.service.ts#L35)
 
 ***
 
@@ -112,9 +116,13 @@
 
 > **updateFromExternalUserData**(`userData`): `UserID`
 
+Defined in: [packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/examples/services/user.service.ts#L51)
+
 #### Parameters
 
-• **userData**: [`AuthProviderUserContract`](../wiki/auth.Interface.AuthProviderUserContract)
+##### userData
+
+[`AuthProviderUserContract`](../wiki/auth.Interface.AuthProviderUserContract)
 
 #### Returns
 
@@ -123,7 +131,3 @@
 #### Implementation of
 
 [`UserServiceContract`](../wiki/auth.Interface.UserServiceContract).[`updateFromExternalUserData`](../wiki/auth.Interface.UserServiceContract#updatefromexternaluserdata)
-
-#### Defined in
-
-[packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/examples/services/user.service.ts#L51)

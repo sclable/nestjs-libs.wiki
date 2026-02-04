@@ -2,9 +2,7 @@
 
 # auth
 
-## Index
-
-### Classes
+## Classes
 
 - [ExternalAuthService](../wiki/auth.Class.ExternalAuthService)
 - [JwtGuard](../wiki/auth.Class.JwtGuard)
@@ -16,7 +14,7 @@
 - [MockGuard](../wiki/auth.Class.MockGuard)
 - [UserService](../wiki/auth.Class.UserService)
 
-### Interfaces
+## Interfaces
 
 - [ApplicationUser](../wiki/auth.Interface.ApplicationUser)
 - [ApplicationUserContract](../wiki/auth.Interface.ApplicationUserContract)
@@ -26,8 +24,11 @@
 - [TestUserServiceContract](../wiki/auth.Interface.TestUserServiceContract)
 - [UserServiceContract](../wiki/auth.Interface.UserServiceContract)
 
-### Functions
+## Variables
+
+- [RequestUser](../wiki/auth.Variable.RequestUser)
+
+## Functions
 
 - [LocalAuth](../wiki/auth.Function.LocalAuth)
 - [Public](../wiki/auth.Function.Public)
-- [RequestUser](../wiki/auth.Function.RequestUser)

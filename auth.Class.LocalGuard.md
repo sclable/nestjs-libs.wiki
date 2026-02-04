@@ -2,31 +2,33 @@
 
 # Class: LocalGuard
 
+Defined in: [packages/auth/src/guards/local.guard.ts:5](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/local.guard.ts#L5)
+
 ## Extends
 
 - `IAuthGuard`
 
 ## Constructors
 
-### new LocalGuard()
+### Constructor
 
-> **new LocalGuard**(...`args`): [`LocalGuard`](../wiki/auth.Class.LocalGuard)
+> **new LocalGuard**(...`args`): `LocalGuard`
+
+Defined in: node\_modules/@nestjs/passport/dist/interfaces/type.interface.d.ts:2
 
 #### Parameters
 
-• ...**args**: `any`[]
+##### args
+
+...`any`[]
 
 #### Returns
 
-[`LocalGuard`](../wiki/auth.Class.LocalGuard)
+`LocalGuard`
 
 #### Inherited from
 
 `AuthGuard('local').constructor`
-
-#### Defined in
-
-node\_modules/@nestjs/passport/dist/interfaces/type.interface.d.ts:2
 
 ## Methods
 
@@ -34,9 +36,13 @@ node\_modules/@nestjs/passport/dist/interfaces/type.interface.d.ts:2
 
 > **canActivate**(`context`): `boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
+Defined in: [packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/local.guard.ts#L6)
+
 #### Parameters
 
-• **context**: `ExecutionContext`
+##### context
+
+`ExecutionContext`
 
 Current execution context. Provides access to details about
 the current request pipeline.
@@ -51,7 +57,3 @@ proceed.
 #### Overrides
 
 `AuthGuard('local').canActivate`
-
-#### Defined in
-
-[packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/guards/local.guard.ts#L6)

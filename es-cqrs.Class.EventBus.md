@@ -2,6 +2,8 @@
 
 # Class: EventBus
 
+Defined in: [packages/es-cqrs/src/rate-limited-event-bus.ts:18](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/rate-limited-event-bus.ts#L18)
+
 Rate-limited event bus that will put event handlers in a promise chain to avoid concurrency issues on the read side.
 
 This is mainly because insert and update events can come one after another in a rapid succession (especially during
@@ -17,29 +19,33 @@ The rate-limiting is based on the aggregate ID.
 
 ## Constructors
 
-### new EventBus()
+### Constructor
 
-> **new EventBus**(`commandBus`, `moduleRef`, `unhandledExceptionBus`): [`EventBus`](../wiki/es-cqrs.Class.EventBus)
+> **new EventBus**(`commandBus`, `moduleRef`, `unhandledExceptionBus`): `RateLimitedEventBus`
+
+Defined in: node\_modules/@nestjs/cqrs/dist/event-bus.d.ts:17
 
 #### Parameters
 
-• **commandBus**: `CommandBus`\<`ICommand`\>
+##### commandBus
 
-• **moduleRef**: `ModuleRef`
+`CommandBus`
 
-• **unhandledExceptionBus**: `UnhandledExceptionBus`\<`ICommand` \| `IEvent`\>
+##### moduleRef
+
+`ModuleRef`
+
+##### unhandledExceptionBus
+
+`UnhandledExceptionBus`
 
 #### Returns
 
-[`EventBus`](../wiki/es-cqrs.Class.EventBus)
+`RateLimitedEventBus`
 
 #### Inherited from
 
 `EventBus<Event>.constructor`
-
-#### Defined in
-
-node\_modules/@nestjs/cqrs/dist/event-bus.d.ts:17
 
 ## Methods
 
@@ -47,11 +53,17 @@ node\_modules/@nestjs/cqrs/dist/event-bus.d.ts:17
 
 > **bind**(`handler`, `id`): `void`
 
+Defined in: [packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)
+
 #### Parameters
 
-• **handler**: `IEventHandler`\<[`Event`](../wiki/es-cqrs.Interface.Event)\>
+##### handler
 
-• **id**: `string`
+`IEventHandler`\<[`Event`](../wiki/es-cqrs.Interface.Event)\>
+
+##### id
+
+`string`
 
 #### Returns
 
@@ -60,7 +72,3 @@ node\_modules/@nestjs/cqrs/dist/event-bus.d.ts:17
 #### Overrides
 
 `EventBus.bind`
-
-#### Defined in
-
-[packages/es-cqrs/src/rate-limited-event-bus.ts:21](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/rate-limited-event-bus.ts#L21)

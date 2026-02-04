@@ -2,31 +2,33 @@
 
 # Class: KeycloakGuard
 
+Defined in: [packages/auth/src/guards/keycloak.guard.ts:8](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/keycloak.guard.ts#L8)
+
 ## Extends
 
 - `IAuthGuard`
 
 ## Constructors
 
-### new KeycloakGuard()
+### Constructor
 
-> **new KeycloakGuard**(`reflector`): [`KeycloakGuard`](../wiki/auth.Class.KeycloakGuard)
+> **new KeycloakGuard**(`reflector`): `KeycloakGuard`
+
+Defined in: [packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/keycloak.guard.ts#L9)
 
 #### Parameters
 
-• **reflector**: `Reflector`
+##### reflector
+
+`Reflector`
 
 #### Returns
 
-[`KeycloakGuard`](../wiki/auth.Class.KeycloakGuard)
+`KeycloakGuard`
 
 #### Overrides
 
 `AuthGuard('keycloak').constructor`
-
-#### Defined in
-
-[packages/auth/src/guards/keycloak.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/guards/keycloak.guard.ts#L9)
 
 ## Methods
 
@@ -34,9 +36,13 @@
 
 > **canActivate**(`context`): `boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
+Defined in: [packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/keycloak.guard.ts#L12)
+
 #### Parameters
 
-• **context**: `ExecutionContext`
+##### context
+
+`ExecutionContext`
 
 Current execution context. Provides access to details about
 the current request pipeline.
@@ -51,7 +57,3 @@ proceed.
 #### Overrides
 
 `AuthGuard('keycloak').canActivate`
-
-#### Defined in
-
-[packages/auth/src/guards/keycloak.guard.ts:12](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/guards/keycloak.guard.ts#L12)

@@ -2,6 +2,8 @@
 
 # Interface: Event
 
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:95](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L95)
+
 Event interface
 
 In order for the event-store to replay your events implement the `Event` interface and create a constructor according
@@ -101,9 +103,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 > **aggregateId**: `string`
 
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:96](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event.ts#L96)
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:96](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L96)
 
 ***
 
@@ -111,9 +111,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 > **aggregateType**: `string`
 
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:97](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event.ts#L97)
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:97](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L97)
 
 ***
 
@@ -121,9 +119,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 > **createdAt**: `Date`
 
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:99](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event.ts#L99)
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:99](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L99)
 
 ***
 
@@ -131,9 +127,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 > `optional` **customOptions**: [`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
 
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:103](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event.ts#L103)
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:103](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L103)
 
 ***
 
@@ -141,9 +135,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 > **data**: `any`
 
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:102](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event.ts#L102)
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:102](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L102)
 
 ***
 
@@ -151,9 +143,7 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 > **revision**: `number`
 
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:98](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event.ts#L98)
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:98](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L98)
 
 ***
 
@@ -161,6 +151,4 @@ export class AccountCreatedEventHandler implements IEventHandler<AccountCreatedE
 
 > **userId**: `string`
 
-#### Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:100](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event.ts#L100)
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:100](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L100)

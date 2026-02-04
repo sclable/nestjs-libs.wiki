@@ -2,33 +2,37 @@
 
 # Class: JwtGuard
 
+Defined in: [packages/auth/src/guards/jwt.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/jwt.guard.ts#L9)
+
 ## Extends
 
 - `IAuthGuard`
 
 ## Constructors
 
-### new JwtGuard()
+### Constructor
 
-> **new JwtGuard**(`reflector`, `localGuard`): [`JwtGuard`](../wiki/auth.Class.JwtGuard)
+> **new JwtGuard**(`reflector`, `localGuard`): `JwtGuard`
+
+Defined in: [packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/jwt.guard.ts#L10)
 
 #### Parameters
 
-• **reflector**: `Reflector`
+##### reflector
 
-• **localGuard**: [`LocalGuard`](../wiki/auth.Class.LocalGuard)
+`Reflector`
+
+##### localGuard
+
+[`LocalGuard`](../wiki/auth.Class.LocalGuard)
 
 #### Returns
 
-[`JwtGuard`](../wiki/auth.Class.JwtGuard)
+`JwtGuard`
 
 #### Overrides
 
 `AuthGuard('jwt').constructor`
-
-#### Defined in
-
-[packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/guards/jwt.guard.ts#L10)
 
 ## Methods
 
@@ -36,9 +40,13 @@
 
 > **canActivate**(`context`): `boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
+Defined in: [packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/guards/jwt.guard.ts#L16)
+
 #### Parameters
 
-• **context**: `ExecutionContext`
+##### context
+
+`ExecutionContext`
 
 Current execution context. Provides access to details about
 the current request pipeline.
@@ -53,7 +61,3 @@ proceed.
 #### Overrides
 
 `AuthGuard('jwt').canActivate`
-
-#### Defined in
-
-[packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/guards/jwt.guard.ts#L16)

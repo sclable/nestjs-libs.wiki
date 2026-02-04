@@ -2,6 +2,8 @@
 
 # Class: StorageModule
 
+Defined in: [packages/storage/src/storage.module.ts:41](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/storage/src/storage.module.ts#L41)
+
 The main module
 In the root module import `StorageModule.forRootAsync()`. The module only accepts async configuration options
 so provide a factory for getting the configuration.
@@ -32,13 +34,13 @@ export class AppModule {}
 
 ## Constructors
 
-### new StorageModule()
+### Constructor
 
-> **new StorageModule**(): [`StorageModule`](../wiki/storage.Class.StorageModule)
+> **new StorageModule**(): `StorageModule`
 
 #### Returns
 
-[`StorageModule`](../wiki/storage.Class.StorageModule)
+`StorageModule`
 
 ## Methods
 
@@ -46,17 +48,17 @@ export class AppModule {}
 
 > `static` **forRoot**(`options`): `DynamicModule`
 
+Defined in: [packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/storage/src/storage.module.ts#L42)
+
 #### Parameters
 
-• **options**: [`StorageModuleOptions`](../wiki/storage.Interface.StorageModuleOptions)
+##### options
+
+[`StorageModuleOptions`](../wiki/storage.Interface.StorageModuleOptions)
 
 #### Returns
 
 `DynamicModule`
-
-#### Defined in
-
-[packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/storage/src/storage.module.ts#L42)
 
 ***
 
@@ -64,14 +66,14 @@ export class AppModule {}
 
 > `static` **forRootAsync**(`asyncOptions`): `DynamicModule`
 
+Defined in: [packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/storage/src/storage.module.ts#L54)
+
 #### Parameters
 
-• **asyncOptions**: `AsyncProvider`\<[`StorageModuleOptions`](../wiki/storage.Interface.StorageModuleOptions)\>
+##### asyncOptions
+
+`AsyncProvider`\<[`StorageModuleOptions`](../wiki/storage.Interface.StorageModuleOptions)\>
 
 #### Returns
 
 `DynamicModule`
-
-#### Defined in
-
-[packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/storage/src/storage.module.ts#L54)

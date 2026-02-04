@@ -2,30 +2,42 @@
 
 # Type Alias: EventConstructor()
 
-> **EventConstructor**: (`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions`?) => [`Event`](../wiki/es-cqrs.Interface.Event)
+> **EventConstructor** = (`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions?`) => [`Event`](../wiki/es-cqrs.Interface.Event)
+
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/interfaces/event.ts#L109)
 
 Constructor signature used to reconstruct an [[Event]] instance from the event store
 
 ## Parameters
 
-• **aggregateId**: `string`
+### aggregateId
 
-• **aggregateType**: `string`
+`string`
 
-• **revision**: `number`
+### aggregateType
 
-• **createdAt**: `Date`
+`string`
 
-• **userId**: `string`
+### revision
 
-• **data**: `any`
+`number`
 
-• **customOptions?**: [`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
+### createdAt
+
+`Date`
+
+### userId
+
+`string`
+
+### data
+
+`any`
+
+### customOptions?
+
+[`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
 
 ## Returns
 
 [`Event`](../wiki/es-cqrs.Interface.Event)
-
-## Defined in
-
-[packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/interfaces/event.ts#L109)

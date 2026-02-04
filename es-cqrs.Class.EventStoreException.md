@@ -2,6 +2,8 @@
 
 # Class: EventStoreException
 
+Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:12](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/event-store.exception.ts#L12)
+
 General exception for event store related errors
 
 ## Extends
@@ -14,27 +16,29 @@ General exception for event store related errors
 
 ## Constructors
 
-### new EventStoreException()
+### Constructor
 
-> **new EventStoreException**(`msg`, `info`): [`EventStoreException`](../wiki/es-cqrs.Class.EventStoreException)
+> **new EventStoreException**(`msg`, `info`): `EventStoreException`
+
+Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
 
 #### Parameters
 
-• **msg**: `string`
+##### msg
 
-• **info**: `EventStoreExceptionInfo`
+`string`
+
+##### info
+
+`EventStoreExceptionInfo`
 
 #### Returns
 
-[`EventStoreException`](../wiki/es-cqrs.Class.EventStoreException)
+`EventStoreException`
 
 #### Overrides
 
 `Error.constructor`
-
-#### Defined in
-
-[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
 
 ## Properties
 
@@ -42,6 +46,4 @@ General exception for event store related errors
 
 > `readonly` **info**: `EventStoreExceptionInfo`
 
-#### Defined in
-
-[packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)

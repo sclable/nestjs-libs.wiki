@@ -2,15 +2,15 @@
 
 # Interface: AuthConfig
 
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:3](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L3)
+
 ## Properties
 
 ### jwtExpiresIn?
 
 > `optional` **jwtExpiresIn**: `string`
 
-#### Defined in
-
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:11](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/interfaces/auth-modul-options.interface.ts#L11)
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:11](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L11)
 
 ***
 
@@ -18,9 +18,7 @@
 
 > `optional` **jwtSecret**: `string`
 
-#### Defined in
-
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/interfaces/auth-modul-options.interface.ts#L10)
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L10)
 
 ***
 
@@ -28,9 +26,7 @@
 
 > `optional` **loglevel**: `string`
 
-#### Defined in
-
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:4](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/interfaces/auth-modul-options.interface.ts#L4)
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:4](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L4)
 
 ***
 
@@ -38,9 +34,7 @@
 
 > `optional` **providerAdminPassword**: `string`
 
-#### Defined in
-
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/interfaces/auth-modul-options.interface.ts#L9)
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L9)
 
 ***
 
@@ -48,9 +42,7 @@
 
 > `optional` **providerAdminUser**: `string`
 
-#### Defined in
-
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:8](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/interfaces/auth-modul-options.interface.ts#L8)
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:8](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L8)
 
 ***
 
@@ -58,9 +50,7 @@
 
 > `optional` **providerRealm**: `string`
 
-#### Defined in
-
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:7](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/interfaces/auth-modul-options.interface.ts#L7)
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:7](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L7)
 
 ***
 
@@ -68,9 +58,7 @@
 
 > `optional` **providerUrl**: `string`
 
-#### Defined in
-
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:6](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/interfaces/auth-modul-options.interface.ts#L6)
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:6](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L6)
 
 ***
 
@@ -78,6 +66,4 @@
 
 > `optional` **testEndpointEnabled**: `boolean`
 
-#### Defined in
-
-[packages/auth/src/interfaces/auth-modul-options.interface.ts:5](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/auth/src/interfaces/auth-modul-options.interface.ts#L5)
+Defined in: [packages/auth/src/interfaces/auth-modul-options.interface.ts:5](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/auth/src/interfaces/auth-modul-options.interface.ts#L5)

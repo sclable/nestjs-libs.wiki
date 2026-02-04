@@ -2,13 +2,17 @@
 
 # Class: Repository\<T\>
 
+Defined in: [packages/es-cqrs/src/repository.ts:24](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/repository.ts#L24)
+
 An aggregate repository is a storage handler for aggregates. It recreates an aggregate every time from the event
 store, but to speed things up, it first tries to load up a snapshot of the aggregate. It is also responsible for
 persisting the aggregate by saving its events.
 
 ## Type Parameters
 
-• **T** *extends* [`Aggregate`](../wiki/es-cqrs.Class.Aggregate)
+### T
+
+`T` *extends* [`Aggregate`](../wiki/es-cqrs.Class.Aggregate)
 
 an [[Aggregate]]
 
@@ -16,17 +20,23 @@ an [[Aggregate]]
 
 ### find()
 
-> **find**(`id`, `userId`?): `Promise`\<`T`\>
+> **find**(`id`, `userId?`): `Promise`\<`T`\>
+
+Defined in: [packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/repository.ts#L43)
 
 Recreate an aggregate from the events
 
 #### Parameters
 
-• **id**: `string`
+##### id
+
+`string`
 
 aggregate id
 
-• **userId?**: `string`
+##### userId?
+
+`string`
 
 user id for subsequent operations, can be omitted for reading
 
@@ -36,26 +46,22 @@ user id for subsequent operations, can be omitted for reading
 
 an aggregate
 
-#### Defined in
-
-[packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/repository.ts#L43)
-
 ***
 
 ### persist()
 
 > **persist**(`aggregate`): `Promise`\<`void`\>
 
+Defined in: [packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/repository.ts#L54)
+
 Persist an aggregate by saving its events
 
 #### Parameters
 
-• **aggregate**: `T`
+##### aggregate
+
+`T`
 
 #### Returns
 
 `Promise`\<`void`\>
-
-#### Defined in
-
-[packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/repository.ts#L54)

@@ -2,9 +2,7 @@
 
 # es-cqrs
 
-## Index
-
-### Classes
+## Classes
 
 - [Aggregate](../wiki/es-cqrs.Class.Aggregate)
 - [AggregateNotFoundException](../wiki/es-cqrs.Class.AggregateNotFoundException)
@@ -18,7 +16,7 @@
 - [Repository](../wiki/es-cqrs.Class.Repository)
 - [RevisionConflictException](../wiki/es-cqrs.Class.RevisionConflictException)
 
-### Interfaces
+## Interfaces
 
 - [AsyncProvider](../wiki/es-cqrs.Interface.AsyncProvider)
 - [AsyncProviderFactory](../wiki/es-cqrs.Interface.AsyncProviderFactory)
@@ -31,17 +29,17 @@
 - [EventStoreProviderFactory](../wiki/es-cqrs.Interface.EventStoreProviderFactory)
 - [ReplayOptions](../wiki/es-cqrs.Interface.ReplayOptions)
 
-### Type Aliases
+## Type Aliases
 
 - [AggregateConstructor](../wiki/es-cqrs.TypeAlias.AggregateConstructor)
 - [Command](../wiki/es-cqrs.TypeAlias.Command)
 - [EventConstructor](../wiki/es-cqrs.TypeAlias.EventConstructor)
 
-### Variables
+## Variables
 
 - [InmemoryEventStoreProvider](../wiki/es-cqrs.Variable.InmemoryEventStoreProvider)
 
-### Functions
+## Functions
 
 - [createAsyncProvider](../wiki/es-cqrs.Function.createAsyncProvider)
 - [createAsyncProviders](../wiki/es-cqrs.Function.createAsyncProviders)

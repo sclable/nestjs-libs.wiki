@@ -2,6 +2,8 @@
 
 # Class: ReplayFinished
 
+Defined in: [packages/es-cqrs/src/event-store/replay.service.ts:17](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/event-store/replay.service.ts#L17)
+
 Last event appended to replay list
 
 Implement a handler for this event to know when the replay actually finishes
@@ -12,37 +14,49 @@ Implement a handler for this event to know when the replay actually finishes
 
 ## Constructors
 
-### new ReplayFinished()
+### Constructor
 
-> **new ReplayFinished**(`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions`?): [`ReplayFinished`](../wiki/es-cqrs.Class.ReplayFinished)
+> **new ReplayFinished**(`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions?`): `ReplayFinished`
+
+Defined in: [packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L17)
 
 #### Parameters
 
-• **aggregateId**: `string`
+##### aggregateId
 
-• **aggregateType**: `string`
+`string`
 
-• **revision**: `number`
+##### aggregateType
 
-• **createdAt**: `Date`
+`string`
 
-• **userId**: `string`
+##### revision
 
-• **data**: `Record`\<`string`, `never`\>
+`number`
 
-• **customOptions?**: [`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
+##### createdAt
+
+`Date`
+
+##### userId
+
+`string`
+
+##### data
+
+`T`
+
+##### customOptions?
+
+[`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
 
 #### Returns
 
-[`ReplayFinished`](../wiki/es-cqrs.Class.ReplayFinished)
+`ReplayFinished`
 
 #### Inherited from
 
-[`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`constructor`](../wiki/es-cqrs.Class.DefaultEvent#constructors)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L17)
+[`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`constructor`](../wiki/es-cqrs.Class.DefaultEvent#constructor)
 
 ## Properties
 
@@ -50,13 +64,11 @@ Implement a handler for this event to know when the replay actually finishes
 
 > `readonly` **aggregateId**: `string`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:18](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L18)
+
 #### Inherited from
 
 [`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`aggregateId`](../wiki/es-cqrs.Class.DefaultEvent#aggregateid)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:18](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L18)
 
 ***
 
@@ -64,13 +76,11 @@ Implement a handler for this event to know when the replay actually finishes
 
 > `readonly` **aggregateType**: `string`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:19](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L19)
+
 #### Inherited from
 
 [`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`aggregateType`](../wiki/es-cqrs.Class.DefaultEvent#aggregatetype)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:19](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L19)
 
 ***
 
@@ -78,13 +88,11 @@ Implement a handler for this event to know when the replay actually finishes
 
 > `readonly` **createdAt**: `Date`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:21](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L21)
+
 #### Inherited from
 
 [`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`createdAt`](../wiki/es-cqrs.Class.DefaultEvent#createdat)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:21](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L21)
 
 ***
 
@@ -92,27 +100,23 @@ Implement a handler for this event to know when the replay actually finishes
 
 > `readonly` `optional` **customOptions**: [`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
 
+Defined in: [packages/es-cqrs/src/default-event.ts:24](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L24)
+
 #### Inherited from
 
 [`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`customOptions`](../wiki/es-cqrs.Class.DefaultEvent#customoptions)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:24](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L24)
 
 ***
 
 ### data
 
-> `readonly` **data**: `Record`\<`string`, `never`\>
+> `readonly` **data**: `T`
+
+Defined in: [packages/es-cqrs/src/default-event.ts:23](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L23)
 
 #### Inherited from
 
 [`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`data`](../wiki/es-cqrs.Class.DefaultEvent#data)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:23](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L23)
 
 ***
 
@@ -120,13 +124,11 @@ Implement a handler for this event to know when the replay actually finishes
 
 > `readonly` **revision**: `number`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:20](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L20)
+
 #### Inherited from
 
 [`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`revision`](../wiki/es-cqrs.Class.DefaultEvent#revision)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:20](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L20)
 
 ***
 
@@ -134,10 +136,8 @@ Implement a handler for this event to know when the replay actually finishes
 
 > `readonly` **userId**: `string`
 
+Defined in: [packages/es-cqrs/src/default-event.ts:22](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/default-event.ts#L22)
+
 #### Inherited from
 
 [`DefaultEvent`](../wiki/es-cqrs.Class.DefaultEvent).[`userId`](../wiki/es-cqrs.Class.DefaultEvent#userid)
-
-#### Defined in
-
-[packages/es-cqrs/src/default-event.ts:22](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/default-event.ts#L22)

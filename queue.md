@@ -2,22 +2,20 @@
 
 # queue
 
-## Index
-
-### Enumerations
+## Enumerations
 
 - [QueueType](../wiki/queue.Enumeration.QueueType)
 
-### Classes
+## Classes
 
 - [QueueModule](../wiki/queue.Class.QueueModule)
 
-### Interfaces
+## Interfaces
 
 - [QueueMessage](../wiki/queue.Interface.QueueMessage)
 - [QueueModuleOptions](../wiki/queue.Interface.QueueModuleOptions)
 - [QueueServiceContract](../wiki/queue.Interface.QueueServiceContract)
 
-### Variables
+## Variables
 
 - [QUEUE\_SERVICE](../wiki/queue.Variable.QUEUE_SERVICE)

@@ -2,13 +2,11 @@
 
 # async-provider
 
-## Index
-
-### Interfaces
+## Interfaces
 
 - [AsyncProvider](../wiki/async-provider.Interface.AsyncProvider)
 - [AsyncProviderFactory](../wiki/async-provider.Interface.AsyncProviderFactory)
 
-### Functions
+## Functions
 
 - [createAsyncProviders](../wiki/async-provider.Function.createAsyncProviders)

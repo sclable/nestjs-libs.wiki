@@ -2,6 +2,8 @@
 
 # Enumeration: StorageType
 
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:2](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/storage/src/enums/storage-type.enum.ts#L2)
+
 Supported storage types
 
 ## Enumeration Members
@@ -10,9 +12,7 @@ Supported storage types
 
 > **AZURE**: `"azure-blob-storage"`
 
-#### Defined in
-
-[packages/storage/src/enums/storage-type.enum.ts:6](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/storage/src/enums/storage-type.enum.ts#L6)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:6](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/storage/src/enums/storage-type.enum.ts#L6)
 
 ***
 
@@ -20,9 +20,7 @@ Supported storage types
 
 > **DUMMY**: `"dummy"`
 
-#### Defined in
-
-[packages/storage/src/enums/storage-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/storage/src/enums/storage-type.enum.ts#L3)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/storage/src/enums/storage-type.enum.ts#L3)
 
 ***
 
@@ -30,9 +28,7 @@ Supported storage types
 
 > **LOCAL**: `"local"`
 
-#### Defined in
-
-[packages/storage/src/enums/storage-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/storage/src/enums/storage-type.enum.ts#L4)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/storage/src/enums/storage-type.enum.ts#L4)
 
 ***
 
@@ -40,6 +36,4 @@ Supported storage types
 
 > **MINIO**: `"minio"`
 
-#### Defined in
-
-[packages/storage/src/enums/storage-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/storage/src/enums/storage-type.enum.ts#L5)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/storage/src/enums/storage-type.enum.ts#L5)

@@ -2,6 +2,8 @@
 
 # Class: Aggregate
 
+Defined in: [packages/es-cqrs/src/aggregate.ts:48](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L48)
+
 Aggregate class that has an id and a revision number
 
 Use the [[EventSourcableAggregate]] decorator so that the ES-CQRS module can register possible events.
@@ -47,33 +49,31 @@ export class AccountAggregate extends Aggregate {
 
 - `AggregateRoot`\<[`Event`](../wiki/es-cqrs.Interface.Event)\>
 
-## Implements
-
-- `EventSourcedAggregate`
-
 ## Constructors
 
-### new Aggregate()
+### Constructor
 
-> **new Aggregate**(`id`, `userId`): [`Aggregate`](../wiki/es-cqrs.Class.Aggregate)
+> **new Aggregate**(`id`, `userId`): `Aggregate`
+
+Defined in: [packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L51)
 
 #### Parameters
 
-• **id**: `string`
+##### id
 
-• **userId**: `string`
+`string`
+
+##### userId
+
+`string`
 
 #### Returns
 
-[`Aggregate`](../wiki/es-cqrs.Class.Aggregate)
+`Aggregate`
 
 #### Overrides
 
 `AggregateRoot<Event>.constructor`
-
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/aggregate.ts#L51)
 
 ## Properties
 
@@ -81,13 +81,11 @@ export class AccountAggregate extends Aggregate {
 
 > `readonly` **id**: `string`
 
+Defined in: [packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L51)
+
 #### Implementation of
 
 `EventSourcedAggregate.id`
-
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/aggregate.ts#L51)
 
 ***
 
@@ -95,13 +93,11 @@ export class AccountAggregate extends Aggregate {
 
 > **revision**: `number` = `0`
 
+Defined in: [packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L49)
+
 #### Implementation of
 
 `EventSourcedAggregate.revision`
-
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/aggregate.ts#L49)
 
 ***
 
@@ -109,19 +105,19 @@ export class AccountAggregate extends Aggregate {
 
 > `readonly` **userId**: `string`
 
+Defined in: [packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L51)
+
 #### Implementation of
 
 `EventSourcedAggregate.userId`
-
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/aggregate.ts#L51)
 
 ## Methods
 
 ### apply()
 
 > **apply**(`event`, `options`): `void`
+
+Defined in: [packages/es-cqrs/src/aggregate.ts:59](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L59)
 
 Applies an event.
 If auto commit is enabled, the event will be published immediately (note: must be merged with the publisher context in order to work).
@@ -131,11 +127,15 @@ For example, if the event is called UserCreatedEvent, the "onUserCreatedEvent" m
 
 #### Parameters
 
-• **event**: [`Event`](../wiki/es-cqrs.Interface.Event)
+##### event
+
+[`Event`](../wiki/es-cqrs.Interface.Event)
 
 The event to apply.
 
-• **options**: `boolean` \| `object` = `false`
+##### options
+
+`boolean` | \{ `isFromHistory?`: `boolean`; `skipHandler?`: `boolean`; \}
 
 #### Returns
 
@@ -145,15 +145,13 @@ The event to apply.
 
 `AggregateRoot.apply`
 
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:59](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/aggregate.ts#L59)
-
 ***
 
 ### applyEvent()
 
 > `protected` **applyEvent**\<`T`\>(`event`, `data`): `void`
+
+Defined in: [packages/es-cqrs/src/aggregate.ts:83](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L83)
 
 Apply event helper
 
@@ -161,17 +159,23 @@ Takes care of upping the revision and saving the user ID
 
 #### Type Parameters
 
-• **T**
+##### T
+
+`T`
 
 event data type
 
 #### Parameters
 
-• **event**: [`EventConstructor`](../wiki/es-cqrs.TypeAlias.EventConstructor)
+##### event
+
+[`EventConstructor`](../wiki/es-cqrs.TypeAlias.EventConstructor)
 
 event class
 
-• **data**: `T`
+##### data
+
+`T`
 
 event data
 
@@ -179,15 +183,13 @@ event data
 
 `void`
 
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:83](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/aggregate.ts#L83)
-
 ***
 
 ### getUncommittedEvents()
 
 > **getUncommittedEvents**(): [`Event`](../wiki/es-cqrs.Interface.Event)[]
+
+Defined in: [packages/es-cqrs/src/aggregate.ts:55](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L55)
 
 Returns all uncommitted events.
 
@@ -201,22 +203,16 @@ All uncommitted events.
 
 `AggregateRoot.getUncommittedEvents`
 
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:55](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/aggregate.ts#L55)
-
 ***
 
 ### uppedRevision()
 
 > **uppedRevision**(): `number`
 
+Defined in: [packages/es-cqrs/src/aggregate.ts:70](https://github.com/sclable/nestjs-libs/blob/2347fa766c86d7b7e78b4b598bb3d91ea990f9a5/packages/es-cqrs/src/aggregate.ts#L70)
+
 #### Returns
 
 `number`
 
 an incremented revision for events
-
-#### Defined in
-
-[packages/es-cqrs/src/aggregate.ts:70](https://github.com/sclable/nestjs-libs/blob/886988901685f39d2eb415bf3117e060672a7dbd/packages/es-cqrs/src/aggregate.ts#L70)
