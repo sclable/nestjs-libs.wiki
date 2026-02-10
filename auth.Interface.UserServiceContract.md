@@ -2,7 +2,7 @@
 
 # Interface: UserServiceContract\<UserType\>
 
-Defined in: [packages/auth/src/contracts/user-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/41dd4e46e0ce2b5a628165ab91efc34dda9f02da/packages/auth/src/contracts/user-service.contract.ts#L4)
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/2571ed94193e740c8ab35a617cd98e045619728b/packages/auth/src/contracts/user-service.contract.ts#L4)
 
 ## Extended by
 
@@ -20,7 +20,7 @@ Defined in: [packages/auth/src/contracts/user-service.contract.ts:4](https://git
 
 > **createFromExternalUserData**(`userData`): `UserID` \| `Promise`\<`UserID`\>
 
-Defined in: [packages/auth/src/contracts/user-service.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/41dd4e46e0ce2b5a628165ab91efc34dda9f02da/packages/auth/src/contracts/user-service.contract.ts#L11)
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/2571ed94193e740c8ab35a617cd98e045619728b/packages/auth/src/contracts/user-service.contract.ts#L11)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [packages/auth/src/contracts/user-service.contract.ts:11](https://gi
 
 > **getOneByExternalId**(`externalId`): `UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
 
-Defined in: [packages/auth/src/contracts/user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/41dd4e46e0ce2b5a628165ab91efc34dda9f02da/packages/auth/src/contracts/user-service.contract.ts#L6)
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/2571ed94193e740c8ab35a617cd98e045619728b/packages/auth/src/contracts/user-service.contract.ts#L6)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [packages/auth/src/contracts/user-service.contract.ts:6](https://git
 
 > **getOneById**(`userId`): `UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
 
-Defined in: [packages/auth/src/contracts/user-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/41dd4e46e0ce2b5a628165ab91efc34dda9f02da/packages/auth/src/contracts/user-service.contract.ts#L5)
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/2571ed94193e740c8ab35a617cd98e045619728b/packages/auth/src/contracts/user-service.contract.ts#L5)
 
 #### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [packages/auth/src/contracts/user-service.contract.ts:5](https://git
 
 > **getOneByUsernameAndPassword**(`username`, `password`): `UserType` \| `Promise`\<`UserType` \| `null`\> \| `null`
 
-Defined in: [packages/auth/src/contracts/user-service.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/41dd4e46e0ce2b5a628165ab91efc34dda9f02da/packages/auth/src/contracts/user-service.contract.ts#L7)
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/2571ed94193e740c8ab35a617cd98e045619728b/packages/auth/src/contracts/user-service.contract.ts#L7)
 
 #### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [packages/auth/src/contracts/user-service.contract.ts:7](https://git
 
 > **updateFromExternalUserData**(`userData`): `UserID` \| `Promise`\<`UserID`\>
 
-Defined in: [packages/auth/src/contracts/user-service.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/41dd4e46e0ce2b5a628165ab91efc34dda9f02da/packages/auth/src/contracts/user-service.contract.ts#L12)
+Defined in: [packages/auth/src/contracts/user-service.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/2571ed94193e740c8ab35a617cd98e045619728b/packages/auth/src/contracts/user-service.contract.ts#L12)
 
 #### Parameters
 
