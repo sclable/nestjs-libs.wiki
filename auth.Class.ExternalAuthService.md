@@ -2,7 +2,7 @@
 
 # Class: ExternalAuthService\<UserType\>
 
-Defined in: [packages/auth/src/services/external-auth.service.ts:15](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/external-auth.service.ts#L15)
+Defined in: [packages/auth/src/services/external-auth.service.ts:15](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/external-auth.service.ts#L15)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [packages/auth/src/services/external-auth.service.ts:15](https://git
 
 > **new ExternalAuthService**\<`UserType`\>(`authProviderService`, `userService`, `jwtService`): `ExternalAuthService`\<`UserType`\>
 
-Defined in: [packages/auth/src/services/external-auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/external-auth.service.ts#L21)
+Defined in: [packages/auth/src/services/external-auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/external-auth.service.ts#L21)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [packages/auth/src/services/external-auth.service.ts:21](https://git
 
 > `protected` `readonly` **jwtService**: `JwtService`
 
-Defined in: [packages/auth/src/services/external-auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/external-auth.service.ts#L25)
+Defined in: [packages/auth/src/services/external-auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/external-auth.service.ts#L25)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ Defined in: [packages/auth/src/services/external-auth.service.ts:25](https://git
 
 > **addToBlacklist**(`jwtPayload`): `void`
 
-Defined in: [packages/auth/src/services/auth.service.ts:38](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/auth.service.ts#L38)
+Defined in: [packages/auth/src/services/auth.service.ts:38](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/auth.service.ts#L38)
 
 #### Parameters
 
@@ -84,7 +84,7 @@ Defined in: [packages/auth/src/services/auth.service.ts:38](https://github.com/s
 
 > **createAuthUser**(`users`): `Promise`\<`number`\>
 
-Defined in: [packages/auth/src/services/external-auth.service.ts:64](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/external-auth.service.ts#L64)
+Defined in: [packages/auth/src/services/external-auth.service.ts:64](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/external-auth.service.ts#L64)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [packages/auth/src/services/external-auth.service.ts:64](https://git
 
 > **decodeAuthorizationHeaderToken**(`headerToken`): `JwtPayload`
 
-Defined in: [packages/auth/src/services/auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/auth.service.ts#L21)
+Defined in: [packages/auth/src/services/auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/auth.service.ts#L21)
 
 #### Parameters
 
@@ -124,7 +124,7 @@ Defined in: [packages/auth/src/services/auth.service.ts:21](https://github.com/s
 
 > **getApplicationUser**(`token`, `createIfNotExists`, `updateIfChanged`): `Promise`\<`UserType` \| `null`\>
 
-Defined in: [packages/auth/src/services/external-auth.service.ts:30](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/external-auth.service.ts#L30)
+Defined in: [packages/auth/src/services/external-auth.service.ts:30](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/external-auth.service.ts#L30)
 
 #### Parameters
 
@@ -154,7 +154,7 @@ Defined in: [packages/auth/src/services/external-auth.service.ts:30](https://git
 
 > **isBlackListed**(`jwtPayload`): `boolean`
 
-Defined in: [packages/auth/src/services/auth.service.ts:34](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/auth.service.ts#L34)
+Defined in: [packages/auth/src/services/auth.service.ts:34](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/auth.service.ts#L34)
 
 #### Parameters
 
@@ -176,7 +176,7 @@ Defined in: [packages/auth/src/services/auth.service.ts:34](https://github.com/s
 
 > **isValid**(`jwtPayload`): `boolean`
 
-Defined in: [packages/auth/src/services/auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/auth.service.ts#L25)
+Defined in: [packages/auth/src/services/auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/auth.service.ts#L25)
 
 #### Parameters
 
@@ -198,7 +198,7 @@ Defined in: [packages/auth/src/services/auth.service.ts:25](https://github.com/s
 
 > `protected` `static` **userDataChanged**(`user`, `token`): `boolean`
 
-Defined in: [packages/auth/src/services/auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/services/auth.service.ts#L12)
+Defined in: [packages/auth/src/services/auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/services/auth.service.ts#L12)
 
 #### Parameters
 

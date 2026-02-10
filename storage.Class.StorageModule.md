@@ -2,7 +2,7 @@
 
 # Class: StorageModule
 
-Defined in: [packages/storage/src/storage.module.ts:41](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/storage/src/storage.module.ts#L41)
+Defined in: [packages/storage/src/storage.module.ts:41](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/storage/src/storage.module.ts#L41)
 
 The main module
 In the root module import `StorageModule.forRootAsync()`. The module only accepts async configuration options
@@ -48,7 +48,7 @@ export class AppModule {}
 
 > `static` **forRoot**(`options`): `DynamicModule`
 
-Defined in: [packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/storage/src/storage.module.ts#L42)
+Defined in: [packages/storage/src/storage.module.ts:42](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/storage/src/storage.module.ts#L42)
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [packages/storage/src/storage.module.ts:42](https://github.com/sclab
 
 > `static` **forRootAsync**(`asyncOptions`): `DynamicModule`
 
-Defined in: [packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/storage/src/storage.module.ts#L54)
+Defined in: [packages/storage/src/storage.module.ts:54](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/storage/src/storage.module.ts#L54)
 
 #### Parameters
 

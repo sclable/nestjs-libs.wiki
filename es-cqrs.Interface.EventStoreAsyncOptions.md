@@ -2,7 +2,7 @@
 
 # Interface: EventStoreAsyncOptions
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:93](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L93)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:93](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/es-cqrs/src/event-store/event-store-options.ts#L93)
 
 Asyncronous options for the event store
 
@@ -67,7 +67,7 @@ Example (`imports`): `app.module.ts`
 
 > `optional` **inject**: `any`[]
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:95](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L95)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:95](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/es-cqrs/src/event-store/event-store-options.ts#L95)
 
 ***
 
@@ -75,7 +75,7 @@ Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:95](https:/
 
 > `optional` **useClass**: `Type`\<[`EventStoreOptionsFactory`](../wiki/es-cqrs.Interface.EventStoreOptionsFactory)\>
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:96](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L96)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:96](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/es-cqrs/src/event-store/event-store-options.ts#L96)
 
 ***
 
@@ -83,7 +83,7 @@ Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:96](https:/
 
 > `optional` **useExisting**: `Type`\<[`EventStoreOptionsFactory`](../wiki/es-cqrs.Interface.EventStoreOptionsFactory)\>
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:97](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L97)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:97](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/es-cqrs/src/event-store/event-store-options.ts#L97)
 
 ***
 
@@ -91,7 +91,7 @@ Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:97](https:/
 
 > `optional` **useFactory**: (...`args`) => [`EventStoreOptions`](../wiki/es-cqrs.Interface.EventStoreOptions) \| `Promise`\<[`EventStoreOptions`](../wiki/es-cqrs.Interface.EventStoreOptions)\>
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:99](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L99)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:99](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/es-cqrs/src/event-store/event-store-options.ts#L99)
 
 #### Parameters
 

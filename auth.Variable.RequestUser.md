@@ -4,7 +4,7 @@
 
 > `const` **RequestUser**: (...`dataOrPipes`) => `ParameterDecorator`
 
-Defined in: [packages/auth/src/decorators/user.decorator.ts:3](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/decorators/user.decorator.ts#L3)
+Defined in: [packages/auth/src/decorators/user.decorator.ts:3](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/decorators/user.decorator.ts#L3)
 
 ## Parameters
 

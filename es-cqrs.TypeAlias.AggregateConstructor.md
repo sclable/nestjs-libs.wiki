@@ -4,7 +4,7 @@
 
 > **AggregateConstructor**\<`T`\> = (`id`, `userId`) => `T`
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:97](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/aggregate.ts#L97)
+Defined in: [packages/es-cqrs/src/aggregate.ts:97](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/es-cqrs/src/aggregate.ts#L97)
 
 ## Type Parameters
 

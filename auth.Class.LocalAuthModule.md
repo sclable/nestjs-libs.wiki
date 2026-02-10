@@ -2,7 +2,7 @@
 
 # Class: LocalAuthModule
 
-Defined in: [packages/auth/src/modules/local-auth.module.ts:16](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/modules/local-auth.module.ts#L16)
+Defined in: [packages/auth/src/modules/local-auth.module.ts:16](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/modules/local-auth.module.ts#L16)
 
 ## Extends
 
@@ -28,7 +28,7 @@ Defined in: [packages/auth/src/modules/local-auth.module.ts:16](https://github.c
 
 > `static` **forRootAsync**(`asyncOptions`, `provideControllers`): `DynamicModule`
 
-Defined in: [packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/modules/local-auth.module.ts#L17)
+Defined in: [packages/auth/src/modules/local-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/modules/local-auth.module.ts#L17)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [packages/auth/src/modules/local-auth.module.ts:17](https://github.c
 
 > `protected` `static` **getUserServiceProvider**(): `Provider`\<[`UserServiceContract`](../wiki/auth.Interface.UserServiceContract)\<[`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)\>\>
 
-Defined in: [packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/auth/src/modules/auth.module.ts#L9)
+Defined in: [packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/modules/auth.module.ts#L9)
 
 #### Returns
 
