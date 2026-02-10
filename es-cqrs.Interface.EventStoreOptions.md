@@ -2,7 +2,7 @@
 
 # Interface: EventStoreOptions
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:6](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/es-cqrs/src/event-store/event-store-options.ts#L6)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:6](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L6)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:6](https://
 
 > `optional` **debug**: `boolean`
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:20](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/es-cqrs/src/event-store/event-store-options.ts#L20)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:20](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L20)
 
 Enables logging of exceptions
 
@@ -20,7 +20,7 @@ Enables logging of exceptions
 
 > `optional` **logging**: `boolean`
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:15](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/es-cqrs/src/event-store/event-store-options.ts#L15)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:15](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L15)
 
 Enables logging to the `@nestjs` logger
 
@@ -30,6 +30,6 @@ Enables logging to the `@nestjs` logger
 
 > `optional` **snapshotInterval**: `number`
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:10](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/es-cqrs/src/event-store/event-store-options.ts#L10)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:10](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store-options.ts#L10)
 
 Default snapshot interval is **5** events by aggregate

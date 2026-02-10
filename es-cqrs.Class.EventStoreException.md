@@ -2,7 +2,7 @@
 
 # Class: EventStoreException
 
-Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:12](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/es-cqrs/src/event-store/event-store.exception.ts#L12)
+Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:12](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store.exception.ts#L12)
 
 General exception for event store related errors
 
@@ -20,7 +20,7 @@ General exception for event store related errors
 
 > **new EventStoreException**(`msg`, `info`): `EventStoreException`
 
-Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
 
 #### Parameters
 
@@ -46,4 +46,4 @@ Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https
 
 > `readonly` **info**: `EventStoreExceptionInfo`
 
-Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/fc3ea3f82d6cbd70f4f3cd5695b83dadaa2b163a/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/dd24ad518c3d164328736a4e9ed9eb167c33ca56/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
