@@ -2,7 +2,7 @@
 
 # Interface: ResourceAccess
 
-Defined in: [packages/auth/src/interfaces/resource-access.interface.ts:1](https://github.com/sclable/nestjs-libs/blob/813ed3fb9a968afaa455558fe3ab990d139be00f/packages/auth/src/interfaces/resource-access.interface.ts#L1)
+Defined in: [packages/auth/src/interfaces/resource-access.interface.ts:1](https://github.com/sclable/nestjs-libs/blob/41dd4e46e0ce2b5a628165ab91efc34dda9f02da/packages/auth/src/interfaces/resource-access.interface.ts#L1)
 
 ## Indexable
 
