@@ -2,7 +2,7 @@
 
 # Interface: AsyncProviderFactory\<T\>
 
-Defined in: [packages/async-provider/index.ts:4](https://github.com/sclable/nestjs-libs/blob/61d269666a1768577b652c3e38d0d33f678ffd90/packages/async-provider/index.ts#L4)
+Defined in: [packages/async-provider/index.ts:4](https://github.com/sclable/nestjs-libs/blob/d7dd7ed7a98c3a7cbcdc00d249221776271a868f/packages/async-provider/index.ts#L4)
 
 For defineing a provider with `useClass` or `useExisting` the provider must implement this interface
 
@@ -18,7 +18,7 @@ For defineing a provider with `useClass` or `useExisting` the provider must impl
 
 > **create**(): `T`
 
-Defined in: [packages/async-provider/index.ts:5](https://github.com/sclable/nestjs-libs/blob/61d269666a1768577b652c3e38d0d33f678ffd90/packages/async-provider/index.ts#L5)
+Defined in: [packages/async-provider/index.ts:5](https://github.com/sclable/nestjs-libs/blob/d7dd7ed7a98c3a7cbcdc00d249221776271a868f/packages/async-provider/index.ts#L5)
 
 #### Returns
 
