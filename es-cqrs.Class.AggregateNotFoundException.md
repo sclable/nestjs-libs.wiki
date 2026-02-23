@@ -2,7 +2,7 @@
 
 # Class: AggregateNotFoundException
 
-Defined in: [packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:4](https://github.com/sclable/nestjs-libs/blob/d7dd7ed7a98c3a7cbcdc00d249221776271a868f/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L4)
+Defined in: [packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:4](https://github.com/sclable/nestjs-libs/blob/69af250ed7669ade619e4b1903a70f035e508c7b/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L4)
 
 Exception for missing aggregate
 
@@ -16,7 +16,7 @@ Exception for missing aggregate
 
 > **new AggregateNotFoundException**(`id`): `AggregateNotFoundException`
 
-Defined in: [packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/d7dd7ed7a98c3a7cbcdc00d249221776271a868f/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
+Defined in: [packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/69af250ed7669ade619e4b1903a70f035e508c7b/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
 
 #### Parameters
 
@@ -38,4 +38,4 @@ Defined in: [packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5
 
 > `readonly` **id**: `string`
 
-Defined in: [packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/d7dd7ed7a98c3a7cbcdc00d249221776271a868f/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
+Defined in: [packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts:5](https://github.com/sclable/nestjs-libs/blob/69af250ed7669ade619e4b1903a70f035e508c7b/packages/es-cqrs/src/event-store/aggregate-not-found.exception.ts#L5)
