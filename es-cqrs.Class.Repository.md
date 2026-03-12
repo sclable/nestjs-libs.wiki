@@ -2,7 +2,7 @@
 
 # Class: Repository\<T\>
 
-Defined in: [packages/es-cqrs/src/repository.ts:24](https://github.com/sclable/nestjs-libs/blob/585d699ce0832c40f64ed8837e887bf9b7088228/packages/es-cqrs/src/repository.ts#L24)
+Defined in: [packages/es-cqrs/src/repository.ts:24](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/es-cqrs/src/repository.ts#L24)
 
 An aggregate repository is a storage handler for aggregates. It recreates an aggregate every time from the event
 store, but to speed things up, it first tries to load up a snapshot of the aggregate. It is also responsible for
@@ -22,7 +22,7 @@ an [[Aggregate]]
 
 > **find**(`id`, `userId?`): `Promise`\<`T`\>
 
-Defined in: [packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/585d699ce0832c40f64ed8837e887bf9b7088228/packages/es-cqrs/src/repository.ts#L43)
+Defined in: [packages/es-cqrs/src/repository.ts:43](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/es-cqrs/src/repository.ts#L43)
 
 Recreate an aggregate from the events
 
@@ -52,7 +52,7 @@ an aggregate
 
 > **persist**(`aggregate`): `Promise`\<`void`\>
 
-Defined in: [packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/585d699ce0832c40f64ed8837e887bf9b7088228/packages/es-cqrs/src/repository.ts#L54)
+Defined in: [packages/es-cqrs/src/repository.ts:54](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/es-cqrs/src/repository.ts#L54)
 
 Persist an aggregate by saving its events
 
