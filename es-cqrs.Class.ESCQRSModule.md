@@ -2,7 +2,7 @@
 
 # Class: ESCQRSModule
 
-Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:122](https://github.com/sclable/nestjs-libs/blob/69af250ed7669ade619e4b1903a70f035e508c7b/packages/es-cqrs/src/es-cqrs.module.ts#L122)
+Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:122](https://github.com/sclable/nestjs-libs/blob/585d699ce0832c40f64ed8837e887bf9b7088228/packages/es-cqrs/src/es-cqrs.module.ts#L122)
 
 The main module
 
@@ -123,7 +123,7 @@ export class MyModule {}
 
 > `static` **forFeature**\<`T`\>(`aggregates`): `DynamicModule`
 
-Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/69af250ed7669ade619e4b1903a70f035e508c7b/packages/es-cqrs/src/es-cqrs.module.ts#L143)
+Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/585d699ce0832c40f64ed8837e887bf9b7088228/packages/es-cqrs/src/es-cqrs.module.ts#L143)
 
 #### Type Parameters
 
@@ -147,7 +147,7 @@ Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/scla
 
 > `static` **forRoot**(`options`, `eventStoreProvider`): `DynamicModule`
 
-Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/69af250ed7669ade619e4b1903a70f035e508c7b/packages/es-cqrs/src/es-cqrs.module.ts#L123)
+Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/585d699ce0832c40f64ed8837e887bf9b7088228/packages/es-cqrs/src/es-cqrs.module.ts#L123)
 
 #### Parameters
 
@@ -169,7 +169,7 @@ Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/scla
 
 > `static` **forRootAsync**(`options`, `eventStoreProvider`): `DynamicModule`
 
-Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/69af250ed7669ade619e4b1903a70f035e508c7b/packages/es-cqrs/src/es-cqrs.module.ts#L133)
+Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/585d699ce0832c40f64ed8837e887bf9b7088228/packages/es-cqrs/src/es-cqrs.module.ts#L133)
 
 #### Parameters
 
