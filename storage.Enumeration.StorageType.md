@@ -2,7 +2,7 @@
 
 # Enumeration: StorageType
 
-Defined in: [packages/storage/src/enums/storage-type.enum.ts:2](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/storage/src/enums/storage-type.enum.ts#L2)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:2](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/storage/src/enums/storage-type.enum.ts#L2)
 
 Supported storage types
 
@@ -12,7 +12,7 @@ Supported storage types
 
 > **AZURE**: `"azure-blob-storage"`
 
-Defined in: [packages/storage/src/enums/storage-type.enum.ts:6](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/storage/src/enums/storage-type.enum.ts#L6)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:6](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/storage/src/enums/storage-type.enum.ts#L6)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [packages/storage/src/enums/storage-type.enum.ts:6](https://github.c
 
 > **DUMMY**: `"dummy"`
 
-Defined in: [packages/storage/src/enums/storage-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/storage/src/enums/storage-type.enum.ts#L3)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/storage/src/enums/storage-type.enum.ts#L3)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [packages/storage/src/enums/storage-type.enum.ts:3](https://github.c
 
 > **LOCAL**: `"local"`
 
-Defined in: [packages/storage/src/enums/storage-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/storage/src/enums/storage-type.enum.ts#L4)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/storage/src/enums/storage-type.enum.ts#L4)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [packages/storage/src/enums/storage-type.enum.ts:4](https://github.c
 
 > **MINIO**: `"minio"`
 
-Defined in: [packages/storage/src/enums/storage-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/storage/src/enums/storage-type.enum.ts#L5)
+Defined in: [packages/storage/src/enums/storage-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/storage/src/enums/storage-type.enum.ts#L5)

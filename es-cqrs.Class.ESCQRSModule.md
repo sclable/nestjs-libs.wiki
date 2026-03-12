@@ -2,7 +2,7 @@
 
 # Class: ESCQRSModule
 
-Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:122](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/es-cqrs/src/es-cqrs.module.ts#L122)
+Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:122](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/es-cqrs/src/es-cqrs.module.ts#L122)
 
 The main module
 
@@ -123,7 +123,7 @@ export class MyModule {}
 
 > `static` **forFeature**\<`T`\>(`aggregates`): `DynamicModule`
 
-Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/es-cqrs/src/es-cqrs.module.ts#L143)
+Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/es-cqrs/src/es-cqrs.module.ts#L143)
 
 #### Type Parameters
 
@@ -145,9 +145,9 @@ Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:143](https://github.com/scla
 
 ### forRoot()
 
-> `static` **forRoot**(`options`, `eventStoreProvider`): `DynamicModule`
+> `static` **forRoot**(`options`, `eventStoreProvider?`): `DynamicModule`
 
-Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/es-cqrs/src/es-cqrs.module.ts#L123)
+Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/es-cqrs/src/es-cqrs.module.ts#L123)
 
 #### Parameters
 
@@ -155,7 +155,7 @@ Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/scla
 
 [`EventStoreOptions`](../wiki/es-cqrs.Interface.EventStoreOptions)
 
-##### eventStoreProvider
+##### eventStoreProvider?
 
 [`AsyncProvider`](../wiki/es-cqrs.Interface.AsyncProvider)\<[`EventStoreProvider`](../wiki/es-cqrs.Interface.EventStoreProvider)\> = `InmemoryEventStoreProvider`
 
@@ -167,9 +167,9 @@ Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:123](https://github.com/scla
 
 ### forRootAsync()
 
-> `static` **forRootAsync**(`options`, `eventStoreProvider`): `DynamicModule`
+> `static` **forRootAsync**(`options`, `eventStoreProvider?`): `DynamicModule`
 
-Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/ca743c2f4a54882893b50e22e030d185cb99df73/packages/es-cqrs/src/es-cqrs.module.ts#L133)
+Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/es-cqrs/src/es-cqrs.module.ts#L133)
 
 #### Parameters
 
@@ -177,7 +177,7 @@ Defined in: [packages/es-cqrs/src/es-cqrs.module.ts:133](https://github.com/scla
 
 [`AsyncProvider`](../wiki/es-cqrs.Interface.AsyncProvider)\<[`EventStoreOptions`](../wiki/es-cqrs.Interface.EventStoreOptions)\>
 
-##### eventStoreProvider
+##### eventStoreProvider?
 
 [`AsyncProvider`](../wiki/es-cqrs.Interface.AsyncProvider)\<[`EventStoreProvider`](../wiki/es-cqrs.Interface.EventStoreProvider)\> = `InmemoryEventStoreProvider`
 
