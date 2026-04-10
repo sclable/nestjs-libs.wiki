@@ -4,4 +4,4 @@
 
 > `const` **InmemoryEventStoreProvider**: [`AsyncProvider`](../wiki/es-cqrs.Interface.AsyncProvider)\<[`EventStoreProvider`](../wiki/es-cqrs.Interface.EventStoreProvider)\>
 
-Defined in: [packages/es-cqrs/src/event-store/inmemory-event-store.ts:98](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L98)
+Defined in: [packages/es-cqrs/src/event-store/inmemory-event-store.ts:98](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/es-cqrs/src/event-store/inmemory-event-store.ts#L98)

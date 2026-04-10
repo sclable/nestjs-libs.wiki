@@ -2,7 +2,7 @@
 
 # Interface: EventStoreOptionsFactory
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:35](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/es-cqrs/src/event-store/event-store-options.ts#L35)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:35](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/es-cqrs/src/event-store/event-store-options.ts#L35)
 
 Implement this factory interface to create a options for the event store
 
@@ -21,7 +21,7 @@ class OptionsFactory implements EventStoreOptionsFactory {
 
 > **createEventStoreOptions**(): [`EventStoreOptions`](../wiki/es-cqrs.Interface.EventStoreOptions) \| `Promise`\<[`EventStoreOptions`](../wiki/es-cqrs.Interface.EventStoreOptions)\>
 
-Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/es-cqrs/src/event-store/event-store-options.ts#L36)
+Defined in: [packages/es-cqrs/src/event-store/event-store-options.ts:36](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/es-cqrs/src/event-store/event-store-options.ts#L36)
 
 #### Returns
 

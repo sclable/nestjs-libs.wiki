@@ -2,7 +2,7 @@
 
 # Interface: AsyncProviderFactory\<T\>
 
-Defined in: [packages/es-cqrs/src/interfaces/async-provider.ts:3](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/es-cqrs/src/interfaces/async-provider.ts#L3)
+Defined in: [packages/es-cqrs/src/interfaces/async-provider.ts:3](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/es-cqrs/src/interfaces/async-provider.ts#L3)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [packages/es-cqrs/src/interfaces/async-provider.ts:3](https://github
 
 > **create**(): `T` \| `Promise`\<`T`\>
 
-Defined in: [packages/es-cqrs/src/interfaces/async-provider.ts:4](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/es-cqrs/src/interfaces/async-provider.ts#L4)
+Defined in: [packages/es-cqrs/src/interfaces/async-provider.ts:4](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/es-cqrs/src/interfaces/async-provider.ts#L4)
 
 #### Returns
 

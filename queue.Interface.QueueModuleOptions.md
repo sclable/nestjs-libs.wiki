@@ -2,7 +2,7 @@
 
 # Interface: QueueModuleOptions
 
-Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:8](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/queue/src/interfaces/queue-module-options.interface.ts#L8)
+Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:8](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/queue/src/interfaces/queue-module-options.interface.ts#L8)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:8](
 
 > **config**: `object`
 
-Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/queue/src/interfaces/queue-module-options.interface.ts#L10)
+Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:10](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/queue/src/interfaces/queue-module-options.interface.ts#L10)
 
 #### azure-service-bus?
 
@@ -34,4 +34,4 @@ Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:10]
 
 > **type**: [`QueueType`](../wiki/queue.Enumeration.QueueType)
 
-Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/queue/src/interfaces/queue-module-options.interface.ts#L9)
+Defined in: [packages/queue/src/interfaces/queue-module-options.interface.ts:9](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/queue/src/interfaces/queue-module-options.interface.ts#L9)

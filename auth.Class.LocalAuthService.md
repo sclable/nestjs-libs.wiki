@@ -2,7 +2,7 @@
 
 # Class: LocalAuthService\<UserType\>
 
-Defined in: [packages/auth/src/services/local-auth.service.ts:9](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/local-auth.service.ts#L9)
+Defined in: [packages/auth/src/services/local-auth.service.ts:9](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/local-auth.service.ts#L9)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [packages/auth/src/services/local-auth.service.ts:9](https://github.
 
 > **new LocalAuthService**\<`UserType`\>(`userService`, `jwtService`): `LocalAuthService`\<`UserType`\>
 
-Defined in: [packages/auth/src/services/local-auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/local-auth.service.ts#L12)
+Defined in: [packages/auth/src/services/local-auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/local-auth.service.ts#L12)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [packages/auth/src/services/local-auth.service.ts:12](https://github
 
 > `protected` `readonly` **jwtService**: `JwtService`
 
-Defined in: [packages/auth/src/services/local-auth.service.ts:14](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/local-auth.service.ts#L14)
+Defined in: [packages/auth/src/services/local-auth.service.ts:14](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/local-auth.service.ts#L14)
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: [packages/auth/src/services/local-auth.service.ts:14](https://github
 
 > **addToBlacklist**(`jwtPayload`): `void`
 
-Defined in: [packages/auth/src/services/auth.service.ts:38](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/auth.service.ts#L38)
+Defined in: [packages/auth/src/services/auth.service.ts:38](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/auth.service.ts#L38)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [packages/auth/src/services/auth.service.ts:38](https://github.com/s
 
 > **decodeAuthorizationHeaderToken**(`headerToken`): `JwtPayload`
 
-Defined in: [packages/auth/src/services/auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/auth.service.ts#L21)
+Defined in: [packages/auth/src/services/auth.service.ts:21](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/auth.service.ts#L21)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [packages/auth/src/services/auth.service.ts:21](https://github.com/s
 
 > **getAccessToken**(`user`): `Promise`\<`string`\>
 
-Defined in: [packages/auth/src/services/local-auth.service.ts:23](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/local-auth.service.ts#L23)
+Defined in: [packages/auth/src/services/local-auth.service.ts:23](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/local-auth.service.ts#L23)
 
 #### Parameters
 
@@ -120,7 +120,7 @@ Defined in: [packages/auth/src/services/local-auth.service.ts:23](https://github
 
 > **getApplicationUser**(`token`): `Promise`\<`UserType` \| `null`\>
 
-Defined in: [packages/auth/src/services/local-auth.service.ts:35](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/local-auth.service.ts#L35)
+Defined in: [packages/auth/src/services/local-auth.service.ts:35](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/local-auth.service.ts#L35)
 
 #### Parameters
 
@@ -142,7 +142,7 @@ Defined in: [packages/auth/src/services/local-auth.service.ts:35](https://github
 
 > **isBlackListed**(`jwtPayload`): `boolean`
 
-Defined in: [packages/auth/src/services/auth.service.ts:34](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/auth.service.ts#L34)
+Defined in: [packages/auth/src/services/auth.service.ts:34](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/auth.service.ts#L34)
 
 #### Parameters
 
@@ -164,7 +164,7 @@ Defined in: [packages/auth/src/services/auth.service.ts:34](https://github.com/s
 
 > **isValid**(`jwtPayload`): `boolean`
 
-Defined in: [packages/auth/src/services/auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/auth.service.ts#L25)
+Defined in: [packages/auth/src/services/auth.service.ts:25](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/auth.service.ts#L25)
 
 #### Parameters
 
@@ -186,7 +186,7 @@ Defined in: [packages/auth/src/services/auth.service.ts:25](https://github.com/s
 
 > **validateUser**(`username`, `password`): `Promise`\<`UserType` \| `null`\>
 
-Defined in: [packages/auth/src/services/local-auth.service.ts:19](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/local-auth.service.ts#L19)
+Defined in: [packages/auth/src/services/local-auth.service.ts:19](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/local-auth.service.ts#L19)
 
 #### Parameters
 
@@ -208,7 +208,7 @@ Defined in: [packages/auth/src/services/local-auth.service.ts:19](https://github
 
 > `protected` `static` **userDataChanged**(`user`, `token`): `boolean`
 
-Defined in: [packages/auth/src/services/auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/auth/src/services/auth.service.ts#L12)
+Defined in: [packages/auth/src/services/auth.service.ts:12](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/src/services/auth.service.ts#L12)
 
 #### Parameters
 

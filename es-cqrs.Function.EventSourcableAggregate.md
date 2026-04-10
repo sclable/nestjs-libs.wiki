@@ -4,7 +4,7 @@
 
 > **EventSourcableAggregate**(...`events`): `ClassDecorator`
 
-Defined in: [packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts:7](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts#L7)
+Defined in: [packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts:7](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/es-cqrs/src/decorators/event-sourcable-aggregate.decorator.ts#L7)
 
 Decorator to define events that can affect the aggregate
 
