@@ -2,7 +2,7 @@
 
 # Interface: QueueMessage\<PayloadType\>
 
-Defined in: [packages/queue/src/messages/queue.message.ts:1](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/queue/src/messages/queue.message.ts#L1)
+Defined in: [packages/queue/src/messages/queue.message.ts:1](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/queue/src/messages/queue.message.ts#L1)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [packages/queue/src/messages/queue.message.ts:1](https://github.com/
 
 > **ack**(): `void`
 
-Defined in: [packages/queue/src/messages/queue.message.ts:3](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/queue/src/messages/queue.message.ts#L3)
+Defined in: [packages/queue/src/messages/queue.message.ts:3](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/queue/src/messages/queue.message.ts#L3)
 
 #### Returns
 
@@ -28,7 +28,7 @@ Defined in: [packages/queue/src/messages/queue.message.ts:3](https://github.com/
 
 > **getContent**(): `PayloadType`
 
-Defined in: [packages/queue/src/messages/queue.message.ts:2](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/queue/src/messages/queue.message.ts#L2)
+Defined in: [packages/queue/src/messages/queue.message.ts:2](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/queue/src/messages/queue.message.ts#L2)
 
 #### Returns
 
@@ -40,7 +40,7 @@ Defined in: [packages/queue/src/messages/queue.message.ts:2](https://github.com/
 
 > **reject**(`queue`): `void`
 
-Defined in: [packages/queue/src/messages/queue.message.ts:4](https://github.com/sclable/nestjs-libs/blob/e203e633c24a15cad5145d5790dc7de2126aa350/packages/queue/src/messages/queue.message.ts#L4)
+Defined in: [packages/queue/src/messages/queue.message.ts:4](https://github.com/sclable/nestjs-libs/blob/3c374251445c32e5a185b1fe4cef5facd8608761/packages/queue/src/messages/queue.message.ts#L4)
 
 #### Parameters
 
