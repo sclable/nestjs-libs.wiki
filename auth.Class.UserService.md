@@ -2,7 +2,7 @@
 
 # Class: UserService
 
-Defined in: [packages/auth/examples/services/user.service.ts:9](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/examples/services/user.service.ts#L9)
+Defined in: [packages/auth/examples/services/user.service.ts:9](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/examples/services/user.service.ts#L9)
 
 ## Implements
 
@@ -24,7 +24,7 @@ Defined in: [packages/auth/examples/services/user.service.ts:9](https://github.c
 
 > **createFromExternalUserData**(`userData`): `UserID`
 
-Defined in: [packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/examples/services/user.service.ts#L44)
+Defined in: [packages/auth/examples/services/user.service.ts:44](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/examples/services/user.service.ts#L44)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [packages/auth/examples/services/user.service.ts:44](https://github.
 
 > **getOneByExternalId**(`id`): [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
 
-Defined in: [packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/examples/services/user.service.ts#L31)
+Defined in: [packages/auth/examples/services/user.service.ts:31](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/examples/services/user.service.ts#L31)
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Defined in: [packages/auth/examples/services/user.service.ts:31](https://github.
 
 > **getOneById**(`id`): [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
 
-Defined in: [packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/examples/services/user.service.ts#L27)
+Defined in: [packages/auth/examples/services/user.service.ts:27](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/examples/services/user.service.ts#L27)
 
 #### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [packages/auth/examples/services/user.service.ts:27](https://github.
 
 > **getOneByUsernameAndPassword**(`username`, `password`): [`ApplicationUser`](../wiki/auth.Interface.ApplicationUser) \| `null`
 
-Defined in: [packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/examples/services/user.service.ts#L35)
+Defined in: [packages/auth/examples/services/user.service.ts:35](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/examples/services/user.service.ts#L35)
 
 #### Parameters
 
@@ -116,7 +116,7 @@ Defined in: [packages/auth/examples/services/user.service.ts:35](https://github.
 
 > **updateFromExternalUserData**(`userData`): `UserID`
 
-Defined in: [packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/1c446a0c1a55601a03e8237b3848b27c8ada6e63/packages/auth/examples/services/user.service.ts#L51)
+Defined in: [packages/auth/examples/services/user.service.ts:51](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/examples/services/user.service.ts#L51)
 
 #### Parameters
 
