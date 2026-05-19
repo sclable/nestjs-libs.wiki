@@ -4,7 +4,7 @@
 
 > **EventConstructor** = (`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions?`) => [`Event`](../wiki/es-cqrs.Interface.Event)
 
-Defined in: [packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/es-cqrs/src/interfaces/event.ts#L109)
+Defined in: [packages/es-cqrs/src/interfaces/event.ts:109](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/es-cqrs/src/interfaces/event.ts#L109)
 
 Constructor signature used to reconstruct an [[Event]] instance from the event store
 

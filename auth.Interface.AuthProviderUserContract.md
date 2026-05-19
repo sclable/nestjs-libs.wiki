@@ -2,7 +2,7 @@
 
 # Interface: AuthProviderUserContract
 
-Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:3](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/src/contracts/auth-provider-user.contract.ts#L3)
+Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:3](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/auth/src/contracts/auth-provider-user.contract.ts#L3)
 
 ## Indexable
 
@@ -14,7 +14,7 @@ Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:3](https
 
 > **email**: `string`
 
-Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/src/contracts/auth-provider-user.contract.ts#L7)
+Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/auth/src/contracts/auth-provider-user.contract.ts#L7)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:7](https
 
 > **externalId**: `UserID`
 
-Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/src/contracts/auth-provider-user.contract.ts#L6)
+Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:6](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/auth/src/contracts/auth-provider-user.contract.ts#L6)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:6](https
 
 > `optional` **firstName**: `string`
 
-Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/src/contracts/auth-provider-user.contract.ts#L9)
+Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/auth/src/contracts/auth-provider-user.contract.ts#L9)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:9](https
 
 > `optional` **lastName**: `string`
 
-Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:10](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/src/contracts/auth-provider-user.contract.ts#L10)
+Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:10](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/auth/src/contracts/auth-provider-user.contract.ts#L10)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:10](http
 
 > **username**: `string`
 
-Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/auth/src/contracts/auth-provider-user.contract.ts#L8)
+Defined in: [packages/auth/src/contracts/auth-provider-user.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/auth/src/contracts/auth-provider-user.contract.ts#L8)

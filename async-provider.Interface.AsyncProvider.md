@@ -2,7 +2,7 @@
 
 # Interface: AsyncProvider\<T\>
 
-Defined in: [packages/async-provider/index.ts:9](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/async-provider/index.ts#L9)
+Defined in: [packages/async-provider/index.ts:9](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/async-provider/index.ts#L9)
 
 ASync provider interface
 
@@ -22,7 +22,7 @@ ASync provider interface
 
 > `optional` **inject**: (`string` \| `symbol` \| `Function` \| `Type`\<`any`\> \| `Abstract`\<`any`\>)[]
 
-Defined in: [packages/async-provider/index.ts:11](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/async-provider/index.ts#L11)
+Defined in: [packages/async-provider/index.ts:11](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/async-provider/index.ts#L11)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [packages/async-provider/index.ts:11](https://github.com/sclable/nes
 
 > `optional` **useClass**: `Type`\<[`AsyncProviderFactory`](../wiki/async-provider.Interface.AsyncProviderFactory)\<`T`\>\>
 
-Defined in: [packages/async-provider/index.ts:12](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/async-provider/index.ts#L12)
+Defined in: [packages/async-provider/index.ts:12](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/async-provider/index.ts#L12)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [packages/async-provider/index.ts:12](https://github.com/sclable/nes
 
 > `optional` **useExisting**: `Type`\<[`AsyncProviderFactory`](../wiki/async-provider.Interface.AsyncProviderFactory)\<`T`\>\>
 
-Defined in: [packages/async-provider/index.ts:13](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/async-provider/index.ts#L13)
+Defined in: [packages/async-provider/index.ts:13](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/async-provider/index.ts#L13)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [packages/async-provider/index.ts:13](https://github.com/sclable/nes
 
 > `optional` **useFactory**: (...`args`) => `T`
 
-Defined in: [packages/async-provider/index.ts:15](https://github.com/sclable/nestjs-libs/blob/71decf30fe53034f6dc792c64f319d2cca454a2c/packages/async-provider/index.ts#L15)
+Defined in: [packages/async-provider/index.ts:15](https://github.com/sclable/nestjs-libs/blob/d832879c1b092281711997dfc42f94f7432a4c01/packages/async-provider/index.ts#L15)
 
 #### Parameters
 
