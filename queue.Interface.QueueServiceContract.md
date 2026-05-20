@@ -2,7 +2,7 @@
 
 # Interface: QueueServiceContract
 
-Defined in: [packages/queue/src/contracts/queue-service.contract.ts:3](https://github.com/sclable/nestjs-libs/blob/eedef257ab11d6762c9a2e63d8407c1bd9cba24c/packages/queue/src/contracts/queue-service.contract.ts#L3)
+Defined in: [packages/queue/src/contracts/queue-service.contract.ts:3](https://github.com/sclable/nestjs-libs/blob/ecd94e73c4655a103e24fbbf91d9e9e6cfbf880b/packages/queue/src/contracts/queue-service.contract.ts#L3)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [packages/queue/src/contracts/queue-service.contract.ts:3](https://g
 
 > **addConsumer**\<`PayloadType`\>(`queueName`, `consumer`): `Promise`\<`void`\>
 
-Defined in: [packages/queue/src/contracts/queue-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/eedef257ab11d6762c9a2e63d8407c1bd9cba24c/packages/queue/src/contracts/queue-service.contract.ts#L5)
+Defined in: [packages/queue/src/contracts/queue-service.contract.ts:5](https://github.com/sclable/nestjs-libs/blob/ecd94e73c4655a103e24fbbf91d9e9e6cfbf880b/packages/queue/src/contracts/queue-service.contract.ts#L5)
 
 #### Type Parameters
 
@@ -38,7 +38,7 @@ Defined in: [packages/queue/src/contracts/queue-service.contract.ts:5](https://g
 
 > **sendMessage**\<`PayloadType`\>(`queueName`, `payload`): `Promise`\<`void`\>
 
-Defined in: [packages/queue/src/contracts/queue-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/eedef257ab11d6762c9a2e63d8407c1bd9cba24c/packages/queue/src/contracts/queue-service.contract.ts#L4)
+Defined in: [packages/queue/src/contracts/queue-service.contract.ts:4](https://github.com/sclable/nestjs-libs/blob/ecd94e73c4655a103e24fbbf91d9e9e6cfbf880b/packages/queue/src/contracts/queue-service.contract.ts#L4)
 
 #### Type Parameters
 
