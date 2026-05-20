@@ -2,7 +2,7 @@
 
 # Class: QueueModule
 
-Defined in: [packages/queue/src/queue.module.ts:18](https://github.com/sclable/nestjs-libs/blob/ecd94e73c4655a103e24fbbf91d9e9e6cfbf880b/packages/queue/src/queue.module.ts#L18)
+Defined in: [packages/queue/src/queue.module.ts:18](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/queue/src/queue.module.ts#L18)
 
 ## Constructors
 
@@ -20,7 +20,7 @@ Defined in: [packages/queue/src/queue.module.ts:18](https://github.com/sclable/n
 
 > `static` **forRoot**(`options`): `DynamicModule`
 
-Defined in: [packages/queue/src/queue.module.ts:19](https://github.com/sclable/nestjs-libs/blob/ecd94e73c4655a103e24fbbf91d9e9e6cfbf880b/packages/queue/src/queue.module.ts#L19)
+Defined in: [packages/queue/src/queue.module.ts:19](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/queue/src/queue.module.ts#L19)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [packages/queue/src/queue.module.ts:19](https://github.com/sclable/n
 
 > `static` **forRootAsync**(`asyncOptions`): `DynamicModule`
 
-Defined in: [packages/queue/src/queue.module.ts:40](https://github.com/sclable/nestjs-libs/blob/ecd94e73c4655a103e24fbbf91d9e9e6cfbf880b/packages/queue/src/queue.module.ts#L40)
+Defined in: [packages/queue/src/queue.module.ts:40](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/queue/src/queue.module.ts#L40)
 
 #### Parameters
 
