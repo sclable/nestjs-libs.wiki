@@ -2,7 +2,7 @@
 
 # Class: LocalGuard
 
-Defined in: [packages/auth/src/guards/local.guard.ts:5](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/auth/src/guards/local.guard.ts#L5)
+Defined in: [packages/auth/src/guards/local.guard.ts:5](https://github.com/sclable/nestjs-libs/blob/24aeff6a0655329f42a83f61554f883cab39e754/packages/auth/src/guards/local.guard.ts#L5)
 
 ## Extends
 
@@ -36,7 +36,7 @@ Defined in: node\_modules/@nestjs/passport/dist/interfaces/type.interface.d.ts:2
 
 > **canActivate**(`context`): `boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
-Defined in: [packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/auth/src/guards/local.guard.ts#L6)
+Defined in: [packages/auth/src/guards/local.guard.ts:6](https://github.com/sclable/nestjs-libs/blob/24aeff6a0655329f42a83f61554f883cab39e754/packages/auth/src/guards/local.guard.ts#L6)
 
 #### Parameters
 

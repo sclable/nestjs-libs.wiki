@@ -4,7 +4,7 @@
 
 > **Command** = `INestCommand`
 
-Defined in: [packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/interfaces/command.ts#L43)
+Defined in: [packages/es-cqrs/src/interfaces/command.ts:43](https://github.com/sclable/nestjs-libs/blob/24aeff6a0655329f42a83f61554f883cab39e754/packages/es-cqrs/src/interfaces/command.ts#L43)
 
 Command interface
 
