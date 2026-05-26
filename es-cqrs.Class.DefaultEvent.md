@@ -2,7 +2,7 @@
 
 # Class: DefaultEvent\<T\>
 
-Defined in: [packages/es-cqrs/src/default-event.ts:16](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L16)
+Defined in: [packages/es-cqrs/src/default-event.ts:16](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L16)
 
 Default [[Event]] implementation
 
@@ -36,7 +36,7 @@ export class SomeEvent extends DefaultEvent<EventData> {}
 
 > **new DefaultEvent**\<`T`\>(`aggregateId`, `aggregateType`, `revision`, `createdAt`, `userId`, `data`, `customOptions?`): `DefaultEvent`\<`T`\>
 
-Defined in: [packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L17)
+Defined in: [packages/es-cqrs/src/default-event.ts:17](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L17)
 
 #### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [packages/es-cqrs/src/default-event.ts:17](https://github.com/sclabl
 
 > `readonly` **aggregateId**: `string`
 
-Defined in: [packages/es-cqrs/src/default-event.ts:18](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L18)
+Defined in: [packages/es-cqrs/src/default-event.ts:18](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L18)
 
 #### Implementation of
 
@@ -90,7 +90,7 @@ Defined in: [packages/es-cqrs/src/default-event.ts:18](https://github.com/sclabl
 
 > `readonly` **aggregateType**: `string`
 
-Defined in: [packages/es-cqrs/src/default-event.ts:19](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L19)
+Defined in: [packages/es-cqrs/src/default-event.ts:19](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L19)
 
 #### Implementation of
 
@@ -102,7 +102,7 @@ Defined in: [packages/es-cqrs/src/default-event.ts:19](https://github.com/sclabl
 
 > `readonly` **createdAt**: `Date`
 
-Defined in: [packages/es-cqrs/src/default-event.ts:21](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L21)
+Defined in: [packages/es-cqrs/src/default-event.ts:21](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L21)
 
 #### Implementation of
 
@@ -114,7 +114,7 @@ Defined in: [packages/es-cqrs/src/default-event.ts:21](https://github.com/sclabl
 
 > `readonly` `optional` **customOptions**: [`CustomEventOptions`](../wiki/es-cqrs.Interface.CustomEventOptions)
 
-Defined in: [packages/es-cqrs/src/default-event.ts:24](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L24)
+Defined in: [packages/es-cqrs/src/default-event.ts:24](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L24)
 
 #### Implementation of
 
@@ -126,7 +126,7 @@ Defined in: [packages/es-cqrs/src/default-event.ts:24](https://github.com/sclabl
 
 > `readonly` **data**: `T`
 
-Defined in: [packages/es-cqrs/src/default-event.ts:23](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L23)
+Defined in: [packages/es-cqrs/src/default-event.ts:23](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L23)
 
 #### Implementation of
 
@@ -138,7 +138,7 @@ Defined in: [packages/es-cqrs/src/default-event.ts:23](https://github.com/sclabl
 
 > `readonly` **revision**: `number`
 
-Defined in: [packages/es-cqrs/src/default-event.ts:20](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L20)
+Defined in: [packages/es-cqrs/src/default-event.ts:20](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L20)
 
 #### Implementation of
 
@@ -150,7 +150,7 @@ Defined in: [packages/es-cqrs/src/default-event.ts:20](https://github.com/sclabl
 
 > `readonly` **userId**: `string`
 
-Defined in: [packages/es-cqrs/src/default-event.ts:22](https://github.com/sclable/nestjs-libs/blob/46f44117c135b14993f9af9ff41e03d40aff0ce8/packages/es-cqrs/src/default-event.ts#L22)
+Defined in: [packages/es-cqrs/src/default-event.ts:22](https://github.com/sclable/nestjs-libs/blob/d2198147baab6b640efc3904714b55d4abba939e/packages/es-cqrs/src/default-event.ts#L22)
 
 #### Implementation of
 
