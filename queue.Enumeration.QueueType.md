@@ -2,7 +2,7 @@
 
 # Enumeration: QueueType
 
-Defined in: [packages/queue/src/enums/queue-type.enum.ts:1](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/queue/src/enums/queue-type.enum.ts#L1)
+Defined in: [packages/queue/src/enums/queue-type.enum.ts:1](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/queue/src/enums/queue-type.enum.ts#L1)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [packages/queue/src/enums/queue-type.enum.ts:1](https://github.com/s
 
 > **AZURE\_SERVICE\_BUS**: `"azure-service-bus"`
 
-Defined in: [packages/queue/src/enums/queue-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/queue/src/enums/queue-type.enum.ts#L5)
+Defined in: [packages/queue/src/enums/queue-type.enum.ts:5](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/queue/src/enums/queue-type.enum.ts#L5)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [packages/queue/src/enums/queue-type.enum.ts:5](https://github.com/s
 
 > **DUMMY**: `"dummy"`
 
-Defined in: [packages/queue/src/enums/queue-type.enum.ts:2](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/queue/src/enums/queue-type.enum.ts#L2)
+Defined in: [packages/queue/src/enums/queue-type.enum.ts:2](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/queue/src/enums/queue-type.enum.ts#L2)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [packages/queue/src/enums/queue-type.enum.ts:2](https://github.com/s
 
 > **INMEMORY**: `"inmemory"`
 
-Defined in: [packages/queue/src/enums/queue-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/queue/src/enums/queue-type.enum.ts#L3)
+Defined in: [packages/queue/src/enums/queue-type.enum.ts:3](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/queue/src/enums/queue-type.enum.ts#L3)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [packages/queue/src/enums/queue-type.enum.ts:3](https://github.com/s
 
 > **RABBITMQ**: `"rabbitmq"`
 
-Defined in: [packages/queue/src/enums/queue-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/queue/src/enums/queue-type.enum.ts#L4)
+Defined in: [packages/queue/src/enums/queue-type.enum.ts:4](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/queue/src/enums/queue-type.enum.ts#L4)

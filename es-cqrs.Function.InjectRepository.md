@@ -4,7 +4,7 @@
 
 > **InjectRepository**\<`T`\>(`aggregate`): `PropertyDecorator` & `ParameterDecorator`
 
-Defined in: [packages/es-cqrs/src/decorators/inject-repository.decorator.ts:9](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/es-cqrs/src/decorators/inject-repository.decorator.ts#L9)
+Defined in: [packages/es-cqrs/src/decorators/inject-repository.decorator.ts:9](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/es-cqrs/src/decorators/inject-repository.decorator.ts#L9)
 
 Aggregate repository injector for command handlers
 
