@@ -2,7 +2,7 @@
 
 # Interface: EventStoreProviderFactory
 
-Defined in: [packages/es-cqrs/src/interfaces/event-store-provider.ts:47](https://github.com/sclable/nestjs-libs/blob/e25acd7881966ada99fd526ccc80f3a5cbbddc94/packages/es-cqrs/src/interfaces/event-store-provider.ts#L47)
+Defined in: [packages/es-cqrs/src/interfaces/event-store-provider.ts:47](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/es-cqrs/src/interfaces/event-store-provider.ts#L47)
 
 EventStore provider factory
 
@@ -14,7 +14,7 @@ Implement this factory to provide a custom event-store
 
 > **createEventStore**(`options`, `logger`, `eventRegistry`): `Promise`\<[`EventStoreProvider`](../wiki/es-cqrs.Interface.EventStoreProvider)\>
 
-Defined in: [packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/e25acd7881966ada99fd526ccc80f3a5cbbddc94/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)
+Defined in: [packages/es-cqrs/src/interfaces/event-store-provider.ts:55](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/es-cqrs/src/interfaces/event-store-provider.ts#L55)
 
 Create event-store
 

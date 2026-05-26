@@ -2,7 +2,7 @@
 
 # Class: StorageManager
 
-Defined in: [packages/storage/src/storage.manager.ts:23](https://github.com/sclable/nestjs-libs/blob/e25acd7881966ada99fd526ccc80f3a5cbbddc94/packages/storage/src/storage.manager.ts#L23)
+Defined in: [packages/storage/src/storage.manager.ts:23](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/storage/src/storage.manager.ts#L23)
 
 Storage Manager Service
 
@@ -14,7 +14,7 @@ Inject it for
 
 > **new StorageManager**(`storageModuleOptions`, `queueService`): `StorageManager`
 
-Defined in: [packages/storage/src/storage.manager.ts:29](https://github.com/sclable/nestjs-libs/blob/e25acd7881966ada99fd526ccc80f3a5cbbddc94/packages/storage/src/storage.manager.ts#L29)
+Defined in: [packages/storage/src/storage.manager.ts:29](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/storage/src/storage.manager.ts#L29)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [packages/storage/src/storage.manager.ts:29](https://github.com/scla
 
 > **disk**(`driver?`): [`StorageDriverContract`](../wiki/storage.Interface.StorageDriverContract)
 
-Defined in: [packages/storage/src/storage.manager.ts:39](https://github.com/sclable/nestjs-libs/blob/e25acd7881966ada99fd526ccc80f3a5cbbddc94/packages/storage/src/storage.manager.ts#L39)
+Defined in: [packages/storage/src/storage.manager.ts:39](https://github.com/sclable/nestjs-libs/blob/5342c1b3d78d75f218fd420b1a753a23f149c11f/packages/storage/src/storage.manager.ts#L39)
 
 #### Parameters
 
