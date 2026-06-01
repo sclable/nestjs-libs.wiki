@@ -2,7 +2,7 @@
 
 # Interface: ApplicationUser
 
-Defined in: [packages/auth/examples/interfaces/application-user.interface.ts:3](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/examples/interfaces/application-user.interface.ts#L3)
+Defined in: [packages/auth/examples/interfaces/application-user.interface.ts:3](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/examples/interfaces/application-user.interface.ts#L3)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [packages/auth/examples/interfaces/application-user.interface.ts:3](
 
 > `optional` **email**: `string`
 
-Defined in: [packages/auth/src/contracts/application-user.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/src/contracts/application-user.contract.ts#L9)
+Defined in: [packages/auth/src/contracts/application-user.contract.ts:9](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/src/contracts/application-user.contract.ts#L9)
 
 #### Inherited from
 
@@ -30,7 +30,7 @@ Defined in: [packages/auth/src/contracts/application-user.contract.ts:9](https:/
 
 > `optional` **externalId**: `UserID`
 
-Defined in: [packages/auth/src/contracts/application-user.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/src/contracts/application-user.contract.ts#L8)
+Defined in: [packages/auth/src/contracts/application-user.contract.ts:8](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/src/contracts/application-user.contract.ts#L8)
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [packages/auth/src/contracts/application-user.contract.ts:8](https:/
 
 > `optional` **firstName**: `string`
 
-Defined in: [packages/auth/src/contracts/application-user.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/src/contracts/application-user.contract.ts#L11)
+Defined in: [packages/auth/src/contracts/application-user.contract.ts:11](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/src/contracts/application-user.contract.ts#L11)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [packages/auth/src/contracts/application-user.contract.ts:11](https:
 
 > **id**: `UserID`
 
-Defined in: [packages/auth/src/contracts/application-user.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/src/contracts/application-user.contract.ts#L7)
+Defined in: [packages/auth/src/contracts/application-user.contract.ts:7](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/src/contracts/application-user.contract.ts#L7)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [packages/auth/src/contracts/application-user.contract.ts:7](https:/
 
 > `optional` **lastName**: `string`
 
-Defined in: [packages/auth/src/contracts/application-user.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/src/contracts/application-user.contract.ts#L12)
+Defined in: [packages/auth/src/contracts/application-user.contract.ts:12](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/src/contracts/application-user.contract.ts#L12)
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: [packages/auth/src/contracts/application-user.contract.ts:12](https:
 
 > `optional` **password**: `string`
 
-Defined in: [packages/auth/examples/interfaces/application-user.interface.ts:4](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/examples/interfaces/application-user.interface.ts#L4)
+Defined in: [packages/auth/examples/interfaces/application-user.interface.ts:4](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/examples/interfaces/application-user.interface.ts#L4)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [packages/auth/examples/interfaces/application-user.interface.ts:4](
 
 > `optional` **resourceAccess**: [`ResourceAccess`](../wiki/auth.Interface.ResourceAccess)
 
-Defined in: [packages/auth/src/contracts/application-user.contract.ts:13](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/src/contracts/application-user.contract.ts#L13)
+Defined in: [packages/auth/src/contracts/application-user.contract.ts:13](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/src/contracts/application-user.contract.ts#L13)
 
 #### Inherited from
 
@@ -98,7 +98,7 @@ Defined in: [packages/auth/src/contracts/application-user.contract.ts:13](https:
 
 > `optional` **username**: `string`
 
-Defined in: [packages/auth/src/contracts/application-user.contract.ts:10](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/auth/src/contracts/application-user.contract.ts#L10)
+Defined in: [packages/auth/src/contracts/application-user.contract.ts:10](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/auth/src/contracts/application-user.contract.ts#L10)
 
 #### Inherited from
 

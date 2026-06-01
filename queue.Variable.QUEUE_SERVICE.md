@@ -4,4 +4,4 @@
 
 > `const` **QUEUE\_SERVICE**: `"QUEUE_SERVICE"` = `'QUEUE_SERVICE'`
 
-Defined in: [packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/438ac4b98dc06ef5c63325f753059b6a974e7d31/packages/queue/src/constants.ts#L1)
+Defined in: [packages/queue/src/constants.ts:1](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/queue/src/constants.ts#L1)
