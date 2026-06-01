@@ -2,7 +2,7 @@
 
 # Interface: StorageModuleOptions
 
-Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts:11](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/storage/src/interfaces/storage-module-options.interface.ts#L11)
+Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts:11](https://github.com/sclable/nestjs-libs/blob/26a5b5d6b3b83280ebed7ab4ad78165016b61c8e/packages/storage/src/interfaces/storage-module-options.interface.ts#L11)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts
 
 > **config**: `object`
 
-Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts:20](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/storage/src/interfaces/storage-module-options.interface.ts#L20)
+Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts:20](https://github.com/sclable/nestjs-libs/blob/26a5b5d6b3b83280ebed7ab4ad78165016b61c8e/packages/storage/src/interfaces/storage-module-options.interface.ts#L20)
 
 Driver configurations
 
@@ -36,7 +36,7 @@ Driver configurations
 
 > **defaultDriver**: [`StorageType`](../wiki/storage.Enumeration.StorageType)
 
-Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts:16](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/storage/src/interfaces/storage-module-options.interface.ts#L16)
+Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts:16](https://github.com/sclable/nestjs-libs/blob/26a5b5d6b3b83280ebed7ab4ad78165016b61c8e/packages/storage/src/interfaces/storage-module-options.interface.ts#L16)
 
 Default storage driver
 Used for access without specifying storage driver
@@ -47,6 +47,6 @@ Used for access without specifying storage driver
 
 > `optional` **queueService**: `QueueServiceContract`
 
-Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts:18](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/storage/src/interfaces/storage-module-options.interface.ts#L18)
+Defined in: [packages/storage/src/interfaces/storage-module-options.interface.ts:18](https://github.com/sclable/nestjs-libs/blob/26a5b5d6b3b83280ebed7ab4ad78165016b61c8e/packages/storage/src/interfaces/storage-module-options.interface.ts#L18)
 
 Optional queue service provider for storage events
