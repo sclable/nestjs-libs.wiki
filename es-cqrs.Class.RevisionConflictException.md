@@ -2,7 +2,7 @@
 
 # Class: RevisionConflictException
 
-Defined in: [packages/es-cqrs/src/event-store/revision-conflict.exception.ts:6](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L6)
+Defined in: [packages/es-cqrs/src/event-store/revision-conflict.exception.ts:6](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L6)
 
 Exception for missing aggregate
 
@@ -16,7 +16,7 @@ Exception for missing aggregate
 
 > **new RevisionConflictException**(`info`): `RevisionConflictException`
 
-Defined in: [packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
+Defined in: [packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/es-cqrs/src/event-store/revision-conflict.exception.ts#L7)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [packages/es-cqrs/src/event-store/revision-conflict.exception.ts:7](
 
 > `readonly` **info**: `EventStoreExceptionInfo`
 
-Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
+Defined in: [packages/es-cqrs/src/event-store/event-store.exception.ts:13](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/es-cqrs/src/event-store/event-store.exception.ts#L13)
 
 #### Inherited from
 

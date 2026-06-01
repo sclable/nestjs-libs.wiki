@@ -2,7 +2,7 @@
 
 # Interface: CustomEventOptions
 
-Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:1](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/es-cqrs/src/interfaces/custom-event-options.ts#L1)
+Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:1](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/es-cqrs/src/interfaces/custom-event-options.ts#L1)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:1](https://
 
 > `optional` **queueById**: `string`
 
-Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:7](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/es-cqrs/src/interfaces/custom-event-options.ts#L7)
+Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:7](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/es-cqrs/src/interfaces/custom-event-options.ts#L7)
 
 Custom ID to use for the event-handler queue
 
@@ -22,7 +22,7 @@ Useful to group together event-handlers that belong to different aggregates but 
 
 > `optional` **skipQueue**: `boolean`
 
-Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:10](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/es-cqrs/src/interfaces/custom-event-options.ts#L10)
+Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:10](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/es-cqrs/src/interfaces/custom-event-options.ts#L10)
 
 Skip the event-handler from queueing
 
@@ -32,6 +32,6 @@ Skip the event-handler from queueing
 
 > `optional` **version**: `number`
 
-Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:13](https://github.com/sclable/nestjs-libs/blob/47c3bc398f19f6e97d0807f6956bdf52002bbcc9/packages/es-cqrs/src/interfaces/custom-event-options.ts#L13)
+Defined in: [packages/es-cqrs/src/interfaces/custom-event-options.ts:13](https://github.com/sclable/nestjs-libs/blob/9b911812c8cca0d3a133236e385a24a316a33fbd/packages/es-cqrs/src/interfaces/custom-event-options.ts#L13)
 
 Version of the event
