@@ -2,7 +2,7 @@
 
 # Class: JwtGuard
 
-Defined in: [packages/auth/src/guards/jwt.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/0f6988e54de5741bd39097055f74d4e3df420820/packages/auth/src/guards/jwt.guard.ts#L9)
+Defined in: [packages/auth/src/guards/jwt.guard.ts:9](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/auth/src/guards/jwt.guard.ts#L9)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [packages/auth/src/guards/jwt.guard.ts:9](https://github.com/sclable
 
 > **new JwtGuard**(`reflector`, `localGuard`): `JwtGuard`
 
-Defined in: [packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/0f6988e54de5741bd39097055f74d4e3df420820/packages/auth/src/guards/jwt.guard.ts#L10)
+Defined in: [packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/auth/src/guards/jwt.guard.ts#L10)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [packages/auth/src/guards/jwt.guard.ts:10](https://github.com/sclabl
 
 > **canActivate**(`context`): `boolean` \| `Promise`\<`boolean`\> \| `Observable`\<`boolean`\>
 
-Defined in: [packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/0f6988e54de5741bd39097055f74d4e3df420820/packages/auth/src/guards/jwt.guard.ts#L16)
+Defined in: [packages/auth/src/guards/jwt.guard.ts:16](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/auth/src/guards/jwt.guard.ts#L16)
 
 #### Parameters
 

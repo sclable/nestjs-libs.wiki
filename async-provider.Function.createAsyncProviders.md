@@ -4,7 +4,7 @@
 
 > **createAsyncProviders**\<`T`\>(`provider`, `token`): `Provider`[]
 
-Defined in: [packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/0f6988e54de5741bd39097055f74d4e3df420820/packages/async-provider/index.ts#L56)
+Defined in: [packages/async-provider/index.ts:56](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/async-provider/index.ts#L56)
 
 Creates an async provider
 

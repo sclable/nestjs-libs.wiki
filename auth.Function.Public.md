@@ -4,7 +4,7 @@
 
 > **Public**(): `CustomDecorator`\<`string`\>
 
-Defined in: [packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/0f6988e54de5741bd39097055f74d4e3df420820/packages/auth/src/decorators/public.decorator.ts#L4)
+Defined in: [packages/auth/src/decorators/public.decorator.ts:4](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/auth/src/decorators/public.decorator.ts#L4)
 
 ## Returns
 

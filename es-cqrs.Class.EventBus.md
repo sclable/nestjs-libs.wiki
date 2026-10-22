@@ -2,7 +2,7 @@
 
 # Class: EventBus
 
-Defined in: [packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/0f6988e54de5741bd39097055f74d4e3df420820/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
+Defined in: [packages/es-cqrs/src/rate-limited-event-bus.ts:19](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/rate-limited-event-bus.ts#L19)
 
 Rate-limited event bus that will put event handlers in a promise chain to avoid concurrency issues on the read side.
 
@@ -57,7 +57,7 @@ Defined in: node\_modules/@nestjs/cqrs/dist/event-bus.d.ts:23
 
 > **bind**(`handler`, `id`): `void`
 
-Defined in: [packages/es-cqrs/src/rate-limited-event-bus.ts:22](https://github.com/sclable/nestjs-libs/blob/0f6988e54de5741bd39097055f74d4e3df420820/packages/es-cqrs/src/rate-limited-event-bus.ts#L22)
+Defined in: [packages/es-cqrs/src/rate-limited-event-bus.ts:22](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/rate-limited-event-bus.ts#L22)
 
 #### Parameters
 
