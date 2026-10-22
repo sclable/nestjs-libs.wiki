@@ -2,7 +2,7 @@
 
 # Class: Aggregate
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:48](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L48)
+Defined in: [packages/es-cqrs/src/aggregate.ts:48](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L48)
 
 Aggregate class that has an id and a revision number
 
@@ -55,7 +55,7 @@ export class AccountAggregate extends Aggregate {
 
 > **new Aggregate**(`id`, `userId`): `Aggregate`
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L51)
+Defined in: [packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L51)
 
 #### Parameters
 
@@ -81,7 +81,7 @@ Defined in: [packages/es-cqrs/src/aggregate.ts:51](https://github.com/sclable/ne
 
 > `readonly` **id**: `string`
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:52](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L52)
+Defined in: [packages/es-cqrs/src/aggregate.ts:52](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L52)
 
 #### Implementation of
 
@@ -93,7 +93,7 @@ Defined in: [packages/es-cqrs/src/aggregate.ts:52](https://github.com/sclable/ne
 
 > **revision**: `number` = `0`
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L49)
+Defined in: [packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L49)
 
 #### Implementation of
 
@@ -105,7 +105,7 @@ Defined in: [packages/es-cqrs/src/aggregate.ts:49](https://github.com/sclable/ne
 
 > `readonly` **userId**: `string`
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:53](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L53)
+Defined in: [packages/es-cqrs/src/aggregate.ts:53](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L53)
 
 #### Implementation of
 
@@ -117,7 +117,7 @@ Defined in: [packages/es-cqrs/src/aggregate.ts:53](https://github.com/sclable/ne
 
 > **apply**(`event`, `options?`): `void`
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:62](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L62)
+Defined in: [packages/es-cqrs/src/aggregate.ts:62](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L62)
 
 Applies an event.
 If auto commit is enabled, the event will be published immediately (note: must be merged with the publisher context in order to work).
@@ -151,7 +151,7 @@ The event to apply.
 
 > `protected` **applyEvent**\<`T`\>(`event`, `data`): `void`
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:86](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L86)
+Defined in: [packages/es-cqrs/src/aggregate.ts:86](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L86)
 
 Apply event helper
 
@@ -189,7 +189,7 @@ event data
 
 > **getUncommittedEvents**(): [`Event`](../wiki/es-cqrs.Interface.Event)[]
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:58](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L58)
+Defined in: [packages/es-cqrs/src/aggregate.ts:58](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L58)
 
 Returns all uncommitted events.
 
@@ -209,7 +209,7 @@ All uncommitted events.
 
 > **uppedRevision**(): `number`
 
-Defined in: [packages/es-cqrs/src/aggregate.ts:73](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/es-cqrs/src/aggregate.ts#L73)
+Defined in: [packages/es-cqrs/src/aggregate.ts:73](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/es-cqrs/src/aggregate.ts#L73)
 
 #### Returns
 

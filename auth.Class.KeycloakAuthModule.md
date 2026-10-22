@@ -2,7 +2,7 @@
 
 # Class: KeycloakAuthModule
 
-Defined in: [packages/auth/src/modules/keycloak-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/auth/src/modules/keycloak-auth.module.ts#L17)
+Defined in: [packages/auth/src/modules/keycloak-auth.module.ts:17](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/auth/src/modules/keycloak-auth.module.ts#L17)
 
 ## Extends
 
@@ -28,7 +28,7 @@ Defined in: [packages/auth/src/modules/keycloak-auth.module.ts:17](https://githu
 
 > `static` **forRootAsync**(`asyncOptions`, `provideControllers?`): `DynamicModule`
 
-Defined in: [packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/auth/src/modules/keycloak-auth.module.ts#L18)
+Defined in: [packages/auth/src/modules/keycloak-auth.module.ts:18](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/auth/src/modules/keycloak-auth.module.ts#L18)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [packages/auth/src/modules/keycloak-auth.module.ts:18](https://githu
 
 > `protected` `static` **getUserServiceProvider**(): `Provider`\<[`UserServiceContract`](../wiki/auth.Interface.UserServiceContract)\<[`ApplicationUserContract`](../wiki/auth.Interface.ApplicationUserContract)\>\>
 
-Defined in: [packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/44721be2e0d2c98cf67a1664fb2458b8f83231fb/packages/auth/src/modules/auth.module.ts#L9)
+Defined in: [packages/auth/src/modules/auth.module.ts:9](https://github.com/sclable/nestjs-libs/blob/a2d9dd4a36b5218e4b142866fdd229cdee12d07f/packages/auth/src/modules/auth.module.ts#L9)
 
 #### Returns
 
